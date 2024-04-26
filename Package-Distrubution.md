@@ -69,3 +69,82 @@ $ vcpkg x-add-version --all
 $ git add *
 $ git commit -m "[thorvg] baseline"
 ```
+## Conan
+1. Fork the conan-center-index repo (https://github.com/conan-io/conan-center-index) & create a new branch:
+```
+$ git clone https://github.com/your-username/conan-center-index.git
+$ cd conan-center-index
+$ git checkout -b thorvg-v0.13.2
+```
+2. Move to the `recipes/thorvg` recipe folder:
+```shell
+$ cd recipes/thorvg
+```
+3. Update the `config.yml` and the `all/conandata.yml` files:
+> The working directory files structure looks like this:
+> ```shell
+> $ tree .
+> .
+> ├── all
+> │   ├── conandata.yml
+> │   ├── conanfile.py
+> │   └── test_package
+> │       ├── CMakeLists.txt
+> │       ├── conanfile.py
+> │       └── test_package.cpp
+> └── config.yml
+> ```
+> Add the new version to the `config.yml` within the `versions` section:
+> ```yaml
+> versions:
+>   "0.13.2":
+>     folder: all
+> ```
+> Add the new version to the `all/conandata.yml` within the `sources` section:
+> ```yaml
+> sources:
+>   "0.13.2":
+>     url: "https://github.com/thorvg/thorvg/archive/refs/tags/v0.13.2.tar.gz"
+>     sha256: "4245c401fa637452c8526c0c4448d8c7915f09a6a2e1fa85d6e9032ee610b454"
+> ```
+> That `sha256` value might be wrong. You can verify it by simply running a `conan create`.
+> It will show which is the expected one in case of error:
+> ```shell
+> $ conan create . --version=0.13.2 --build=missing
+> ...
+> thorvg/0.13.2: Calling source() in /Users/username/.conan2/p/thorv355d0fb05902e/s/src
+> thorvg/0.13.2: Downloading 80.8MB v0.13.2.tar.gz
+> ERROR: thorvg/0.13.2: Error in source() method, line 103
+> 	get(self, **self.conan_data["sources"][self.version], strip_root=True)
+> 	ConanException: sha256 signature failed for 'v0.13.2.tar.gz' file.
+>  Provided signature: 4245c401fa637452c8526c0c4448d8c7915f09a6a2e1fa85d6e9032ee610b454
+>  Computed signature: 03b5dbb4c73ff221a4bd7243cc0ad377aecff4c3077f5a57ee2902e4122d3218
+> ```
+> Modify again the `all/conandata.yml` file by replacing the `sha256` value with the `Computed signature:` one in the error message:
+> ```yaml
+> sources:
+>   "0.13.2":
+>     url: "https://github.com/thorvg/thorvg/archive/refs/tags/v0.13.2.tar.gz"
+>     sha256: "03b5dbb4c73ff221a4bd7243cc0ad377aecff4c3077f5a57ee2902e4122d3218"
+> ```
+4. Test it again to check that it runs OK:
+> ```shell
+> $ conan create . --version=0.13.2 --build=missing
+> ...
+> [100%] Linking CXX executable test_package
+> [100%] Built target test_package
+>
+>
+> ======== Testing the package: Executing test ========
+> thorvg/0.13.2 (test package): Running test()
+> thorvg/0.13.2 (test package): RUN: ./test_package
+> ```
+5. If it was successful, push all the changes, and open a new PR:
+> Commit and push all the changes:
+> ```shell
+> $ git add *
+> $ git commit -m "[thorvg] update to 0.13.2"
+> $ git push
+> ```
+> Open a new PR (https://github.com/conan-io/conan-center-index/compare), and wait for the Conan maintainers' review.
+6. If something went wrong, you can open a new issue on the repository (https://github.com/conan-io/conan-center-index/issues/new/choose).
