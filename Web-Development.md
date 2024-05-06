@@ -2,18 +2,30 @@ This document provides guidance on:
 - Steps for locally Building the @thorvg/lottie-player web Library.
 - Methods for testing the @thorvg/lottie-player web library.
 
-### Generate the Wasm(WebAssembly) binary
-Before proceeding with any build step, ensure that the WebAssembly (WASM) build is completed. This step is a part of the process detailed in the [Viewer Development Guide](https://github.com/thorvg/thorvg/wiki/Viewer-Development-Guide).
+### Generate WebAssembly code
+1. Setup [Enscripten](https://emscripten.org/docs/getting_started/downloads.html)
 
-```sh
-# Build WASM
-cd ./thorvg
-rm -rf ./build_wasm
-./wasm_build.sh {absolute path}/emsdk/
+* We compile ThorVG to [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly) using Enscripten.
 
-# Our recommendation option in wasm_build.sh is as follows.
-# meson -Db_lto=true -Ddefault_library=static -Dstatic=true -Dloaders="lottie, png, jpg" -Dbindings="wasm_beta" --cross-file /tmp/.wasm_cross.txt build_wasm
+* You can find installation instructions from [Download and install](https://emscripten.org/docs/getting_started/downloads.html)
+> Note: you may need to add one more path.
+>
+>`$ export PATH={absolute path}/emsdk/upstream/bin:$PATH`
+
+2. Build ThorVG
 ```
+# Enter ThorVG directory
+$ cd ./thorvg
+
+# If build_wasm exists, remove it
+$ rm -rf ./build_wasm
+
+# Build ThorVG using Enscripten
+$ ./wasm_build.sh {absolute path}/emsdk/
+```
+* You will get following build results in build_wasm/src/wasm folder
+  * ThorVG WebAssembly code: `thorvg-wasm.wasm`
+  * JavaScript binding: `thorvg-wasm.js` 
 
 Please make sure following file is generated:
 - thorvg-wasm.js (a single file that includes WebAssembly glue code)
