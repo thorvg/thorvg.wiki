@@ -44,6 +44,8 @@ You will have these files on `./dist` folder
 - `lottie-player.cjs.js.map` : source map for lottie-player.cjs.js
 - `lottie-player.d.ts` : TypeScript type declaration file
 
+To verify the results in the web library, you can use three different testing methods.
+
 ### Local test procedures
 
 Build the library in watch mode, which will automatically rebuild it whenever files are changed.
@@ -80,7 +82,7 @@ You can test the [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer) with t
 $ git clone https://github.com/thorvg/thorvg.viewer.git
 
 # Copy the ThorVG WebAssembly code to the thorvg viewer.
-$ cp ./thorvg/build_wasm/src/bindings/wasm/thorvg-wasm.js ./thorvg.viewer
+$ cp ./thorvg/web/dist/lottie-player.js ./thorvg.viewer
 
 # Move to the thorvg.viewer repo and run index.html on your browser
 $ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
