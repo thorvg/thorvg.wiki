@@ -27,10 +27,6 @@ $ ./wasm_build.sh {absolute path}/emsdk/
   * ThorVG WebAssembly code: `thorvg-wasm.wasm`
   * JavaScript binding: `thorvg-wasm.js` 
 
-Please make sure following file is generated:
-- thorvg-wasm.js (a single file that includes WebAssembly glue code)
-
-
 ### Instructions for building the web component
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
 
