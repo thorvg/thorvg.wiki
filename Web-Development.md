@@ -23,8 +23,7 @@ $ rm -rf ./build_wasm
 # Build ThorVG using Enscripten
 $ ./wasm_build.sh {absolute path}/emsdk/
 ```
-* You will get following build results in build_wasm/src/wasm folder
-  * ThorVG js code embedding wasm binary: `thorvg-wasm.js`
+* You will get following build results `thorvg-wasm.js` in build_wasm/src/wasm folder
 
 ### Instructions for building the web component
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
