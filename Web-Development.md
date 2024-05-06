@@ -44,7 +44,7 @@ You will have these files on `./dist` folder
 - `lottie-player.cjs.js.map` : source map for lottie-player.cjs.js
 - `lottie-player.d.ts` : TypeScript type declaration file
 
-### Local testing procedures
+### Local test procedures
 
 Build the library in watch mode, which will automatically rebuild it whenever files are changed.
 
@@ -56,7 +56,7 @@ npm run build:watch
 npx http-server .
 ```
 
-### Testing procedures with frontend frameworks
+### Test procedures with frontend frameworks
 
 Framework testing might be necessary to ensure that new updates do not compromise the library's stability.
 
@@ -71,3 +71,17 @@ Check out these examples; we strongly recommend testing with major frameworks:
 - [React](https://codesandbox.io/p/devbox/thorvg-lottieplayer-react-hkkrq3)
 - [VueJS](https://codesandbox.io/p/devbox/thorvg-lottieplayer-vue-758h3l)
 - [Svelte](https://codesandbox.io/p/devbox/thorvg-lottieplayer-svelte-xd4zp6)
+
+### Test procedures with ThorVG Viewer
+
+You can test the [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer) with the new WebAssembly code.
+```
+# Prepare the thorvg viewer.
+$ git clone https://github.com/thorvg/thorvg.viewer.git
+
+# Copy the ThorVG WebAssembly code to the thorvg viewer.
+$ cp ./thorvg/build_wasm/src/bindings/wasm/thorvg-wasm.js ./thorvg.viewer
+
+# Move to the thorvg.viewer repo and run index.html on your browser
+$ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
+```
