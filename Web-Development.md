@@ -24,8 +24,7 @@ $ rm -rf ./build_wasm
 $ ./wasm_build.sh {absolute path}/emsdk/
 ```
 * You will get following build results in build_wasm/src/wasm folder
-  * ThorVG WebAssembly code: `thorvg-wasm.wasm`
-  * JavaScript binding: `thorvg-wasm.js` 
+  * ThorVG js code embedding wasm binary: `thorvg-wasm.js`
 
 ### Instructions for building the web component
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
