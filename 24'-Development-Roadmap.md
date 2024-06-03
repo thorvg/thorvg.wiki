@@ -10,6 +10,7 @@
 * **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
 ***
 ### **Renderer Improvements**
+* ~~**Viewport clipping**: Optimizing performance by supporting drawing-region set. [Issue #2274](https://github.com/thorvg/thorvg/issues/2274)~~ --Completed--
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 * **Retainable Paints:** The retention of paint renderings, which functions similarly to a scene cache, is not performing as well as we expected. It requires a thorough review and optimization to enhance the animation performance.
 ***
@@ -33,6 +34,10 @@
 ***
 ### **Test-Automation Enhancement**
 * Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
+***
+### **Platforms Support**
+* ~~Support Android Player support.~~  --Completed--
+* Support Flutter Player support
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
