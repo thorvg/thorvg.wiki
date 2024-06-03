@@ -1,7 +1,7 @@
 ### **Lottie Animation Feature Enhancements**
-* ~~**Text:** Integration and support for font features in Lottie animations.~~  --Completed--
-* ~~**Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)~~  --Completed--
-* ~~**Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)~~ --Completed--
+* ~~**Text:** Integration and support for font features in Lottie animations.~~
+* ~~**Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)~~
+* ~~**Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)~~ 
 * **State/Interactivity:** Implementation of the marker features, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/2044)
 * **Layer Effects:** Developing blending/filter properties for richer animation effects. (currently unstable and not-tested fully)
 * **Shape Modifiers:** Developing the shape modifier feature (Merge, Round Corner, Offset, PuckerBloat, ZigZag)
@@ -10,7 +10,7 @@
 * **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
 ***
 ### **Renderer Improvements**
-* ~~**Viewport clipping**: Optimizing performance by supporting drawing-region set. [Issue #2274](https://github.com/thorvg/thorvg/issues/2274)~~ --Completed--
+* ~~**Viewport clipping**: Optimizing performance by supporting drawing-region set. [Issue #2274](https://github.com/thorvg/thorvg/issues/2274)~~
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 * **Retainable Paints:** The retention of paint renderings, which functions similarly to a scene cache, is not performing as well as we expected. It requires a thorough review and optimization to enhance the animation performance.
 ***
@@ -34,10 +34,10 @@
 ***
 ### **Test-Automation Enhancement**
 * **Testing Infra:** Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility 
-* ~~**Performance Test:** Establish a robust performance test tool with Lottie Animation resources. [repo](https://github.com/thorvg/thorvg.web/tree/main/perf-test)~~ --Completed--
+* ~~**Performance Test:** Establish a robust performance test tool with Lottie Animation resources. [repo](https://github.com/thorvg/thorvg.web/tree/main/perf-test)~~
 ***
 ### **Platforms Support**
-* ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~  --Completed--
+* ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~
 * Support Flutter Player support. [repo](https://github.com/thorvg/thorvg.flutter)
 ***
 ### **1.0 Release**
