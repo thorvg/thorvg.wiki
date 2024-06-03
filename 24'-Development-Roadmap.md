@@ -34,6 +34,7 @@
 ***
 ### **Test-Automation Enhancement**
 * Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
+* ~~[Performance-Test](https://github.com/thorvg/thorvg.web/tree/main/perf-test)~~ --Completed--
 ***
 ### **Platforms Support**
 * ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~  --Completed--
