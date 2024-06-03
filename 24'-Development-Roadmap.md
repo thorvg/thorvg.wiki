@@ -36,8 +36,8 @@
 * Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility and performance with Lottie Animation resources.
 ***
 ### **Platforms Support**
-* ~~Support Android Player support.~~  --Completed--
-* Support Flutter Player support
+* ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~  --Completed--
+* Support Flutter Player support. [repo](https://github.com/thorvg/thorvg.flutter)
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
