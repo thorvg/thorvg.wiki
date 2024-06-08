@@ -27,7 +27,7 @@ $ git checkout -b thorvg-v0.13.1
 $ git commit mingw-w64-thorvg/PKGBUILD -m "thorvg; update to 0.13.1"
 $ git push --set-upstream origin thorvg-v0.13.1
 ```
-5. Visit `https://github.com/vtorri/MINGW-packages/pull/new/thorvg-v0.13.1` to create a pull request, follow the instructions wait for the MSYS2 maintainers' review.
+5. Make a pull request, follow the instructions, and wait for the MSYS2 maintainers' review.
 
 ## vcpkg
 1. Fork the vcpkg repo(https://github.com/microsoft/vcpkg) & create a new brunch.
