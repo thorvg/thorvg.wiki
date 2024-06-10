@@ -16,7 +16,7 @@ We primarily rely on GITHUB's automated system to ensure efficient code reviews.
 
 Rely on the system and save your review time. Even if you don't point them out, the system will highlight at least the minimal errors in the PR, and the PR submitter must address these issues first based on the feedback received.
 
-### 2. If you are designated as a reviewer for a PR, please conduct the review based on your maintaining position (refer to the [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS))
+### 2. If you are designated as a reviewer for a PR, please conduct the review based on your maintaining position. (refer to the [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS))
 
 Be aware of which areas (folders or files) you are responsible for, and actively perform code reviews when PR requests pertain to your assigned modules. Maintainers should collaboratively prioritize maintaining their domains and strive to improve functionality and performance.
 
