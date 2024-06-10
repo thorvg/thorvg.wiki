@@ -31,7 +31,7 @@ ThorVG still highly encourages reviews in these cases. However, please consider 
 #### 3.1 If the person who submitted the PR is the maintainer of the module being modified:
 The maintainer likely knows more and has considered more factors than you. Therefore, be cautious that your feedback does not hinder the maintainer's development activities. It is not advisable to interfere with or waste the maintainer's time with unnecessary back-and-forth under the guise of a review.
 
-Thus, if you are unsure, it is recommended not to add feedback. Instead, quietly observe and learn from how the maintainer makes modifications. Of course, questioning to satisfy your curiosity is good, but be aware that suggestions/questions are different. 
+Thus, if you are unsure, it is recommended not to add feedback. Instead, quietly observe and learn from how the maintainer makes modifications. Of course, questioning to satisfy your curiosity is good, but be aware that feedbacks/questions are different. 
 
 Nevertheless, maintainers are human and can occasionally make mistakes. It is crucial to prevent such mistakes from introducing issues into ThorVG. Therefore, cross-reviews among maintainers are meaningful. If you identify a clear logical error, you must point it out. These logical errors include obvious memory violations, performance degradation, program malfunctions, potential/visible bugs, and compatibility issues with specifications, ABI, or API and software design conflicts between modules.
 
