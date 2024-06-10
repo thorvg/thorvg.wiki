@@ -10,10 +10,9 @@ We primarily rely on GITHUB's automated system to ensure efficient code reviews.
 - The responsible person for the modified files is automatically assigned
 - CI automated tests are performed
 
+### 1. We recommend not conducting reviews until the CI automated tests have passed. 
 
-
-
-### 1. We recommend not conducting reviews until the CI automated tests have passed. Rely on the system and save your review time. Even if you don't point them out, the system will highlight at least the minimal errors in the PR, and the PR submitter must address these issues first based on the feedback received.
+Rely on the system and save your review time. Even if you don't point them out, the system will highlight at least the minimal errors in the PR, and the PR submitter must address these issues first based on the feedback received.
 
 ### 2. If you are designated as a reviewer for a PR, please conduct the review based on your maintaining position (refer to the [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS))
 
@@ -23,7 +22,9 @@ To achieve these goals, it is essential not only to prevent errors through code 
 
 Remember that by making your modules' code easy for others to read, you facilitate contributions to ThorVG. If the code becomes increasingly complex and difficult to maintain, it will be eventually deter contributions, leading to the deprecation of the functionality.
 
-### 3. Reviewing a PR when you are not designated as a reviewer or when the PR pertains to an area for which you are not a [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS). ThorVG still highly encourages reviews in these cases. However, please consider the following two scenarios:
+### 3. Reviewing a PR when you are not designated as a reviewer or when the PR pertains to an area for which you are not a [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS). 
+
+ThorVG still highly encourages reviews in these cases. However, please consider the following two scenarios:
 
 #### 3.1 If the person who submitted the PR is the maintainer of the module being modified:
 The maintainer likely knows more and has considered more factors than you. Therefore, be cautious that your feedback does not hinder the maintainer's development activities. It is not advisable to interfere with or waste the maintainer's time with unnecessary back-and-forth under the guise of a review.
