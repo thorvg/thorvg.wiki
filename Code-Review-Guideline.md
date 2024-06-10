@@ -1,4 +1,4 @@
-Hello, to enhance the team's code review efficiency, I would like to share the guidelines for ThorVG's code review policy and provide feedback on potential improvements.
+To enhance the team's code review efficiency, this shares the guidelines for ThorVG's code review policy and provide feedback on potential improvements.
 
 Code reviews are highly encouraged in the ThorVG project. The primary goals of code reviews are as follows:
 
