@@ -33,7 +33,7 @@ The maintainer likely knows more and has considered more factors than you. There
 
 Thus, if you are unsure, it is recommended not to add feedback. Instead, quietly observe and learn from how the maintainer makes modifications. Of course, questioning to satisfy your curiosity is good, but be aware that feedbacks/questions are different. 
 
-Nevertheless, maintainers are human and can occasionally make mistakes. It is crucial to prevent such mistakes from introducing issues into ThorVG. Therefore, cross-reviews among maintainers are meaningful. If you identify a clear logical error, you must point it out. These logical errors include obvious memory violations, performance degradation, program malfunctions, potential/visible bugs, and compatibility issues with specifications, ABI, or API and software design conflicts between modules.
+Nevertheless, maintainers are human and can occasionally make mistakes. It is crucial to prevent such mistakes from introducing issues into ThorVG. Therefore, cross-reviews among maintainers are meaningful. If you identify a clear logical error, you must point it out. These logical errors include obvious memory violations, performance degradation, program malfunctions, potential/visible bugs, and compatibility issues with specifications, ABI, or API breaks and software design conflicts between modules.
 
 If you can suggest cleaner code, feel free to do so. Any improvements should visibly reduce code complexity, such as by removing duplicate or unnecessary code and conditions.
 
