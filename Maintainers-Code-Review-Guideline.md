@@ -37,6 +37,6 @@ Nevertheless, maintainers are human and can occasionally make mistakes. It is cr
 
 If you can suggest cleaner code, feel free to do so. Any improvements should visibly reduce code complexity, such as by removing duplicate or unnecessary code and conditions.
 
-#### 3.2 If the person who submitted the PR is not the maintainer of the module but another module's maintainer or just an external contributor:
+#### 3.2 If the person who submitted the PR is not the maintainer of the module but another module's maintainer in [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS) or just an external contributor:
 - If they are another module's maintainer, perform the review similarly to 3.1.
 - If they are an external contributor, review according to the guidelines outlined in point 2.
