@@ -19,7 +19,9 @@ We primarily rely on GITHUB's automated system to ensure efficient code reviews.
 
 Be aware of which areas (folders or files) you are responsible for, and actively perform code reviews when PR requests pertain to your assigned modules. Maintainers should collaboratively prioritize maintaining their domains and strive to improve functionality and performance.
 
-To achieve these goals, it is essential not only to prevent errors through code reviews but also to consider feature extensions and maintainability in software design and clean code. Please ask about any ambiguous points you have. Also remember that by making your modules' code easy for others to read, you facilitate contributions to ThorVG. If the code becomes increasingly complex and difficult to maintain, it will be eventually deter contributions, leading to the deprecation of the functionality.
+To achieve these goals, it is essential not only to prevent errors through code reviews but also to consider feature extensions and maintainability in software design and clean code. Please ask about any ambiguous points you have and resolve all potential problems in advance as possible.
+
+Remember that by making your modules' code easy for others to read, you facilitate contributions to ThorVG. If the code becomes increasingly complex and difficult to maintain, it will be eventually deter contributions, leading to the deprecation of the functionality.
 
 ### 3. Reviewing a PR when you are not designated as a reviewer or when the PR pertains to an area for which you are not a [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS). ThorVG still highly encourages reviews in these cases. However, please consider the following two scenarios:
 
