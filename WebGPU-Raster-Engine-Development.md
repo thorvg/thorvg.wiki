@@ -9,7 +9,7 @@ webgpu.h -> /usr/local/include/webgpu
 wgpu.h -> /usr/local/include/webgpu
 ```
 
-Next, please download the [wgpu_native.zip](https://github.com/user-attachments/files/15798979/wgpu_native.zip), unzip, copy the pkgconfig(pc) file to the specified location.
+Next, please download the [wgpu_native.zip](https://github.com/user-attachments/files/15798979/wgpu_native.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /usr/loca/lib/pkgconfig
 ```
