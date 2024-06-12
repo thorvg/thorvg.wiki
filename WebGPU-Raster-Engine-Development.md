@@ -2,14 +2,14 @@ ThorVG is currently developing a WebGPU raster backend engine experimentally. Fo
 
 ### Linux (Ubuntu)
 
-Please download the [wgpu_native.zip](https://github.com/user-attachments/files/15798979/wgpu_native.zip), unzip, copy the pkgconfig(pc) file to the specified location.
-```
-wgpu_native.pc -> /usr/loca/lib/pkgconfig
-```
-Next, please download the wgpu-linux-{architecture}-release(debug).zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) and unzip it. Move each of the following files to the system library folder:
-
+Please download the wgpu-linux-{architecture}-release(debug).zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) and unzip it. Move each of the following files to the system library folder:
 ```
 libwgpu_native.so -> /usr/local/lib
 webgpu.h -> /usr/local/include/webgpu
 wgpu.h -> /usr/local/include/webgpu
+```
+
+Next, please download the [wgpu_native.zip](https://github.com/user-attachments/files/15798979/wgpu_native.zip), unzip, copy the pkgconfig(pc) file to the specified location.
+```
+wgpu_native.pc -> /usr/loca/lib/pkgconfig
 ```
