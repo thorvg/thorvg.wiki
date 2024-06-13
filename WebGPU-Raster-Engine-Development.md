@@ -29,3 +29,5 @@ Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachmen
 ```
 wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 ```
+
+Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew`.
