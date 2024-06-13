@@ -25,7 +25,7 @@ webgpu.h -> /opt/homebrew/include/webgpu
 wgpu.h -> /opt/homebrew/include/webgpu
 ```
 
-Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15802847/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15812815/wgpu_native.pc.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 ```
