@@ -33,7 +33,7 @@ wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew` (also in the wgpu_native.pc file).
 
 
-### Build with the Webgpu engine
+### Build with the ThorVG WebGPU engine
 ```
 $meson setup build -Dengines="wg_beta, sw" ...
 ```
