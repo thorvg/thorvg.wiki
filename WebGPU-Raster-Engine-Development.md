@@ -18,16 +18,16 @@ wgpu_native.pc -> /usr/loca/lib/pkgconfig
 
 ### MacOS (Homebrew)
 
-Please download the wgpu-macos-{architecture}-release(debug).zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) and unzip it. Move each of the following files to the system library folder:
+Please download the wgpu-macos-{architecture}-release(debug).zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) and unzip it. Move each of the following files to the system library folder (create the webgpu directory if it doesn't exist):
 ```
 libwgpu_native.dylib -> /opt/homebrew/lib
 webgpu.h -> /opt/homebrew/include/webgpu
 wgpu.h -> /opt/homebrew/include/webgpu
 ```
 
-Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15812815/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15900787/wgpu_native.pc.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 ```
 
-Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew`.
+Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew` (also in the wgpu_native.pc file).
