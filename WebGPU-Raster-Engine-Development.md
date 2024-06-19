@@ -11,7 +11,7 @@ wgpu.h -> /usr/local/include/webgpu
 
 Note that, you can also use `LD_LIBRARY_PATH`, instead of system folder `/usr/local/`, if you are familiar with it.
 
-Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15802847/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15900942/wgpu_native.pc.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /usr/loca/lib/pkgconfig
 ```
