@@ -42,3 +42,43 @@ Now, you can try to launch any examples with the WebGPU raster engine by adding 
 ```
 $ thorvg/builddir/examples/Shapes wg
 ```
+
+### Blend/Composition mechanics
+```
+So - opacity value
+Sc - source color (.rgb of solid color, gradient result, image/scene pixel value)
+Sa - source alpha (.a   of solid color, gradient result, image/scene pixel value)
+Dc - destination color (.rgb value to read from render target)
+Da - destination alpha (.a   value to read from render target)
+Rc - resulting color (.rgb value to write to render target)
+Ra - resulting alpha (.rgb value to write to render target)
+
+Normal shape blend:
+Rc = Sc * Sa * So * 1.0 + Dc * (1.0 - Sa * So)
+Ra =      Sa * So * 1.0 + Da * (1.0 - Sa * So)
+
+Normal image/scene blend:
+Rc = Sc * So * 1.0 + Dc * (1.0 - Sa * So)
+Ra = Sa * So * 1.0 + Da * (1.0 - Sa * So)
+
+// opengl blend func
+glBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA)
+// glsl shape shader output
+return vec4(Sc * Sa * So, Sa * So);
+// glsl image shader output
+return vec4(Sc * So, Sa * So);
+
+// webgpu blend state
+blendState.color.operation = WGPUBlendOperation_Add;
+blendState.color.srcFactor = WGPUBlendFactor_One;
+blendState.color.dstFactor = WGPUBlendFactor_OneMinusSrcAlpha;
+blendState.alpha = blendState.color;
+// wgsl shape shader output
+return vec4f(Sc * Sa * So, Sa * So);
+// wgsl image shader output
+return vec4f(Sc * So, Sa * So);
+// wgsl blend shader output (compute)
+Rc = Sc * So + Dc * (1.0 - Sa * So)
+Ra = Sa * So + Da * (1.0 - Sa * So)
+textureStore(imageDst, id.xy, vec4f(Rc, Ra));
+```
