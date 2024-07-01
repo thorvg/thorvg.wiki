@@ -82,3 +82,66 @@ Rc = Sc * So + Dc * (1.0 - Sa * So)
 Ra = Sa * So + Da * (1.0 - Sa * So)
 textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 ```
+### Shape solid color blend
+
+```
+**Normal**
+Rc = Sc * Sa * So + Dc * (1 - Sa * So)
+Ra =      Sa * So + Da * (1 - Sa * So)
+
+**Add**
+Rc = Sc * Sa * So + Sd
+Ra = 1.0
+
+**Screen**
+Rc = Sc * Sa * So + Dc - Sc * Sa * So * Dc
+Ra = 1.0
+
+**Multiply**
+Rc = Sc * Sa * So * Dc
+Ra = 1.0
+
+**Overlay**
+if (Dc <  0.5) Rc =       2 * Sc * Sa * So * Dc
+if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc * Sa * So) * (1 - Dc)
+Ra = 1.0
+
+**Difference**
+Rc = abs(Sc * Sa * So - Dc)
+Ra = 1.0
+
+**Exclusion**
+Rc = Sc * Sa * So + Dc - 2 * Sc * Sa * So * Dc
+Ra = 1.0
+
+**SrcOver**
+Rc = Sc * Sa * So
+Ra = Sa * So
+
+**Darken**
+Rc = min(Sc * Sa * So, Dc)
+Ra = 1.0
+
+**Lighten**
+Rc = max(Sc * Sa * So, Dc)
+Ra = 1.0
+
+**ColorDodge**
+if (1.0 - Sc * Sa * So >  0.0) Rc = Dc / (1.0 - Sc * Sa * So)
+if (1.0 - Sc * Sa * So >= 0.0) Rc = Dc
+Ra = 1.0
+
+**ColorBurn**
+if (Sc * Sa * So >  0.0) Rc = 1.0 - (1.0 - Dc) / Sc * Sa * So
+if (Sc * Sa * So == 0.0) Rc = 1.0 - (1.0 - Dc)
+Ra = 1.0
+
+**HardLight**
+if (Sc <  0.5) Rc =       2 * Sc * Sa * So * Dc
+if (Sc >= 0.5) Rc = 1.0 - 2 * (1 - Sc * Sa * So) * (1 - Dc)
+Ra = 1.0
+
+**SoftLight**
+Rc = (1.0 - 2 * Sc * Sa * So) * Dc * Dc + (2 * Sc * Sa * So * Dc)
+Ra = 1.0
+```
