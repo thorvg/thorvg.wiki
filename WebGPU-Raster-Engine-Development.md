@@ -86,17 +86,17 @@ textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 
 | Blend Method  | Result color (Rc) | Result alpha (Ra) |
 | ------------- | ------------- |-------------  |
-| Normal | Rc = Sc + Dc * (1 - Sa)  | Ra = Sa + Da * (1 - Sa)  |
-| Add |  Rc = Sc + Sd | Ra = 1.0 |
-| Screen |  Rc = Sc + Dc - Sc * Dc | Ra = 1.0 |
-| Multiply | Rc = Sc * Dc  | Ra = 1.0 |
-| Overlay | if (Dc <  0.5) Rc =       2 * Sc * Dc<br>if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc) | Ra = 1.0 |
-| Difference | Rc = abs(Sc - Dc) | Ra = 1.0 |
-| Exclusion | Rc = Sc + Dc - 2 * Sc * Dc | Ra = 1.0 |
-| SrcOver | Rc = Sc | Ra = Sa |
-| Darken | Rc = min(Sc, Dc) | Ra = 1.0 |
-| Lighten | Rc = max(Sc, Dc) | Ra = 1.0 |
-| ColorDodge | if (1.0 - Sc >  0.0) Rc = Dc / (1.0 - Sc)<br>if (1.0 - Sc >= 0.0) Rc = Dc | Ra = 1.0 |
-| ColorBurn | if (Sc >  0.0) Rc = 1.0 - (1.0 - Dc) / Sc<br>if (Sc == 0.0) Rc = 1.0 - (1.0 - Dc) | Ra = 1.0 |
-| HardLight | if (Sc <  0.5) Rc = 2 * Sc * Dc<br>if (Sc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc) | Ra = 1.0 |
-| SoftLight | Rc = (1.0 - 2 * Sc) * Dc * Dc + (2 * Sc * Dc) | Ra = 1.0 |
+| Normal | `Rc = Sc + Dc * (1 - Sa) ` | Ra = Sa + Da * (1 - Sa)  |
+| Add |  `Rc = Sc + Sd` | Ra = 1.0 |
+| Screen |  `Rc = Sc + Dc - Sc * Dc` | Ra = 1.0 |
+| Multiply | `Rc = Sc * Dc`  | Ra = 1.0 |
+| Overlay | `if (Dc <  0.5) Rc =       2 * Sc * Dc`<br>`if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc)` | Ra = 1.0 |
+| Difference | `Rc = abs(Sc - Dc)` | Ra = 1.0 |
+| Exclusion | `Rc = Sc + Dc - 2 * Sc * Dc` | Ra = 1.0 |
+| SrcOver | `Rc = Sc` | Ra = Sa |
+| Darken | `Rc = min(Sc, Dc`) | Ra = 1.0 |
+| Lighten | `Rc = max(Sc, Dc)` | Ra = 1.0 |
+| ColorDodge | `if (1.0 - Sc >  0.0) Rc = Dc / (1.0 - Sc)`<br>`if (1.0 - Sc >= 0.0) Rc = Dc` | Ra = 1.0 |
+| ColorBurn | `if (Sc >  0.0) Rc = 1.0 - (1.0 - Dc) / Sc`<br>`if (Sc == 0.0) Rc = 1.0 - (1.0 - Dc)` | Ra = 1.0 |
+| HardLight | `if (Sc <  0.5) Rc = 2 * Sc * Dc`<br>`if (Sc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc)` | Ra = 1.0 |
+| SoftLight | `Rc = (1.0 - 2 * Sc) * Dc * Dc + (2 * Sc * Dc)` | Ra = 1.0 |
