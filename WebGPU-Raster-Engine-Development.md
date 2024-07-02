@@ -84,64 +84,19 @@ textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 ```
 ### Shape solid color blend
 
-```
-**Normal**
-Rc = Sc * Sa * So + Dc * (1 - Sa * So)
-Ra =      Sa * So + Da * (1 - Sa * So)
-
-**Add**
-Rc = Sc * Sa * So + Sd
-Ra = 1.0
-
-**Screen**
-Rc = Sc * Sa * So + Dc - Sc * Sa * So * Dc
-Ra = 1.0
-
-**Multiply**
-Rc = Sc * Sa * So * Dc
-Ra = 1.0
-
-**Overlay**
-if (Dc <  0.5) Rc =       2 * Sc * Sa * So * Dc
-if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc * Sa * So) * (1 - Dc)
-Ra = 1.0
-
-**Difference**
-Rc = abs(Sc * Sa * So - Dc)
-Ra = 1.0
-
-**Exclusion**
-Rc = Sc * Sa * So + Dc - 2 * Sc * Sa * So * Dc
-Ra = 1.0
-
-**SrcOver**
-Rc = Sc * Sa * So
-Ra = Sa * So
-
-**Darken**
-Rc = min(Sc * Sa * So, Dc)
-Ra = 1.0
-
-**Lighten**
-Rc = max(Sc * Sa * So, Dc)
-Ra = 1.0
-
-**ColorDodge**
-if (1.0 - Sc * Sa * So >  0.0) Rc = Dc / (1.0 - Sc * Sa * So)
-if (1.0 - Sc * Sa * So >= 0.0) Rc = Dc
-Ra = 1.0
-
-**ColorBurn**
-if (Sc * Sa * So >  0.0) Rc = 1.0 - (1.0 - Dc) / Sc * Sa * So
-if (Sc * Sa * So == 0.0) Rc = 1.0 - (1.0 - Dc)
-Ra = 1.0
-
-**HardLight**
-if (Sc <  0.5) Rc =       2 * Sc * Sa * So * Dc
-if (Sc >= 0.5) Rc = 1.0 - 2 * (1 - Sc * Sa * So) * (1 - Dc)
-Ra = 1.0
-
-**SoftLight**
-Rc = (1.0 - 2 * Sc * Sa * So) * Dc * Dc + (2 * Sc * Sa * So * Dc)
-Ra = 1.0
-```
+| Blend Method  | Result color (Rc) | Result alpha (Ra) |
+| ------------- | ------------- |-------------  |
+| Normal | Rc = Sc + Dc * (1 - Sa)  | Ra = Sa + Da * (1 - Sa)  |
+| Add |  Rc = Sc + Sd | Ra = 1.0 |
+| Screen |  Rc = Sc + Dc - Sc * Dc | Ra = 1.0 |
+| Multiply | Rc = Sc * Dc  | Ra = 1.0 |
+| Overlay | if (Dc <  0.5) Rc =       2 * Sc * Dc<br>if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc) | Ra = 1.0 |
+| Difference | Rc = abs(Sc - Dc) | Ra = 1.0 |
+| Exclusion | Rc = Sc + Dc - 2 * Sc * Dc | Ra = 1.0 |
+| SrcOver | Rc = Sc | Ra = Sa |
+| Darken | Rc = min(Sc, Dc) | Ra = 1.0 |
+| Lighten | Rc = max(Sc, Dc) | Ra = 1.0 |
+| ColorDodge | if (1.0 - Sc >  0.0) Rc = Dc / (1.0 - Sc)<br>if (1.0 - Sc >= 0.0) Rc = Dc | Ra = 1.0 |
+| ColorBurn | if (Sc >  0.0) Rc = 1.0 - (1.0 - Dc) / Sc<br>if (Sc == 0.0) Rc = 1.0 - (1.0 - Dc) | Ra = 1.0 |
+| HardLight | if (Sc <  0.5) Rc = 2 * Sc * Dc<br>if (Sc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc) | Ra = 1.0 |
+| SoftLight | Rc = (1.0 - 2 * Sc) * Dc * Dc + (2 * Sc * Dc) | Ra = 1.0 |
