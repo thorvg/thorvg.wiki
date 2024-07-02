@@ -85,7 +85,7 @@ Rc = Sc * So + Dc * (1.0 - Sa * So)
 Ra = Sa * So + Da * (1.0 - Sa * So)
 textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 ```
-### Shape solid color blend
+### Blend func
 
 | Blend Method  | Result color (Rc) | Result alpha (Ra) |
 | ------------- | ------------- |-------------  |
