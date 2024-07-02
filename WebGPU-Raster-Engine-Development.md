@@ -45,13 +45,16 @@ $ thorvg/builddir/examples/Shapes wg
 
 ### Blend/Composition mechanics
 ```
-So - opacity value
-Sc - source color (.rgb of solid color, gradient result, image/scene pixel value)
-Sa - source alpha (.a   of solid color, gradient result, image/scene pixel value)
+Ic - input color (.rgb of solid color, gradient result, image/scene pixel value)
+Ia - input alpha (.a   of solid color, gradient result, image/scene pixel value)
+So - input opacity value
+
+Sc - source color (.rgb of input color after pre-contions transform)
+Sa - source alpha (.a   of input color after pre-contions transform)
 Dc - destination color (.rgb value to read from render target)
 Da - destination alpha (.a   value to read from render target)
-Rc - resulting color (.rgb value to write to render target)
-Ra - resulting alpha (.a value to write to render target)
+Rc - resulting color (.rgb value to write to render target, can be midifien by post-condition transfromation)
+Ra - resulting alpha (.a value to write to render target, can be midifien by post-condition transfromation)
 
 Normal shape blend:
 Rc = Sc * Sa * So * 1.0 + Dc * (1.0 - Sa * So)
