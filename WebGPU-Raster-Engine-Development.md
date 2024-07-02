@@ -86,7 +86,7 @@ Ra = Sa * So + Da * (1.0 - Sa * So)
 textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 ```
 ### Blend pre-conditions
-| Fill type | Source color (Sc) | Source alpha (Ra) |
+| Fill type | Source color (Sc) | Source alpha (Sa) |
 | ------------- | ------------- |-------------  |
 | Solid | `Sc = Ic * Ia * So` | `Sc = Ia * So` |
 | Gradient | `Sc = Ic * Ia * So` | `Sc = Ia * So`   |
