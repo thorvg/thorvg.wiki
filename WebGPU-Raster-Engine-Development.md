@@ -96,7 +96,7 @@ textureStore(imageDst, id.xy, vec4f(Rc, Ra));
 | Overlay | `if (Dc <  0.5) Rc =       2 * Sc * Dc`<br>`if (Dc >= 0.5) Rc = 1.0 - 2 * (1 - Sc) * (1 - Dc)` | Ra = 1.0 |
 | Difference | `Rc = abs(Sc - Dc)` | Ra = 1.0 |
 | Exclusion | `Rc = Sc + Dc - 2 * Sc * Dc` | Ra = 1.0 |
-| SrcOver | `Rc = Sc` | Ra = Sa |
+| SrcOver | `Rc = Sc` | Ra = **Sa** |
 | Darken | `Rc = min(Sc, Dc`) | Ra = 1.0 |
 | Lighten | `Rc = max(Sc, Dc)` | Ra = 1.0 |
 | ColorDodge | `if (1.0 - Sc >  0.0) Rc = Dc / (1.0 - Sc)`<br>`if (1.0 - Sc >= 0.0) Rc = Dc` | Ra = 1.0 |
