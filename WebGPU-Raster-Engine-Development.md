@@ -51,7 +51,7 @@ Sa - source alpha (.a   of solid color, gradient result, image/scene pixel value
 Dc - destination color (.rgb value to read from render target)
 Da - destination alpha (.a   value to read from render target)
 Rc - resulting color (.rgb value to write to render target)
-Ra - resulting alpha (.rgb value to write to render target)
+Ra - resulting alpha (.a value to write to render target)
 
 Normal shape blend:
 Rc = Sc * Sa * So * 1.0 + Dc * (1.0 - Sa * So)
