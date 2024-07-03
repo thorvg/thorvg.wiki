@@ -34,8 +34,8 @@
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in [Issue #1605](https://github.com/thorvg/thorvg/issues/1605)
 ***
 ### **Test-Automation Enhancement**
-* **Testing Infra:** Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility 
 * ~~**Performance Test:** Establish a robust performance test tool with Lottie Animation resources. [repo](https://github.com/thorvg/thorvg.web/tree/main/perf-test)~~
+* **Testing Infra:** Establish a robust testing infrastructure specifically designed to evaluate ThorVG's compatibility 
 ***
 ### **Platforms Support**
 * ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~
