@@ -18,7 +18,7 @@
 * **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
 ***
 ### **GL Raster Backend Development**
-* **Current Status:** Actively working on the GL Raster Backend engine. [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)
+* ~~**Current Status:** Actively working on the GL Raster Backend engine. [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)~~
 ***
 ### **Software Raster Enhancements**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
@@ -29,7 +29,8 @@
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
 ***
-### **TVG Window Port**
+### **TVG Window Port / UI Toolkits**
+* ~~**Examples:** Replace the UI framework EFL with SDL for easier portability, as discussed in [Issue #1244](https://github.com/thorvg/thorvg/issues/1244)~~
 * **New Feature:** Implementing a window layer for ThorVG, as discussed in [Issue #1605](https://github.com/thorvg/thorvg/issues/1605)
 ***
 ### **Test-Automation Enhancement**
