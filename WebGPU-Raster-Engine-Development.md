@@ -40,5 +40,5 @@ $meson setup builddir -Dengines="wg_beta, sw" -Dexamples=true ...
 ```
 Now, you can try to launch any examples with the WebGPU raster engine by adding the `wg` argument. For example:
 ```
-$ thorvg/builddir/examples/Shapes wg
+$ thorvg/builddir/examples/Shape wg
 ```
