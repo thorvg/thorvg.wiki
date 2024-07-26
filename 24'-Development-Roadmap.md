@@ -4,7 +4,7 @@
 * ~~**Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)~~ 
 * **State/Interactivity:** Implementation of the marker features, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/2044)
 * **Layer Effects:** Developing blending/filter properties for richer animation effects. (currently unstable and not-tested fully)
-* **Shape Modifiers:** Developing the shape modifier feature (Merge, Round Corner, Offset, PuckerBloat, ZigZag) at [Issue #2330](https://github.com/thorvg/thorvg/issues/2230)
+* **Shape Modifiers:** Support the shape modifier features. (Merge, Round Corner, Offset, PuckerBloat, ZigZag) at [Issue #2330](https://github.com/thorvg/thorvg/issues/2230)
 ***
 ### **SVG Feature Enhancements**
 * **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
