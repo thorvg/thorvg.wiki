@@ -63,11 +63,9 @@ $ cd ports/thorvg
 > Modify `portfile.cmake`, replace the `SHA512` value in `vcpkg_from_github` with the `Actual hash` value in the error message.
 5. Follow the instructions to push the PR and wait for the vcpkg maintainers' review.
 ```
+$./vcpkg x-add-version --all
 $ git add * 
 $ git commit -m "[thorvg] update to 0.13.1"
-$ vcpkg x-add-version --all 
-$ git add *
-$ git commit -m "[thorvg] baseline"
 ```
 ## Conan
 1. Fork the conan-center-index repo (https://github.com/conan-io/conan-center-index) & create a new branch:
