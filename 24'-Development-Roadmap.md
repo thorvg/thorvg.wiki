@@ -45,4 +45,4 @@
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
-![image](https://github.com/user-attachments/assets/246d09ae-2afb-4db4-bcbb-83674ef1da58)
+![image](https://github.com/user-attachments/assets/d1d60195-bfd9-4be6-88e7-015b6e6e51f6)
