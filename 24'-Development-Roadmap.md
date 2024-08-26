@@ -40,6 +40,7 @@
 ### **Platforms Support**
 * ~~Support Android Player support. [repo](https://github.com/thorvg/thorvg.android)~~
 * Support Flutter Player support. [repo](https://github.com/thorvg/thorvg.flutter)
+* Support Swift Player support. [repo](https://github.com/thorvg/thorvg.swift)
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
