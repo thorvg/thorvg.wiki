@@ -30,7 +30,7 @@ We can use [npm](https://www.npmjs.com/package/npm) package manager to build and
 
 ```sh
 # Enter the ThorVG web directory
-cd ./web
+cd ./thorvg.web
 
 # Build library
 npm run build
