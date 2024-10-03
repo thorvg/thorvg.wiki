@@ -7,7 +7,7 @@
 * **Shape Modifiers:** Support the shape modifier features. tracking progress at [Issue #2330](https://github.com/thorvg/thorvg/issues/2230)
 ***
 ### **SVG Feature Enhancements**
-* **Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)
+* ~~**Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)~~
 ***
 ### **Renderer Improvements**
 * ~~**Viewport clipping**: Optimizing performance by supporting drawing-region set. [Issue #2274](https://github.com/thorvg/thorvg/issues/2274)~~
