@@ -3,8 +3,8 @@
 * ~~**Slot Overriding:** Adding support for property overriding, detailed in [Issue #1808](https://github.com/thorvg/thorvg/issues/1808)~~
 * ~~**Expression:** Implementation of the expression feature, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/1640)~~ 
 * ~~**State/Interactivity:** Implementation of the marker features, tracking progress at [Issue #1640](https://github.com/thorvg/thorvg/issues/2044)~~
+* ~~**Shape Modifiers:** Support the shape modifier features. tracking progress at [Issue #2330](https://github.com/thorvg/thorvg/issues/2230)~~
 * **Layer Effects:** Developing blending/filter properties for richer animation effects. [Issue #2718](https://github.com/thorvg/thorvg/issues/2718)
-* **Shape Modifiers:** Support the shape modifier features. tracking progress at [Issue #2330](https://github.com/thorvg/thorvg/issues/2230)
 ***
 ### **SVG Feature Enhancements**
 * ~~**Text:** Integration and support for embedded font features in SVG [Issue #1897](https://github.com/thorvg/thorvg/issues/1897)~~
