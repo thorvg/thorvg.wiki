@@ -24,7 +24,7 @@
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
 ***
 ### **Filter Effects**
-* **Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters. [Issue #374](https://github.com/thorvg/thorvg/issues/374)
+* ~~**Features:** Incorporation of Blur, Drop Shadow, and Inner Shadow filters. [Issue #374](https://github.com/thorvg/thorvg/issues/374)~~
 ***
 ### **Web Toolkit Improvements**
 * **Objective:** Focus on enhancing the thorvg toolkit capabilities and performance of the ThorVG Web rendering performance.
