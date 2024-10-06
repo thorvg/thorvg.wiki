@@ -20,7 +20,7 @@ $ cd ./thorvg
 # If build_wasm exists, remove it
 $ rm -rf ./build_wasm
 
-# Build ThorVG using Enscripten
+# Build ThorVG using Emscripten
 $ ./wasm_build.sh {absolute path}/emsdk/
 ```
 * You will get following build results `thorvg-wasm.js` in build_wasm/src/wasm folder
