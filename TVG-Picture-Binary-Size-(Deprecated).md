@@ -1,3 +1,5 @@
+# Note: This feature will be removed in version 1.0.
+
 * Tested on ThorVG v0.5
 
 ![tvg_picture](https://user-images.githubusercontent.com/3711518/130417521-fcfca6b8-c117-45d6-94e9-fa1db14480cd.jpg)
