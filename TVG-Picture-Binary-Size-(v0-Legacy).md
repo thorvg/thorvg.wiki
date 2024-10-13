@@ -1,4 +1,4 @@
-# Note: This feature is supported in ThorVG v0
+# Note: This feature is supported in ThorVG version 0.
 
 * Tested on ThorVG v0.5
 
