@@ -36,7 +36,7 @@ Note that if your macOS has an Intel CPU chipset, please use the library directo
 
 
 ### Build with the ThorVG WebGPU engine
-Once you have installed `wgpu_native` following the above instructions, please enable `wg_beta` in the Meson configuration when building the ThorVG engine.
+Once you have installed `wgpu_native` following the above instructions, please enable `wg` in the Meson configuration when building the ThorVG engine.
 ```
 $meson setup builddir -Dengines="wg, sw" -Dexamples=true ...
 ```
