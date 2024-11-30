@@ -15,7 +15,7 @@
 * **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 ***
 ### **WebGPU Raster Backend Development**
-* **Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)
+* ~~**Current Status:** Actively working on the WebGPU Raster Backend engine. [Issue #1479](https://github.com/thorvg/thorvg/issues/1479)~~
 ***
 ### **GL Raster Backend Development**
 * ~~**Current Status:** Actively working on the GL Raster Backend engine. [Issue #1687](https://github.com/thorvg/thorvg/issues/1687)~~
