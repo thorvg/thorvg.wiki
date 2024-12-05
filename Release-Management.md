@@ -42,4 +42,43 @@ TBD
 
 # ThorVG Release Task Process
 
-TBD
+### 1. Build & Functional Test
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true
+```
+Check Points:
+* Build Error, Warnings
+* Examples All (SW)
+* Examples Lottie (SW)   //Test with multiple Lottie presets
+* Examples SVG (SW)
+* Examples All (GL)
+* Examples ALl (WG)
+
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true
+```
+Check Points: SIMD
+* Examples Lottie (SW)
+* Examples Performance (SW)
+
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dextra=""
+```
+Check Points: Lottie Expressions Disable
+* Examples Lottie (SW)
+
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dstatic=true
+```
+Check Points:
+* Any Compile Warnings / Errors
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dthreads=false
+```
+Check Points:
+* Any Compile Warnings / Errors
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dthreads=false -Dstatic=true
+```
+Check Points:
+* Any Compile Warnings / Errors
