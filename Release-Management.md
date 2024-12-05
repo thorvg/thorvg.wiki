@@ -42,3 +42,5 @@ Since ThorVG in its 0th generation follows a fast and frequent development and d
 TBD
 
 # ThorVG Release Task Process
+
+TBD
