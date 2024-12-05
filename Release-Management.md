@@ -1,6 +1,6 @@
 This document provides an overview of the ThorVG release management.
 
-# Versioning / Release Plan
+# Versioning Plan Policy
 
 ThorVG uses a versioning system with three levels: **Major**, **Minor**, and **Micro**. Each level has the following significance:
 
