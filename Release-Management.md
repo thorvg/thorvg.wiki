@@ -1,4 +1,11 @@
-This document provides an overview of the ThorVG release management.
+This document provides an overview of the ThorVG release management. The information about ThorVG's official release managers is as follows:
+
+## ThorVG
+* [Hermet Park](https://github.com/hermet)
+* [Mira Grundzinska](https://github.com/mgrudzinska)
+
+## ThorVG.Web/Viewer
+* [Jinny You](https://github.com/tinyjin)
 
 # Versioning / Release Policy
 
@@ -15,3 +22,5 @@ The primary purpose of a Minor version is to introduce new features, improve exi
 ## Micro
 
 The Micro version is updated to improve software stability by addressing bugs. In some cases, patches for performance improvements, functionality enhancements, or portability updates may also be included in a micro version update. However, these changes must naturally improve the software without requiring API additions or modifications. It is essential to consider that developers using ThorVG should not need to modify or upgrade their development infrastructure to integrate a new micro version. In other words, patches that would necessitate such changes should not be included in micro version updates. Since ThorVG in its 0th generation follows a fast and frequent development and deployment policy, Micro updates are typically **released weekly** to include bug fixes. However, if there are few or trivial improvements during a given week, the update may be skipped. In cases where critical issues affecting real products using ThorVG need urgent resolution, an unplanned release can be performed immediately upon user request. Such actions are determined on a case-by-case basis through collaboration with the release manager. Please note this as a [Reference](https://github.com/thorvg/thorvg/releases/tag/v0.15.5).
+
+# Version Synchronizing with Web/Viewer
