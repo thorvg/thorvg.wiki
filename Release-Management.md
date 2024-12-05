@@ -1,3 +1,5 @@
+# Introduction
+
 This document provides an overview of the ThorVG release management. The information about ThorVG's official release managers are as follows:
 
 ### ThorVG
