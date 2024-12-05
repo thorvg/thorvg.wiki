@@ -42,7 +42,7 @@ TBD
 
 # ThorVG Release Task Process
 
-## 0. Cherry-Pick Pathces
+## 0. Cherry-Pick Patches
 
 For the release, the necessary patches are cherry-picked from the **main** branch to the branch designated for release. During this process, conflicts may arise if the patches do not merge smoothly. In such cases, you can either resolve the issues directly by your side, or seek assistance from the commit author with delaying the release. Alternatively (though not recommended), you could report the issue and skip applying the patch for now, with the plan to address it later.
 
@@ -176,7 +176,7 @@ Check Points:
 * Example Lottie (GL)
 * Example Lottie (WG)
 
-## 5. Push to the remote server
+## 5. Release!
 
 Everything is okay, Tag the new version and push it to the remote branch on the server. You can release the new version through the [Github release](https://github.com/thorvg/thorvg/releases) page.
 
