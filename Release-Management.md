@@ -176,6 +176,6 @@ Check Points:
 * Example Lottie (GL)
 * Example Lottie (WG)
 
-## 5. Release!
+## 5. Release
 
 Everything is okay, Tag the new version and push the updated branch & tag to the remote branch on the server. After that, you can release the new version through the [Github release](https://github.com/thorvg/thorvg/releases) page.
