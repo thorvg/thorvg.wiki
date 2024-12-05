@@ -1,10 +1,10 @@
 This document provides an overview of the ThorVG release management. The information about ThorVG's official release managers is as follows:
 
-## ThorVG
+### ThorVG
 * [Hermet Park](https://github.com/hermet)
 * [Mira Grundzinska](https://github.com/mgrudzinska)
 
-## ThorVG.Web/Viewer
+### ThorVG.Web/Viewer
 * [Jinny You](https://github.com/tinyjin)
 
 # Versioning / Release Policy
