@@ -48,7 +48,13 @@ For the release, the necessary patches are cherry-picked from the **main** branc
 
 Once all the necessary patches have been cherry-picked, please update the version. You can modify the `meson.build` file with the new version information:
 
-![image](https://github.com/user-attachments/assets/19f96cea-af4d-4cca-a741-ae9e543ef583)
+```
+project('thorvg',
+        'cpp',
+        default_options : ['buildtype=debugoptimized', 'b_sanitize=none', 'werror=false', 'optimization=3', 'cpp_std=c++14', 'strip=true'],
+        version : '0.15.5', <--- bump up version
+        license : 'MIT')
+```
 
 ## 1. Build & Functional Test
 ### a. Basic
