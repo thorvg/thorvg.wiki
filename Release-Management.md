@@ -29,11 +29,11 @@ The Micro version is updated to improve software stability by addressing bugs. I
 
 Please ensure that patches causing side effects are not included in this release. If such a patch is identified during testing, you can:
 
-a. Immediately address and include the fix and release.
-b. Report the issue and delay the release.
-c. Report the issue, exclude the patch and release.
+1. Immediately address and include the fix and release.
+2. Report the issue and delay the release.
+3. C.Report the issue, exclude the patch and release.
 
-For option c, please note that excluding the patch might complicate the management of the release branch, so it should be considered only as a last resort.
+For option 3, please note that excluding the patch might complicate the management of the release branch, so it should be considered only as a last resort.
 
 Since ThorVG in its 0th generation follows a fast and frequent development and deployment policy, Micro updates are typically **released weekly** to include bug fixes. However, if there are few or trivial improvements during a given week, the update may be skipped. In cases where critical issues affecting real products using ThorVG need urgent resolution, an unplanned release can be performed immediately upon user request. Such actions are determined on a case-by-case basis through collaboration with the release manager. Please note this as a [Reference](https://github.com/thorvg/thorvg/releases/tag/v0.15.5).
 
