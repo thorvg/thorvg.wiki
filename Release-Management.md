@@ -168,10 +168,11 @@ Check Points:
 Since ThorVG is a portable library, it needs to be tested on multiple platform targets to ensure compatibility. As part of the release process, it is recommended to perform build and runtime tests on at least three platforms: **Mac**, **Ubuntu**, and **Windows** for now. However, if conducting full tests on every platform is too challenging, an alternative approach could be to perform all tests on one primary platform and only execute basic test on the other platforms as a compromise. Here is the recommended basic test:
 
 ```
-$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dtests=true
 ```
 Check Points:
 * Build Error, Warnings
+* Test Pass
 * Example Lottie (SW)
 * Example Lottie (GL)
 * Example Lottie (WG)
