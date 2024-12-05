@@ -36,7 +36,7 @@ For option 3, please note that excluding the patch might complicate the manageme
 
 Since ThorVG in its 0th generation follows a fast and frequent development and deployment policy, Micro updates are typically **released weekly** to include bug fixes. However, if there are few or trivial improvements during a given week, the update may be skipped. In cases where critical issues affecting real products using ThorVG need urgent resolution, an unplanned release can be performed immediately upon user request. Such actions are determined on a case-by-case basis through collaboration with the release manager. Please note this as a [Reference](https://github.com/thorvg/thorvg/releases/tag/v0.15.5).
 
-# Integration with Web/Viewer
+# Synchronizing to Web/Viewer
 
 TBD
 
