@@ -134,5 +134,23 @@ Check Points:
 
 ### 3. Threading Violation Test
 
-TBD
+*a. Default *
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread"
+```
+Check Points:
+* Test Pass & Sanitizer Error Report
+* Examples All (SW) & Sanitizer Report
+* Examples All (GL) & Sanitizer Report
+* Examples All (WG) & Sanitizer Report
+
+*b. Static loaders*
+```
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread" -Dstatic=false
+```
+Check Points:
+* Test Pass & Sanitizer Error Report
+* Examples PictureJpg, PicturePng, PictureWebp (SW) & Sanitizer Report
+* Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
+* Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
