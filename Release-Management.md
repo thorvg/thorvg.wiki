@@ -2,7 +2,6 @@ This document provides an overview of the ThorVG release management. The informa
 
 ### ThorVG
 * [Hermet Park](https://github.com/hermet)
-* [Mira Grundzinska](https://github.com/mgrudzinska)
 
 ### ThorVG.Web
 * [Jinny You](https://github.com/tinyjin)
