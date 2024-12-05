@@ -42,6 +42,14 @@ TBD
 
 # ThorVG Release Task Process
 
+## 0. Cherry-Pick Pathces
+
+For the release, the necessary patches are cherry-picked from the **main** branch to the branch designated for release. During this process, conflicts may arise if the patches do not merge smoothly. In such cases, you can either resolve the issues directly by your side, or seek assistance from the commit author with delaying the release. Alternatively (though not recommended), you could report the issue and skip applying the patch for now, with the plan to address it later.
+
+Once all the necessary patches have been cherry-picked, please update the version. You can modify the `meson.build` file with the new version information:
+
+![image](https://github.com/user-attachments/assets/19f96cea-af4d-4cca-a741-ae9e543ef583)
+
 ## 1. Build & Functional Test
 ### a. Basic
 ```
@@ -167,3 +175,8 @@ Check Points:
 * Example Lottie (SW)
 * Example Lottie (GL)
 * Example Lottie (WG)
+
+## 5. Push to the remote server
+
+Everything is okay, Tag the new version and push it to the remote branch on the server. You can release the new version through the [Github release](https://github.com/thorvg/thorvg/releases) page.
+
