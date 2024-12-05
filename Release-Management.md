@@ -31,7 +31,7 @@ Please ensure that patches causing side effects are not included in this release
 
 1. Immediately address and include the fix and release.
 2. Report the issue and delay the release.
-3. C.Report the issue, exclude the patch and release.
+3. Report the issue, exclude the patch and release.
 
 For option 3, please note that excluding the patch might complicate the management of the release branch, so it should be considered only as a last resort.
 
