@@ -42,8 +42,8 @@ TBD
 
 # ThorVG Release Task Process
 
-### 1. Build & Functional Test
-*a. Basic*
+## 1. Build & Functional Test
+###a. Basic
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true
 ```
@@ -55,7 +55,7 @@ Check Points:
 * Examples All (GL)
 * Examples ALl (WG)
 
-*b. SIMD*
+###b. SIMD
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true
 ```
@@ -63,28 +63,28 @@ Check Points:
 * Examples Lottie (SW)
 * Examples Performance (SW)
 
-*c. Lottie Expressions Disable*
+###c. Lottie Expressions Disable
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dextra=""
 ```
 Check Points:
 * Examples Lottie (SW)
 
-*d. Static Loaders*
+###d. Static Loaders
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dstatic=true
 ```
 Check Points:
 * Any Compile Warnings / Errors
 
-*e. Threading Off*
+###e. Threading Off
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dthreads=false
 ```
 Check Points:
 * Any Compile Warnings / Errors
 
-*f. Threading Off + Static Loaders*
+###f. Threading Off + Static Loaders
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dthreads=false -Dstatic=true
 ```
@@ -92,7 +92,8 @@ Check Points:
 * Any Compile Warnings / Errors
 
 ### 2. Memory Violation Test
-*a. Basic*
+
+###a. Basic
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="address,undefined"
 ```
@@ -102,7 +103,7 @@ Check Points:
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
-*b. Static Loaders*
+###b. Static Loaders
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="address,undefined" -Dstatic=true
 ```
@@ -112,7 +113,7 @@ Check Points:
 * Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
-*c. Threading Off*
+###c. Threading Off
 ```
 & meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="address,undefined" -Dthreads=false
 ```
@@ -122,7 +123,7 @@ Check Points:
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
-*d. Static Loader + Threading Off *
+###d. Static Loader + Threading Off
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="address,undefined" -Dthreads=false -Dstatic=false
 ```
@@ -132,9 +133,9 @@ Check Points:
 * Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
-### 3. Threading Violation Test
+## 3. Threading Violation Test
 
-*a. Default *
+###a. Default 
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread"
 ```
@@ -144,7 +145,7 @@ Check Points:
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
-*b. Static loaders*
+###b. Static loaders
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread" -Dstatic=false
 ```
