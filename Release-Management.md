@@ -103,7 +103,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dt
 Check Points:
 * Any Compile Warnings / Errors
 
-### 2. Memory Violation Test
+## 2. Memory Violation Test
 
 ### a. Basic
 ```
