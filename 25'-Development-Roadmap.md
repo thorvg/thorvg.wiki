@@ -13,7 +13,7 @@
 ***
 ### **Rasterizer**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
-* **Binary Shader Support:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
+* **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
 ***
 ### **Web**
 * **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs.
