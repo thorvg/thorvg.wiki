@@ -17,6 +17,9 @@
 ### **Web**
 * **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs.
 ***
+### **Design**
+* **Dynamic Linking Modules: JPG, WEBP, PNG, LOTTIE, JERRYSCRIPT, TTF can be loaded with the runtime linking.
+***
 ### **Infra**
 * **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
 * **rpm:** Support the official debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
