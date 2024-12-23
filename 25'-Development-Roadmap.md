@@ -1,16 +1,17 @@
 ### **Features**
 - **Binary Format:** Support for a new optimized binary format aligned with the ThorVG Animation specification.
 - **Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731)
+- **Lottie:** Expressions engine support enhancement [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 
-### **Renderer**
+### **Rendering**
 - **Task-Scheduling:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 - **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - **Memory Mgmt:** Support integrtion with a System's coherent memory management. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
 ***
 ### **Rasterizer**
-* **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
-* **Binary Shader Support:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
+* **SIMD Operations (SW):** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
+* **Binary Shader Support (GL, WG):** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
 ***
 ### **Web**
 * **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs.
