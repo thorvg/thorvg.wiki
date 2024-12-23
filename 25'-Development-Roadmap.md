@@ -17,7 +17,7 @@
 ### **Web**
 * **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs.
 ***
-### **Design**
+### **Architecture**
 * **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking.
 ***
 ### **Infra**
