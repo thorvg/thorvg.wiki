@@ -9,7 +9,8 @@
 - **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - **Memory Mgmt:** Support integration with a System's coherent memory management. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
-- **SceneEffect:** Support Post-processing effects by gl, wg engines. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054) 
+- **SceneEffect:** Support Post-processing effects by gl, wg engines. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
+- **Multi-Threading:** Support Multi-threading by WebGPU engine.
 ***
 ### **Rasterizer**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
