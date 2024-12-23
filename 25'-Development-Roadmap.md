@@ -19,6 +19,7 @@
 ### **Infra**
 * **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
 * **rpm:** Support the official debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
+* **brew:** Support the official homebrew package. [Issue #1722](https://github.com/thorvg/thorvg/issues/1722)
 ***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
