@@ -10,7 +10,7 @@
 - **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 - **Memory Mgmt:** Support integration with a System's coherent memory management. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
-- **Multi-Threading:** Support Multi-threading by WebGPU engine.
+- **Multi-Threading:** Support Multi-threading WebGPU engine.
 ***
 ### **Rasterizer**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
