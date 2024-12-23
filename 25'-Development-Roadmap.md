@@ -18,7 +18,7 @@
 ***
 ### **Infra**
 * **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
-
+***
 ### **1.0 Release**
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
