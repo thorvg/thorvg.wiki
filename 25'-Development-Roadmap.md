@@ -1,5 +1,5 @@
 ### **Features**
-- **Binary Format Support:** Support for a new optimized binary format aligned with the ThorVG Animation specification.
+- **Binary Format:** Support for a new optimized binary format aligned with the ThorVG Animation specification.
 - **Font Rendering:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731)
 
 ### **Renderer**
