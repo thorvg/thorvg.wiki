@@ -3,13 +3,13 @@
 - **Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - **Lottie:** Support MergePath feature. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
+- **SceneEffect:** Support Post-processing effects by gl, wg engines. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 
 ### **Rendering**
 - **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 - **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - **Memory Mgmt:** Support integration with a System's coherent memory management. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
-- **SceneEffect:** Support Post-processing effects by gl, wg engines. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 - **Multi-Threading:** Support Multi-threading by WebGPU engine.
 ***
 ### **Rasterizer**
