@@ -6,7 +6,7 @@
 - **Lottie:** Support MergePath feature. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 - **SceneEffect:** Support Post-processing effects by gl, wg engines. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 - **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
-
+***
 ### **Optimization**
 - **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
