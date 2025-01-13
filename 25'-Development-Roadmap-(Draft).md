@@ -1,5 +1,5 @@
 ### **Features**
-- **Binary Format:** Support for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
+- **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
 - **Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - **Lottie:** Add TrimPath Filling support.
@@ -13,6 +13,7 @@
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
 - **Multi-Threading:** Support Multi-threading WebGPU engine.
 - **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
+- **Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 ***
 ### **Render Backends**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
