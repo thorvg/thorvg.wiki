@@ -17,7 +17,7 @@
 * **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
 ***
 ### **Web**
-* **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. https://github.com/thorvg/thorvg/issues/2736
+* **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. [Issue #2736]
 ***
 ### **Architecture**
 * **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking.
