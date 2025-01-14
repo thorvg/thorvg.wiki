@@ -15,11 +15,11 @@
 - **Multi-Threading:** Support Multi-threading WebGPU engine.
 - **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
 - **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
-- **WebGPU:** Some approaches of performance tuning about the memory mgmt and context switching [Issue #3127](https://github.com/thorvg/thorvg/issues/3127)
 ***
 ### **Render Backends**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
 * **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
+- **WebGPU:** Some approaches of performance tuning about the memory mgmt and context switching [Issue #3127](https://github.com/thorvg/thorvg/issues/3127)
 ***
 ### **Web**
 * **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. [Issue #2736](https://github.com/thorvg/thorvg/issues/2736)
