@@ -82,10 +82,30 @@ You can test the [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer) with t
 $ git clone https://github.com/thorvg/thorvg.viewer.git
 
 # Copy the ThorVG WebAssembly code to the thorvg viewer.
-```sh
 cd ./thorvg.web
 cp ./dist/thorvg-wasm.wasm ./dist/lottie-player.js /path/to/thorvg.viewer
 
 # Move to the thorvg.viewer repo and run index.html on your browser
 $ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
 ```
+
+# Performance test with ThorVG perf-test
+
+You can test the latest WASM binary with hosted perf-test [here](https://thorvg-perf-test.vercel.app/).
+
+1. Proceed `Instructions for building the web component` part
+2. Build local perf-test
+    
+    ```cpp
+    # Install local lottie-player component in perf-test
+    cd ./thorvg.web/perf-test
+    npm install --save ../
+    
+    # Build perf-test
+    npm run build
+    
+    # After Build step, you should have ./out directory in ./perf-test
+    
+    # Host index.html from perf-test directory
+    {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./out/index.html
+    ```
