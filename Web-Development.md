@@ -96,16 +96,16 @@ You can test the latest WASM binary with hosted perf-test [here](https://thorvg-
 1. Proceed `Instructions for building the web component` part
 2. Build local perf-test
     
-    ```cpp
-    # Install local lottie-player component in perf-test
-    cd ./thorvg.web/perf-test
-    npm install --save ../
+```sh
+# Install local lottie-player component in perf-test
+cd ./thorvg.web/perf-test
+npm install --save ../
     
-    # Build perf-test
-    npm run build
+# Build perf-test
+npm run build
     
-    # After Build step, you should have ./out directory in ./perf-test
+# After Build step, you should have ./out directory in ./perf-test
     
-    # Host index.html from perf-test directory
-    {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./out/index.html
-    ```
+# Host index.html from perf-test directory
+{absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./out/index.html
+```
