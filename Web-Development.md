@@ -66,7 +66,7 @@ You can replace it with your own library path:
 ```sh
 cd /path/to/any/npm-project
 npm uninstall @thorvg/lottie-player
-npm install /path/to/thorvg/web
+npm install /path/to/thorvg.web
 ```
 
 Check out these examples; we strongly recommend testing with major frameworks:
@@ -82,7 +82,10 @@ You can test the [ThorVG Viewer](https://github.com/thorvg/thorvg.viewer) with t
 $ git clone https://github.com/thorvg/thorvg.viewer.git
 
 # Copy the ThorVG WebAssembly code to the thorvg viewer.
-$ cp ./thorvg/web/dist/lottie-player.js ./thorvg.viewer
+```sh
+cd ./thorvg.web
+cp ./dist/thorvg-wasm.wasm ./dist/lottie-player.js /path/to/thorvg.viewer
+```
 
 # Move to the thorvg.viewer repo and run index.html on your browser
 $ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
