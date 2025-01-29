@@ -85,7 +85,6 @@ $ git clone https://github.com/thorvg/thorvg.viewer.git
 ```sh
 cd ./thorvg.web
 cp ./dist/thorvg-wasm.wasm ./dist/lottie-player.js /path/to/thorvg.viewer
-```
 
 # Move to the thorvg.viewer repo and run index.html on your browser
 $ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
