@@ -10,11 +10,10 @@
 ### **Optimization**
 - **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
-- **Memory Mgmt:** Support integration with a System's coherent memory management. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
+- **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
 - **Multi-Threading:** Support Multi-threading WebGPU engine.
 - **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
-- **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 ***
 ### **Render Backends**
 * **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
