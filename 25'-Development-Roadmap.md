@@ -1,5 +1,5 @@
 ### **Features**
-- **Animation Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
+- **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
 - **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - **Lottie:** TrimPath Enhancement and TrimPath Filling support.
