@@ -5,6 +5,7 @@
 - **Lottie:** TrimPath Enhancement and TrimPath Filling support.
 - **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 - **Lottie:** Add Frames Tweening for state blending support.
+- **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
 - **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 ***
 ### **Optimization**
@@ -33,4 +34,4 @@
 * Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
 ### **Roadmap**
-![image](https://github.com/user-attachments/assets/ef21c60f-e6f7-4888-b6bd-f57ec9440458)
+![image](https://github.com/user-attachments/assets/08bceedf-77e8-4ea4-9d04-416c7a356cea)
