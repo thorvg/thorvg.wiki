@@ -74,7 +74,6 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dt
 ```
 Check Points:
 * Examples Lottie (SW)
-* Examples Performance (SW)
 
 ### c. Lottie Expressions Disable
 ```
