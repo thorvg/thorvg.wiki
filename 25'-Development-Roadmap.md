@@ -2,19 +2,19 @@
 - [ ] **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
 - [ ] **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - [ ] **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
-- [ ] **Lottie:** TrimPath Enhancement and TrimPath Filling support. https://github.com/thorvg/thorvg/issues/3118
 - [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
-- [ ] **Lottie:** Add Frames Tweening for state blending support.
 - [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
 - [ ] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
+- [x] **Lottie:** Add Frames Tweening for state blending support.
+- [x] **Lottie:** TrimPath Enhancement and TrimPath Filling support. https://github.com/thorvg/thorvg/issues/3118
 ***
 ### **Optimization**
 - [ ] **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
 - [ ] **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
-- [ ] **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 - [ ] **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
-- [ ] **Multi-Threading:** Support Multi-threading WebGPU engine.
+- [ ] **Multi-Threading:** Support Multi-threading WebGPU / WebGL engine.
 - [ ] **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
+- [x] **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 ***
 ### **Render Backends**
 - [ ] **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
