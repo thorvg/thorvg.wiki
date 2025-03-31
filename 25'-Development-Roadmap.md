@@ -6,7 +6,7 @@
 - [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
 - [ ] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 - [x] **Lottie:** Add Frames Tweening for state blending support.
-- [x] **Lottie:** TrimPath Enhancement and TrimPath Filling support. https://github.com/thorvg/thorvg/issues/3118
+- [x] **Lottie:** TrimPath Enhancement and TrimPath Filling support. [Issue #3118](https://github.com/thorvg/thorvg/issues/3118)
 ***
 ### **Optimization**
 - [ ] **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
