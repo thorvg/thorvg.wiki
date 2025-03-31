@@ -1,37 +1,37 @@
 ### **Features**
-- **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
-- **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
-- **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
-- **Lottie:** TrimPath Enhancement and TrimPath Filling support.
-- **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
-- **Lottie:** Add Frames Tweening for state blending support.
-- **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
-- **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
+- [ ] **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
+- [ ] **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
+- [ ] **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
+- [ ] **Lottie:** TrimPath Enhancement and TrimPath Filling support. https://github.com/thorvg/thorvg/issues/3118
+- [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
+- [ ] **Lottie:** Add Frames Tweening for state blending support.
+- [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
+- [ ] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 ***
 ### **Optimization**
-- **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
-- **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
-- **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
-- **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
-- **Multi-Threading:** Support Multi-threading WebGPU engine.
-- **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
+- [ ] **Culling & Partial Drawing:** Reduce the redraw region by merging dirty paint areas within the renderer. [Issue #1747](https://github.com/thorvg/thorvg/issues/1747)
+- [ ] **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
+- [ ] **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
+- [ ] **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
+- [ ] **Multi-Threading:** Support Multi-threading WebGPU engine.
+- [ ] **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
 ***
 ### **Render Backends**
-* **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
-* **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
-* **WebGPU:** Some approaches of performance tuning about the memory mgmt and context switching [Issue #3127](https://github.com/thorvg/thorvg/issues/3127)
+- [ ] **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
+- [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
+- [ ] **WebGPU:** Some approaches of performance tuning about the memory mgmt and context switching [Issue #3127](https://github.com/thorvg/thorvg/issues/3127)
 ***
 ### **Web**
-* **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. [Issue #2736](https://github.com/thorvg/thorvg/issues/2736)
+- [ ] **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. [Issue #2736](https://github.com/thorvg/thorvg/issues/2736)
 ***
 ### **Infra**
-* **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
-* **rpm:** Support the official debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
-* **brew:** Support the official homebrew package. [Issue #1722](https://github.com/thorvg/thorvg/issues/1722)
-* **Unity:** Support Unity Integration as ThorVG.Unity
+- [ ] **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
+- [ ] **rpm:** Support the official debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
+- [ ] **brew:** Support the official homebrew package. [Issue #1722](https://github.com/thorvg/thorvg/issues/1722)
+- [ ] **Unity:** Support Unity Integration as ThorVG.Unity
 ***
 ### **1.0 Release**
-* Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
+- [ ] Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
 ### **Roadmap**
 ![image](https://github.com/user-attachments/assets/fff7f92f-9c7d-484a-9888-ac5b53d9bcab)
