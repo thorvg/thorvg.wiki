@@ -34,6 +34,41 @@ wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 
 Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew` (also in the wgpu_native.pc file).
 
+### Windows (mingw)
+
+Please download the wgpu-windows-{architecture}-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v0.19.x.x).
+Please download the SDL2-devel-2.x.x-mingw.zip (latest SDL2 version) file from [sdl releases](https://github.com/libsdl-org/SDL/releases) (version v2.x.x).
+
+In the root folder of the thorvg project please, compose build folder with necessary dependencies for sdl2 and webgpu
+
+```
+...
+build
+├───include
+│   ├───SDL2
+│   │       ....
+│   │       SDL.h
+│   │       ....
+│   │
+│   └───webgpu
+│           webgpu.h
+│           wgpu.h
+│
+└───lib
+        libSDL2.dll.a
+        libSDL2main.a
+        wgpu_native.dll.lib
+cross
+docs
+examples
+...
+```
+Make sure the **wgpu_native.dll and SDL2.dll** files are accessible to the operating system via the PATH system variable
+
+Please create Meson configuration to build the ThorVG engine on Windows by running command 
+```
+$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg" --cross-file ./cross/win32_wg.txt
+```
 
 ### Build with the ThorVG WebGPU engine
 Once you have installed `wgpu_native` following the above instructions, please enable `wg` in the Meson configuration when building the ThorVG engine.
