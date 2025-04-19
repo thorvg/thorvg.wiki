@@ -37,6 +37,7 @@ Note that if your macOS has an Intel CPU chipset, please use the library directo
 ### Windows (mingw)
 
 Please download the wgpu-windows-{architecture}-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v0.19.x.x).
+
 Please download the SDL2-devel-2.x.x-mingw.zip (latest SDL2 version) file from [sdl releases](https://github.com/libsdl-org/SDL/releases) (version v2.x.x).
 
 In the root folder of the thorvg project please, compose build folder with necessary dependencies for sdl2 and webgpu
