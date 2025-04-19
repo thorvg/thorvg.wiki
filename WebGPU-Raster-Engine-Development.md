@@ -65,7 +65,7 @@ docs
 examples
 ...
 ```
-Make sure the **wgpu_native.dll and SDL2.dll** files are accessible to the operating system via the PATH system variable
+Make sure the **wgpu_native.dll** and **SDL2.dll** files are accessible to the operating system via the PATH system variable
 
 Please create Meson configuration to build the ThorVG engine on Windows by running command 
 ```
