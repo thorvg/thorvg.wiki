@@ -47,18 +47,11 @@ In the root folder of the thorvg project please, compose build folder with neces
 ...
 build
 ├───include
-│   ├───SDL2
-│   │       ....
-│   │       SDL.h
-│   │       ....
-│   │
 │   └───webgpu
 │           webgpu.h
 │           wgpu.h
 │
 └───lib
-        libSDL2.dll.a
-        libSDL2main.a
         wgpu_native.dll.lib
 cross
 docs
