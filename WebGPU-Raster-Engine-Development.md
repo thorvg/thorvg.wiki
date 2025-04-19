@@ -40,7 +40,7 @@ Please download the wgpu-windows-{architecture}-release.zip file from [wgpu-nati
 
 Please download the SDL2-devel-2.x.x-mingw.zip (latest SDL2 version) file from [sdl releases](https://github.com/libsdl-org/SDL/releases) (version v2.x.x).
 
-In the root folder of the thorvg project please, compose build folder with necessary dependencies for sdl2 and webgpu
+In the root folder of the thorvg project please, compose build folder with necessary dependencies for sdl2 and webgpu (libraries and headers)
 
 ```
 ...
