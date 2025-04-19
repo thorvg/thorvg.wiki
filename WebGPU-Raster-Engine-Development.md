@@ -35,7 +35,7 @@ wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew` (also in the wgpu_native.pc file).
 
 ### Windows (mingw)
-You must have standalone build of GCC and MinGW-w64 for Windows [installed](https://winlibs.com)
+You must have standalone build of GCC and MinGW-w64 for Windows [installed](https://winlibs.com).
 
 Please download the wgpu-windows-{architecture}-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v0.19.x.x).
 
