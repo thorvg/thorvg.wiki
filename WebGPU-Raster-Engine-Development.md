@@ -36,16 +36,15 @@ Note that if your macOS has an Intel CPU chipset, please use the library directo
 
 ### Windows (MSYS2/MINGW64)
 
-Please download the wgpu-windows-x86_64-gnu-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v24.x.x.x). Move each of the following files to the system library folder (create the webgpu directory if it doesn't exist):
+Please download the wgpu-windows-x86_64-gnu-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v19.x.x.x). Move each of the following files to the system library folder (create the webgpu directory if it doesn't exist):
 
 ``` %MSYS64/MINGW64%
-libwgpu_native.dll.a -> %MINGW64%/lib
 wgpu_native.dll -> %MINGW64%/bin
 webgpu.h -> %MINGW64%/include/webgpu
 wgpu.h   -> %MINGW64%/include/webgpu
 ```
 
-Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15900942/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+Next, please download the [wgpu_native.pc.mingw.zip](https://github.com/user-attachments/files/19824381/wgpu_native.pc.mingw.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> %MINGW64%/lib/pkgconfig
 ```
