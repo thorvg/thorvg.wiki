@@ -13,7 +13,7 @@ wgpu.h -> /usr/local/include/webgpu
 
 Note that, you can also use `LD_LIBRARY_PATH`, instead of system folder `/usr/local/`, if you are familiar with it.
 
-Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15900942/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/19824342/wgpu_native.pc.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /usr/local/lib/pkgconfig
 ```
@@ -34,35 +34,24 @@ wgpu_native.pc -> /opt/homebrew/lib/pkgconfig
 
 Note that if your macOS has an Intel CPU chipset, please use the library directory prefix `/usr/local` instead of `/opt/homebrew` (also in the wgpu_native.pc file).
 
-### Windows (mingw)
-You must have standalone build of GCC and MinGW-w64 for Windows [installed](https://winlibs.com).
+### Windows (MSYS2/MINGW64)
 
-Please download the wgpu-windows-{architecture}-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v0.19.x.x).
+Please download the wgpu-windows-x86_64-gnu-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) (version v24.x.x.x). Move each of the following files to the system library folder (create the webgpu directory if it doesn't exist):
 
-Please download the SDL2-devel-2.x.x-mingw.zip (latest SDL2 version) file from [sdl releases](https://github.com/libsdl-org/SDL/releases) (version v2.x.x).
-
-In the root folder of the thorvg project please, compose build folder with necessary dependencies for sdl2 and webgpu (libraries and headers)
-
+``` %MSYS64/MINGW64%
+libwgpu_native.dll.a -> %MINGW64%/lib
+wgpu_native.dll -> %MINGW64%/bin
+webgpu.h -> %MINGW64%/include/webgpu
+wgpu.h   -> %MINGW64%/include/webgpu
 ```
-...
-build
-├───include
-│   └───webgpu
-│           webgpu.h
-│           wgpu.h
-│
-└───lib
-        wgpu_native.dll.lib
-cross
-docs
-examples
-...
-```
-Make sure the **wgpu_native.dll** and **SDL2.dll** files are accessible to the operating system via the PATH system variable
 
+Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/15900942/wgpu_native.pc.zip), unzip, copy the file to the specified location.
+```
+wgpu_native.pc -> %MINGW64%/lib/pkgconfig
+```
 Please create Meson configuration to build the ThorVG engine on Windows by running command 
 ```
-$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg" --cross-file ./cross/win32_wg.txt
+$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg"
 ```
 
 ### Build with the ThorVG WebGPU engine
