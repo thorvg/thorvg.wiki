@@ -1,4 +1,4 @@
-ThorVG currently complies with **Tiny SVG 1.2**. The table below shows the supported elements and attributes.
+ThorVG currently complies with **SVG Tiny 1.2**. The table below shows the supported elements and attributes.
 
 ### Supported SVG Elements
 
