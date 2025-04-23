@@ -36,7 +36,7 @@ Note that if your macOS has an Intel CPU chipset, please use the library directo
 
 ### Windows (MINGW64/MSYS2)
 
-Please download the wgpu-windows-x86_64-gnu-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases). Move each of the following files to the library folder (create the webgpu directory if it doesn't exist):
+Please download the wgpu-windows-{architecture}-gnu-release.zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases). Move each of the following files to the library folder (create the webgpu directory if it doesn't exist):
 
 ``` %MSYS64/MINGW64%
 wgpu_native.dll -> %MINGW64%/bin
@@ -48,6 +48,8 @@ Next, please download the [wgpu_native.pc.mingw.zip](https://github.com/user-att
 ```
 wgpu_native.pc -> %MINGW64%/lib/pkgconfig
 ```
+Please note that if you are using MSYS2, the destination folder %MINGW64% should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
+
 Please create Meson configuration to build the ThorVG engine on Windows by running command 
 ```
 $ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg"
