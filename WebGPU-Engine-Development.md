@@ -52,7 +52,7 @@ Please create Meson configuration to build the ThorVG engine on Windows by runni
 ```
 $ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg"
 ```
-Please note that if you are using MSYS2, the destination folder %MINGW64% should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
+Please note that if you are using MSYS2, the destination folder `%MINGW64%` should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
 
 
 ## Build with the ThorVG WebGPU engine
