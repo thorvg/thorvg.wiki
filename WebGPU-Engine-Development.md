@@ -10,13 +10,11 @@ libwgpu_native.so -> /usr/local/lib
 webgpu.h -> /usr/local/include/webgpu
 wgpu.h -> /usr/local/include/webgpu
 ```
-
-Note that, you can also use `LD_LIBRARY_PATH`, instead of system folder `/usr/local/`, if you are familiar with it.
-
 Next, please download the [wgpu_native.pc.zip](https://github.com/user-attachments/files/19824342/wgpu_native.pc.zip), unzip, copy the file to the specified location.
 ```
 wgpu_native.pc -> /usr/local/lib/pkgconfig
 ```
+Note that, you can also use `LD_LIBRARY_PATH`, instead of system folder `/usr/local/`, if you are familiar with it.
 
 ## MacOS (Homebrew)
 
@@ -48,12 +46,8 @@ Next, please download the [wgpu_native.pc.mingw.zip](https://github.com/user-att
 ```
 wgpu_native.pc -> %MINGW64%/lib/pkgconfig
 ```
-Please create Meson configuration to build the ThorVG engine on Windows by running command 
-```
-$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="wg"
-```
-Please note that if you are using MSYS2, the destination folder `%MINGW64%` should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
 
+Note that if you are using MSYS2, the destination folder `%MINGW64%` should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
 
 ## Build with the ThorVG WebGPU engine
 Once you have installed `wgpu_native` following the above instructions, please enable `wg` in the Meson configuration when building the ThorVG engine.
