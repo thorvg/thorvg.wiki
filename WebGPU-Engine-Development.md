@@ -50,7 +50,7 @@ wgpu_native.pc -> %MINGW64%/lib/pkgconfig
 ```
 Please create Meson configuration to build the ThorVG engine on Windows by running command 
 ```
-$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="sw, wg"
+$ meson setup builddir --default-library static -Dloaders=all -Dexamples=true -Dengines="wg"
 ```
 Please note that if you are using MSYS2, the destination folder `%MINGW64%` should be replaced with `ucrt64` or `ucrt32`, depending on your environment.
 
