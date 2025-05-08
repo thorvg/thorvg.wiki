@@ -5,7 +5,7 @@
 - [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
 - [ ] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
-- [x] **Lottie:** Add Frames Tweening for state blending support.
+- [ ] **Lottie:** Add Frames Tweening for state blending support.
 - [x] **Lottie:** TrimPath Enhancement and TrimPath Filling support. [Issue #3118](https://github.com/thorvg/thorvg/issues/3118)
 ***
 ### **Optimization**
@@ -19,7 +19,7 @@
 ### **Render Backends**
 - [ ] **SIMD Operations:** Enhancing SIMD (Neon/AVX) operations for improved performance. [Issue #29](https://github.com/thorvg/thorvg/issues/29), [Issue #30](https://github.com/thorvg/thorvg/issues/30)
 - [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [Issue #2884](https://github.com/thorvg/thorvg/issues/2884)
-- [ ] **OpenGL:** Add the runtime binding support [Issue #2453](https://github.com/thorvg/thorvg/issues/2453)
+- [x] **OpenGL:** Add the runtime binding support [Issue #2453](https://github.com/thorvg/thorvg/issues/2453)
 ***
 ### **Web**
 - [ ] **Canvas Kit:**  Provide support for a toolkit layer with full ThorVG specification APIs. [Issue #2736](https://github.com/thorvg/thorvg/issues/2736)
