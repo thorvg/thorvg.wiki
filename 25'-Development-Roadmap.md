@@ -13,7 +13,7 @@
 - [ ] **Task-Scheduler:** Improving task-scheduling performance for efficient rendering. [Issue #1493](https://github.com/thorvg/thorvg/issues/1493)
 - [ ] **Clipping(Masking):** Revise the approach with a clip composition generator based on tessellation, not image composition.
 - [ ] **Multi-Threading:** Support Multi-threading WebGPU / WebGL engine.
-- [ ] **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
+- [x] **Dynamic Linking Modules:** Loads the submodules of the ThorVG with the runtime linking. [Issue #3096](https://github.com/thorvg/thorvg/issues/3096)
 - [x] **Memory Allocator:** Add Customizable memory allocator support. [Issue #2652](https://github.com/thorvg/thorvg/issues/2652)
 ***
 ### **Render Backends**
