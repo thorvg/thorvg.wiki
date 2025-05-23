@@ -4,8 +4,8 @@
 - [ ] **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
-- [ ] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
-- [ ] **Lottie:** Add Frames Tweening for state blending support.
+- [x] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
+- [x] **Lottie:** Add Frames Tweening for state blending support.
 - [x] **Lottie:** TrimPath Enhancement and TrimPath Filling support. [Issue #3118](https://github.com/thorvg/thorvg/issues/3118)
 ***
 ### **Optimization**
