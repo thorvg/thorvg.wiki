@@ -68,9 +68,9 @@ Check Points:
 * Examples All (GL)
 * Examples ALl (WG)
 
-### b. SIMD
+### b. SIMD & OpenGL ES
 ```
-$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true -Dextra="expressions, opengl_es"
 ```
 Check Points:
 * Examples Lottie (SW)
