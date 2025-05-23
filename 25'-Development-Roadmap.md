@@ -29,7 +29,7 @@
 - [ ] **deb:** Support the official Debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
 - [ ] **brew:** Support the official homebrew package. [Issue #1722](https://github.com/thorvg/thorvg/issues/1722)
 - [ ] **Unity:** Support Unity Integration as ThorVG.Unity
-- [ ] **rpm:** Support the official Fedora package.
+- [x] **rpm:** Support the official Fedora package.
 ***
 ### **1.0 Release**
 - [ ] Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
