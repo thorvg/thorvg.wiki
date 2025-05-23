@@ -1,6 +1,6 @@
 ### **Features**
 - [ ] **Binary Format:** Introduce for a new optimized binary format aligned with a new ThorVG Animation spec. [Issue #2647](https://github.com/thorvg/thorvg/issues/2647)
-- [ ] **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #3397](https://github.com/thorvg/thorvg/issues/3397)[Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
+- [ ] **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #3397](https://github.com/thorvg/thorvg/issues/3397) [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - [ ] **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
