@@ -1,6 +1,6 @@
 ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists the supported tags and attributes.
 
-# Supported Elements
+# Supported Tags
 
 | Element            | Description |
 |--------------------|-------------|
