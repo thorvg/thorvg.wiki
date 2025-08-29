@@ -3,9 +3,9 @@ This document provides guidance on:
 - Methods for testing the @thorvg/lottie-player web library.
 
 ### Generate WebAssembly code
-1. Setup [Enscripten](https://emscripten.org/docs/getting_started/downloads.html)
+1. Setup [Emscripten](https://emscripten.org/docs/getting_started/downloads.html)
 
-* We compile ThorVG to [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly) using Enscripten.
+* We compile ThorVG to [WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly) using Emscripten.
 
 * You can find installation instructions from [Download and install](https://emscripten.org/docs/getting_started/downloads.html)
 > Note: you may need to add one more path.
@@ -23,7 +23,7 @@ $ rm -rf ./build_wasm
 # Build ThorVG using Emscripten
 $ ./wasm_build.sh {absolute path}/emsdk/
 ```
-* You will get following build results `thorvg-wasm.js` in build_wasm/src/wasm folder
+* You will get following build results `thorvg.js` in build_wasm/src/wasm folder
 
 ### Instructions for building the web component
 We can use [npm](https://www.npmjs.com/package/npm) package manager to build and package web components.
@@ -83,7 +83,7 @@ $ git clone https://github.com/thorvg/thorvg.viewer.git
 
 # Copy the ThorVG WebAssembly code to the thorvg viewer.
 cd ./thorvg.web
-cp ./dist/thorvg-wasm.wasm ./dist/lottie-player.js /path/to/thorvg.viewer
+cp ./dist/thorvg.wasm ./dist/lottie-player.js /path/to/thorvg.viewer
 
 # Move to the thorvg.viewer repo and run index.html on your browser
 $ {absolute path}/emsdk/upstream/emscripten/emrun --browser chrome(or firefox) ./index.html
