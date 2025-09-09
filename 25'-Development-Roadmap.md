@@ -35,4 +35,5 @@
 - [ ] Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
 ### **Roadmap**
-<img width="3146" height="auto" alt="image" src="https://github.com/user-attachments/assets/534e867e-4ae2-40e0-a2c6-f350f5d918c4" />
+<img width="3175" height="2066" alt="image" src="https://github.com/user-attachments/assets/69c2d278-dfd7-4025-9654-6032d8d64cfa" />
+
