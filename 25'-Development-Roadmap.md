@@ -3,7 +3,7 @@
 - [ ] **Advanced Font & Text:** Advanced features for complex text layout and system fonts. [Issue #3397](https://github.com/thorvg/thorvg/issues/3397) [Issue #2731](https://github.com/thorvg/thorvg/issues/2731) [Issue #2961](https://github.com/thorvg/thorvg/issues/2961)
 - [ ] **Lottie:** Expressions engine support enhancement. [Issue #2233](https://github.com/thorvg/thorvg/issues/2233) [Issue #2256](https://github.com/thorvg/thorvg/issues/2256) [Issue #2250](https://github.com/thorvg/thorvg/issues/2250)
 - [ ] **Lottie:** Add MergePath support. [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
-- [x] **Core:** Pixel-level Hit-Detectino support. [Issue #3746](https://github.com/thorvg/thorvg/issues/3746)
+- [x] **Core:** Pixel-level Hit-Detection support. [Issue #3746](https://github.com/thorvg/thorvg/issues/3746)
 - [x] **Lottie:** Improve the Slot Overriding Features. [Issue #2591](https://github.com/thorvg/thorvg/issues/2591)
 - [x] **SceneEffect:** Add Post-processing effects by gl, wg render backends support. [Issue #3054](https://github.com/thorvg/thorvg/issues/3054)
 - [x] **Lottie:** Add Frames Tweening for state blending support.
