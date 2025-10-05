@@ -1,6 +1,6 @@
 ThorVG is currently developing a WebGPU raster backend engine experimentally. For C++-based WebGPU development, we are utilizing the [wgpu-native](https://github.com/gfx-rs/wgpu-native) project library. Since wgpu-native is also a project in development, there are no distributed packages available. Therefore, we need to set up the development environment through some manual configurations. The following guide provides instructions on how to install wgpu-native for each operating system.
 
-Note that we confirmed the latest compatible library version of webgpu is: [v25.0.2.2](https://github.com/gfx-rs/wgpu-native/releases/tag/v25.0.2.2)
+Note that we confirmed the latest compatible library version of webgpu is: [v27.0.2.0](https://github.com/gfx-rs/wgpu-native/releases/tag/v27.0.2.0)
 ## Ubuntu (Linux)
 
 Please download the wgpu-linux-{architecture}-release(debug).zip file from [wgpu-native releases](https://github.com/gfx-rs/wgpu-native/releases) and unzip it. Move each of the following files to the system library folder:
