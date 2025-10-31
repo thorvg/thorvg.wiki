@@ -46,11 +46,11 @@ int var = 3;  //It's ok, if it needs a explicit type declaration.
 ```
 /* Bad Cases */
 auto i = false;              // Hard to read (X)
-auto isInitialized = false;  // 'is` is not essentially necessary because it's type is already boolean (X)
+auto isInitialized = false;  // `is` is not strictly necessary in the name, as the type is already boolean (X)
 
 Stroke
 {
-   float strokeSize;    //`strokeSize` is already in Stroke domain (x)
+   float strokeSize;    // 'size' is sufficient — it's already within the Stroke domain.
 };
 
 /* Good Cases */
@@ -58,7 +58,7 @@ auto initialized = false;    // Neat (O)
 
 Stroke
 {
-    float size;         //neat (O)
+    float size;         // Neat (O)
 };
 
 ```
