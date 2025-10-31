@@ -42,3 +42,12 @@ namespace tvg {
     };
 }
 ```
+
+### Method / Functions
+- Avoid using set/get prefixes for methods or functions unless necessary.
+
+```
+myClass->size = 3.0f;           //directly set a value without setter()
+cout << myClass->size << endl;  //directly get a value without getter()
+
+```
