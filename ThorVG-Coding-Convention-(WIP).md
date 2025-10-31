@@ -25,8 +25,6 @@ namespace tvg {
         virtual bool do() = 0;	
     };
 
-    //Internally used classes(structures) don't need visibility.
-    //If the classes are used by other domains(i.e renderer <-> common), Please use them.
     class MyClass : BaseClass
     {
         static constexpr const float CONST_VALUE = 1.0;          //const value
