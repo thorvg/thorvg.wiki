@@ -75,7 +75,7 @@ float MyStroke::size()
 ```
 
 ### Conditions
-- if-else
+- **if-else**
 ```
 // Deafult style
 if (conditionA) {
@@ -89,11 +89,11 @@ if (conditionA) {
     ...
 }
 
-// prefer a one-line return for simple conditions.
+// prefer a one-line return for simple conditions. (Optional)
 if (conditionA) return true;
 else return false;            
 ```
-- switch
+- **switch**
 ```
 // use braces for every conditional block.
 switch (condition) {
@@ -110,7 +110,7 @@ switch (condition) {
     }
 }
 
-// prefer a one-line style for simple conditions.
+// prefer a one-line style for simple conditions. (Optional)
 switch (condition) {
     case A: somethingA(); break;
     case B: somethingB(); break;
