@@ -20,7 +20,8 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 - Consider optimal memory alignment and packing for variables.
 
 ```
-namespace tvg {
+namespace tvg
+{
     class Base
     {
         ~virtual Base()
