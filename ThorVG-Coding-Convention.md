@@ -88,18 +88,28 @@ namespace tvg
 
     class MyClass : BaseClass
     {
-        static constexpr const float CONST_VALUE = 1.0;          //const value
+        static constexpr const float NAME_MAX = 100;          //const value
         enum Type : uint8_t {Default = 0, Type1, Type2, Type3};  //enum value
         Type type = Type::Default;  //specify an initialize value if it's essential
         float length = 1.0f;
-        float size;                 //do not assign initial value if it's not logically necessary.
         char* name = nullptr;       //use `nullptr`, not `NULL` or `0`.
+        float size;                 //do not assign initial value if it's not logically necessary.
 
         //optimal memory alignment with 3 bytes memory.
         bool initialized = false;
         bool valid = false;
         uint8_t referenceCnt = 0;
 	
+        MyClass()
+        {
+            tvg::calloc<char*>(NAME_MAX * sizeof(char));
+        }
+
+        ~MyClass()
+        {
+            tvg::free(name);        //No need a null pointer check.
+        }
+
         bool do() override;         //specify override keyword for clearness
     };
 }
