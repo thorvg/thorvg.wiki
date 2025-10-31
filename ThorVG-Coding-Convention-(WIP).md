@@ -10,6 +10,12 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 #include "tvgCommon.h"   // 2. Project-specific (ThorVG) headers
 ```
 
+- Pointer notation belongs with the type, not the variable.
+```
+Pointer* pointer = nullptr; //O
+Pointer *pointer = nullptr; //X
+```
+
 ### Class / Structure
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
@@ -39,6 +45,7 @@ namespace tvg
         Type type = Type::Default;  //specify an initialize value if it's essential
         float length = 1.0f;
         float size;                 //do not assign initial value if it's not logically necessary.
+        char* name = nullptr;       //use `nullptr`, not `NULL` or `0`.
 
         //optimal memory alignment with 3 bytes memory.
         bool initialized = false;
@@ -55,12 +62,12 @@ namespace tvg
 - The less we have to type, the better—often, a verb alone is enough.
 
 ```
-//good cases
+//good
 void MyClass::translate(const Point& to);
 bool MyClass::update(const Point& pos);
 Result MyClass::apply(const MyProperty& property);
 
-//Bad cases
+//Bad
 void MyClass::translatePosition(const Point& pos);
 bool MyClass::updatePosition(const Point& pos);
 Result MyClass::applyProperty(const MyProperty& property);
@@ -122,13 +129,15 @@ static void _internalMethod()
 ### Conditions / Loops
 - **if-else**
 ```
-// Deafult style
+// Action1 for ConditionA
 if (conditionA) {
     action1();
     ...
+// Action2 for ConditionB 
 } else if (ConditionB) {
     action2();
     ...
+// Otherwise, Action3
 } else {
     action3();
     ...
@@ -143,14 +152,17 @@ else return false;
 // use braces for every conditional block.
 switch (condition) {
     case A: {
+        //do something
         ...
     }
     break;
     case B: {
+        //do something
         ...
     }
     break;
     default: {
+        //do something
         ...
     }
     break;
