@@ -108,6 +108,7 @@ switch (condition) {
     default: {
         ...
     }
+    break;
 }
 
 // prefer a one-line style for simple conditions. (Optional)
