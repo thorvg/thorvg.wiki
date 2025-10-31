@@ -77,25 +77,27 @@ float MyStroke::size()
 ```
 MyClass::Method1()
 {
-    ...
 }
 
 
 MyClass::Method2()
 {
-    ...
 }
 
 
 method1()
 {
-    ...
 }
 
 
 method2()
 {
-    ...
+}
+```
+- Use an `_` prefix for static internal methods.
+```
+static void _internalMethod()
+{
 }
 ```
 
