@@ -10,7 +10,6 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 #include "tvgCommon.h"   // 2. Project-specific (ThorVG) headers
 ```
 
-
 ### Class / Structure
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
@@ -56,7 +55,6 @@ namespace tvg {
 ```
 myClass->size = 3.0f;           //directly set a value without setter()
 cout << myClass->size << endl;  //directly get a value without getter()
-
 ```
 
 ```
@@ -75,3 +73,51 @@ float MyStroke::size()
    return stroke.size;
 }
 ```
+
+### Conditions
+- if-else
+```
+// Deafult style
+if (conditionA) {
+    doSomethingA();
+    ...
+} else if (ConditionB) {
+    doSomethingB();
+    ...
+} else {
+    doSomethingC();
+    ...
+}
+
+// prefer a one-line return for simple conditions.
+if (conditionA) return true;
+else return false;            
+```
+- switch
+```
+// use braces for every conditional block.
+switch (condition) {
+    case A: {
+        ...
+    }
+    break;
+    case B: {
+        ...
+    }
+    break;
+    default: {
+        ...
+    }
+}
+
+// prefer a one-line style for simple conditions.
+switch (condition) {
+    case A: somethingA(); break;
+    case B: somethingB(); break;
+    default: break;
+}   
+```
+
+
+
+
