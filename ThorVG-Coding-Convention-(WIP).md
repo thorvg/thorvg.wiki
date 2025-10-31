@@ -51,6 +51,21 @@ namespace tvg
 ```
 
 ### Methods / Functions
+
+- The less we have to type, the better—often, a verb alone is enough.
+
+```
+//good cases
+void MyClass::translate(const Point& to);
+bool MyClass::update(const Point& pos);
+Result MyClass::apply(const MyProperty& property);
+
+//Bad cases
+void MyClass::translatePosition(const Point& pos);
+bool MyClass::updatePosition(const Point& pos);
+Result MyClass::applyProperty(const MyProperty& property);
+```
+
 - Avoid using setter/getter methods or functions unless necessary.
 
 ```
@@ -58,9 +73,11 @@ myClass->size = 3.0f;           //directly set a value without setter()
 cout << myClass->size << endl;  //directly get a value without getter()
 ```
 
+- The 'set'/'get' prefix isn't necessary—we can infer intent from parameters and return values.
+
 ```
 //a case: essential setter
-MyStroke::size(float v)
+void MyStroke::size(float v)
 {
     if (v < 0.0f) v = 0.0f;
     if (v > 100) v = 100.0f;
@@ -70,11 +87,11 @@ MyStroke::size(float v)
 //a case: essential getter
 float MyStroke::size()
 {
-   if (!initialized) doSomething();
+   if (!initialized) action();
    return stroke.size;
 }
 ```
-- Use 2 spaces between functions/methods implementations in cpp file.
+- Use 4 spaces between functions/methods implementations in cpp file.
 ```
 MyClass::Method1()
 {
@@ -107,13 +124,13 @@ static void _internalMethod()
 ```
 // Deafult style
 if (conditionA) {
-    doSomethingA();
+    action1();
     ...
 } else if (ConditionB) {
-    doSomethingB();
+    action2();
     ...
 } else {
-    doSomethingC();
+    action3();
     ...
 }
 
@@ -141,20 +158,20 @@ switch (condition) {
 
 // prefer a one-line style for simple conditions. (Optional)
 switch (condition) {
-    case A: somethingA(); break;
-    case B: somethingB(); break;
+    case A: action1(); break;
+    case B: action2(); break;
     default: break;
 }   
 ```
 - **for**
 ```
 for (auto x = 0; x < 10; x++) {
-   doSomething();
+   action();
 }
 ```
 - **while**
 ```
 while (true) {
-   doSomething();
+   action();
 }
 ```
