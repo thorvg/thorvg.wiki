@@ -206,18 +206,18 @@ switch (condition) {
     case A: {
         //do something
         ...
+        break;
     }
-    break;
     case B: {
         //do something
         ...
+        break;
     }
-    break;
     default: {
         //do something
         ...
+        break;
     }
-    break;
 }
 
 // prefer a one-line style for simple conditions. (Optional)
