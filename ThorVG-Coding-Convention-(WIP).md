@@ -8,7 +8,7 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
 - Visibility(e.g, `public`, `protected`, `private`) specifiers are optional for internally used classes.
-- If a component is used across domains (e.g., `renderer` ↔ `common`), ensure proper visibility is defined to maintain reliability.
+- If a component is used across domains (e.g., `renderer` ↔ `common`), ensure proper visibility to maintain reliability.
 - Avoid using the “m” Hungarian notation prefix for variables.
 - Assign initial values during declaration whenever possible.
 - Consider optimal memory alignment and packing for variables.
