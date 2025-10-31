@@ -3,6 +3,13 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 ### Basic Rules
 - Use 4 spaces for indentation. (No tab for space).
 - Do not add trailing whitespace to code.
+- Include standard or external library headers first and project local headers.
+
+```
+#include <iostream>      // 1. Standard or External library headers
+#include "tvgCommon.h"   // 2. Project-specific (ThorVG) headers
+```
+
 
 ### Class / Structure
 - Use the `tvg` namespace instead of using the TVG prefix in names.
