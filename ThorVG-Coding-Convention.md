@@ -2,8 +2,8 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 
 ### General
 
-- Use 4 spaces for indentation. (No tab for space).
-- Do not add trailing whitespace to code.
+- Use `4` spaces for indentation. (No tab for space).
+- Do not add trailing white-space to code.
 - Include standard or external library headers first and project local headers.
 
 ```
