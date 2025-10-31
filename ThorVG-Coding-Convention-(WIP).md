@@ -18,7 +18,7 @@ Pointer* pointer = nullptr; //O
 Pointer *pointer = nullptr; //X
 ```
 
-- Using `this` specifier to reference member variables or methods is not mandatory
+- Using `this` specifier to reference member variables or methods is not mandatory.
 
 ```
 void MyClass::method()
@@ -39,6 +39,28 @@ auto var = 3.0f;
 auto var = static_cast<uint32_t>strokeSize();
 auto var = new MyClass();
 int var = 3;  //It's ok, if it needs a explicit type declaration.
+```
+
+- Shorter variable names are preferred.
+
+```
+/* Bad Cases */
+auto i = false;              // Hard to read (X)
+auto isInitialized = false;  // 'is` is not essentially necessary because it's type is already boolean (X)
+
+Stroke
+{
+   float strokeSize;    //`strokeSize` is already in Stroke domain (x)
+};
+
+/* Good Cases */
+auto initialized = false;    // Neat (O)
+
+Stroke
+{
+    float size;         //neat (O)
+};
+
 ```
 
 ### Class / Structure
