@@ -1,6 +1,7 @@
 This guide defines the coding conventions followed in the ThorVG project. Consistent coding style improves readability, simplifies maintenance, and ensures quality across all contributions. ThorVG fundamentally aims to keep the number of lines as low as possible, reduce the cycloamtic complexity and to maintain a consistent coding style throughout the entire codebase.
 
 ### General
+
 - Use 4 spaces for indentation. (No tab for space).
 - Do not add trailing whitespace to code.
 - Include standard or external library headers first and project local headers.
@@ -17,39 +18,6 @@ Pointer* pointer = nullptr; //O
 Pointer *pointer = nullptr; //X
 ```
 
-- Try to reduce cyclomatic complexity.
-
-```
-//bad 
-void func()
-{
-    if (a) {
-        if (b) {
-            if (c) {
-                for (auto& it : list) {
-                    if (!it.disabled) {
-                        //do something
-                    }
-                }
-            }
-        }
-    }
-}
-
-//good
-void func()
-{
-    if (!a) return;
-    if (!b) return;
-    if (!c) return;
-
-    for (auto& it : list) {
-        if (it.disabled) continue;
-        //do something
-    }
-}
-```
-
 - Using `this` specifier to reference member variables or methods is not mandatory
 
 ```
@@ -63,6 +31,7 @@ void MyClass:method(int var)
     this->var = var;   //use it only when there's a naming conflict
 }
 ```
+
 - Use `auto` when possible instead of an explicit type.
 
 ```
@@ -72,46 +41,8 @@ auto var = new MyClass();
 int var = 3;  //It's ok, if it needs a explicit type declaration.
 ```
 
-### Comments
-
-- Comments should be meaningful; use them to explain complex or non-intuitive logic.
-
-```
-/* These 3 lines demonstrate bad commenting. */
-auto val = a * b  //this multiply a and b.
-auto strokeSize = 30.0f;  //stroke size.
-fill->set(r, g, b);       //set the fill color.
-
-/* This demonstrates computing the prime number with a nice comment style. */
-int n;
-auto prime = true;
-
-// Handle special cases for 0, 1, and negative numbers
-if (n <= 1) {
-    prime = false;
-} else {
-    // Check for divisibility from 2 up to the square root of n
-    // Any factor greater than sqrt(n) would have a corresponding factor less than sqrt(n)
-    for (int i = 2; i <= sqrt(n); ++i) {
-        if (n % i == 0) {
-            prime = false;
-            break; // No need to check further if a divisor is found
-        }
-    }
-}
-```
-
-- Add a `TODO` comment if the code needs to be revisited later.
-
-```
-void func()
-{
-    //TODO: Need to replace this A algorithm with B one.
-    ...
-}
-```
-
 ### Class / Structure
+
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
 - Visibility(e.g, `public`, `protected`, `private`) specifiers are optional for internally used classes.
@@ -151,8 +82,6 @@ namespace tvg
     };
 }
 ```
-
-Comments should be meaningful; use them to explain complex or non-intuitive logic
 
 ### Methods / Functions
 
@@ -236,8 +165,43 @@ int func(int a, int c, TVG_UNUSED int b)
 }
 ```
 
+- Try to reduce cyclomatic complexity.
+
+```
+//bad 
+void func()
+{
+    if (a) {
+        if (b) {
+            if (c) {
+                for (auto& it : list) {
+                    if (!it.disabled) {
+                        //do something
+                    }
+                }
+            }
+        }
+    }
+}
+
+//good
+void func()
+{
+    if (!a) return;
+    if (!b) return;
+    if (!c) return;
+
+    for (auto& it : list) {
+        if (it.disabled) continue;
+        //do something
+    }
+}
+```
+
 ### Conditions / Loops
+
 - **if-else**
+
 ```
 // Action1 for ConditionA
 if (conditionA) {
@@ -285,15 +249,77 @@ switch (condition) {
     default: break;
 }   
 ```
+
 - **for**
+
 ```
 for (auto x = 0; x < 10; x++) {
    action();
 }
 ```
+
 - **while**
+
 ```
 while (true) {
    action();
+}
+```
+
+
+### Comments
+
+- Comments should be meaningful; use them to explain complex or non-intuitive logic.
+
+```
+/* These 3 lines demonstrate bad commenting. */
+auto val = a * b  //this multiply a and b.
+auto strokeSize = 30.0f;  //stroke size.
+fill->set(r, g, b);       //set the fill color.
+
+/* This demonstrates computing the prime number with a nice comment style. */
+int n;
+auto prime = true;
+
+// Handle special cases for 0, 1, and negative numbers
+if (n <= 1) {
+    prime = false;
+} else {
+    // Check for divisibility from 2 up to the square root of n
+    // Any factor greater than sqrt(n) would have a corresponding factor less than sqrt(n)
+    for (int i = 2; i <= sqrt(n); ++i) {
+        if (n % i == 0) {
+            prime = false;
+            break; // No need to check further if a divisor is found
+        }
+    }
+}
+```
+
+- Add a `TODO` comment if the code needs to be revisited later.
+
+```
+void func()
+{
+    //TODO: Need to replace this A algorithm with B one.
+    ...
+}
+```
+
+- If there's information that needs to be cached, You can use `TVGLOG()` instead of a comment.
+
+```
+void func()
+{
+    TVGLOG("RENDERER", "TODO: implement func()");
+}
+```
+
+- If there's case it shouldn't be happend, You can use `TVGERR()` instead of a comment.
+
+```
+void func()
+{
+    TVGERR("RENDERER", "Something is wrong!");
 }
 ```
