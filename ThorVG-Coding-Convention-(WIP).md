@@ -58,3 +58,20 @@ myClass->size = 3.0f;           //directly set a value without setter()
 cout << myClass->size << endl;  //directly get a value without getter()
 
 ```
+
+```
+//essential setter
+MyStroke::size(float v)
+{
+    if (v < 0.0f) v = 0.0f;
+    if (v > 100) v = 100.0f;
+    stroke.size-> = v;
+}
+
+//essential getter
+float MyStroke::size()
+{
+   if (!initialized) doSomething();
+   return stroke.size;
+}
+```
