@@ -333,7 +333,7 @@ while (true) {
 
 ### Comments
 
-- Comments should be meaningful; use them to explain complex or non-intuitive logic.
+- Comments should be meaningful; use them to explain complex or non-intuitive logic, don't add comments, otherwise.
 
 ```
 /* These 3 lines demonstrate bad commenting. */
