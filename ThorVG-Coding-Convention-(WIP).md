@@ -1,4 +1,4 @@
-This guide defines the coding conventions followed in the ThorVG project. Consistent coding style improves readability, simplifies maintenance, and ensures quality across all contributions.
+This guide defines the coding conventions followed in the ThorVG project. Consistent coding style improves readability, simplifies maintenance, and ensures quality across all contributions. ThorVG fundamentally aims to keep the number of lines as low as possible, reduce the cycloamtic complexity and to maintain a consistent coding style throughout the entire codebase.
 
 ### Basic Rules
 - Use 4 spaces for indentation. (No tab for space).
@@ -11,9 +11,48 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 ```
 
 - Pointer notation belongs with the type, not the variable.
+
 ```
 Pointer* pointer = nullptr; //O
 Pointer *pointer = nullptr; //X
+```
+
+- Try to reduce cyclomatic complexity.
+
+```
+//bad 
+void func()
+{
+    if (a) {
+        if (b) {
+            if (c) {
+                //do something
+            }
+        }
+    }
+}
+
+//good
+void func()
+{
+    if (!a) return;
+    if (!b) return;
+    if (!c) return;
+    //do something
+}
+```
+
+- Using `this` specifier to reference member variables or methods is not mandatory
+```
+void MyClass::method()
+{
+    variable = 30;   //here variable is a member variable.
+}
+
+void MyClass:method(int variable)
+{
+    this->variable = variable;   //use it only when there's a naming conflict
+}
 ```
 
 ### Class / Structure
@@ -32,7 +71,7 @@ namespace tvg
     {
         ~virtual Base()
         {
-            //TODO: ...
+            //do something
         }
 		
         virtual bool do() = 0;	
@@ -62,15 +101,15 @@ namespace tvg
 - The less we have to type, the better—often, a verb alone is enough.
 
 ```
-//good
-void MyClass::translate(const Point& to);
-bool MyClass::update(const Point& pos);
-Result MyClass::apply(const MyProperty& property);
-
 //Bad
 void MyClass::translatePosition(const Point& pos);
 bool MyClass::updatePosition(const Point& pos);
 Result MyClass::applyProperty(const MyProperty& property);
+
+//good
+void MyClass::translate(const Point& to);
+bool MyClass::update(const Point& pos);
+Result MyClass::apply(const MyProperty& property);
 ```
 
 - Avoid using setter/getter methods or functions unless necessary.
@@ -80,7 +119,7 @@ myClass->size = 3.0f;           //directly set a value without setter()
 cout << myClass->size << endl;  //directly get a value without getter()
 ```
 
-- The 'set'/'get' prefix isn't necessary—we can infer intent from parameters and return values.
+- The `set`/`get` prefix isn't necessary—we can infer intent from parameters and return values.
 
 ```
 //a case: essential setter
@@ -98,7 +137,9 @@ float MyStroke::size()
    return stroke.size;
 }
 ```
-- Use 4 spaces between functions/methods implementations in cpp file.
+
+- Use `4` spaces between functions/methods implementations in `cpp` file.
+
 ```
 MyClass::Method1()
 {
@@ -119,10 +160,21 @@ method2()
 {
 }
 ```
+
 - Use an `_` prefix for static internal functions.
+
 ```
 static void _internalMethod()
 {
+}
+```
+
+- You can use `TVG_UNUSED` to mark parameters that are not used. 
+
+```
+int func(int a, int c, TVG_UNUSED int b)
+{
+   return a * c;
 }
 ```
 
