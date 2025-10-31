@@ -58,7 +58,7 @@ cout << myClass->size << endl;  //directly get a value without getter()
 ```
 
 ```
-//essential setter
+//a case: essential setter
 MyStroke::size(float v)
 {
     if (v < 0.0f) v = 0.0f;
@@ -66,7 +66,7 @@ MyStroke::size(float v)
     stroke.size-> = v;
 }
 
-//essential getter
+//a case: essential getter
 float MyStroke::size()
 {
    if (!initialized) doSomething();
