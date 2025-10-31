@@ -125,6 +125,7 @@ for (auto x = 0; x < 10; x++) {
 }
 ```
 - **while**
+```
 while (true) {
    doSomething();
 }
