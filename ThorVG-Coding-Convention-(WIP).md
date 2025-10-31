@@ -30,6 +30,12 @@ void func()
             }
         }
     }
+
+    for (auto& it : list) {
+        if (!it.disabled) {
+            //do something
+        }
+    }
 }
 
 //good
@@ -39,6 +45,11 @@ void func()
     if (!b) return;
     if (!c) return;
     //do something
+
+    for (auto& it : list) {
+        if (it.disabled) continue;
+        //do something
+    }
 }
 ```
 
@@ -46,13 +57,21 @@ void func()
 ```
 void MyClass::method()
 {
-    variable = 30;   //here variable is a member variable.
+    var = 30;   //here var is a member variable.
 }
 
-void MyClass:method(int variable)
+void MyClass:method(int var)
 {
-    this->variable = variable;   //use it only when there's a naming conflict
+    this->var = var;   //use it only when there's a naming conflict
 }
+```
+- Use `auto` when possible instead of an explicit type.
+
+```
+auto var = 3.0f;
+auto var = static_cast<uint32_t>strokeSize();
+auto var = new MyClass();
+int var = 3;  //It's ok, if it needs a explicit type declaration.
 ```
 
 ### Class / Structure
