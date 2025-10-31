@@ -7,7 +7,8 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 ### Class / Struct Definition
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
-- Visibility specifiers are optional for internally used classes.
+- Visibility(e.g, `public`, `protected`, `private`) specifiers are optional for internally used classes.
+- If a component is used across domains (e.g., `renderer` ↔ `common`), ensure proper visibility is defined to maintain reliability.
 - Avoid using the “m” Hungarian notation prefix for variables.
 - Assign initial values during declaration whenever possible.
 - Consider optimal memory alignment and packing for variables.
@@ -17,27 +18,29 @@ namespace tvg {
     class Base
     {
         ~virtual Base()
-	{
+        {
             //TODO: ...
-	}
+        }
 		
-	virtual bool do() = 0;	
+        virtual bool do() = 0;	
     };
 
+    //Internally used classes(structures) don't need visibility.
+    //If the classes are used by other domains(i.e renderer <-> common), Please use them.
     class MyClass : BaseClass
     {
-	static constexpr const float CONST_VALUE = 1.0;          //const value
-	enum Type : uint8_t {Default = 0, Type1, Type2, Type3};  //enum value
-	Type type = Type::Default;  //specify an initialize value if it's essential
-	float length = 1.0f;
-	float size;                 //do not assign initial value if it's not logically necessary.
+        static constexpr const float CONST_VALUE = 1.0;          //const value
+        enum Type : uint8_t {Default = 0, Type1, Type2, Type3};  //enum value
+        Type type = Type::Default;  //specify an initialize value if it's essential
+        float length = 1.0f;
+        float size;                 //do not assign initial value if it's not logically necessary.
 
-	//optimal memory alignment with 3 bytes memory.
-	bool initialized = false;
-	bool valid = false;
-	uint8_t referenceCnt = 0;
+        //optimal memory alignment with 3 bytes memory.
+        bool initialized = false;
+        bool valid = false;
+        uint8_t referenceCnt = 0;
 	
-	bool do() override;         //specify override keyword for clearness
+        bool do() override;         //specify override keyword for clearness
     };
 }
 ```
