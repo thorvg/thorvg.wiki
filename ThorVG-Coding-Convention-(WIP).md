@@ -4,7 +4,7 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 - Use 4 spaces for indentation. (No tab for space).
 - Do not add trailing whitespace to code.
 
-### Class / Struct Definition
+### Class / Structure
 - Use the `tvg` namespace instead of using the TVG prefix in names.
 - Class and struct names should begin with a capital letter.
 - Visibility(e.g, `public`, `protected`, `private`) specifiers are optional for internally used classes.
@@ -43,7 +43,7 @@ namespace tvg {
 }
 ```
 
-### Method / Functions
+### Method / Function
 - Avoid using setter/getter methods or functions unless necessary.
 
 ```
