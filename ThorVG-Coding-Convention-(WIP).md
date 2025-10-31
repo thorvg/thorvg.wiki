@@ -26,14 +26,12 @@ void func()
     if (a) {
         if (b) {
             if (c) {
-                //do something
+                for (auto& it : list) {
+                    if (!it.disabled) {
+                        //do something
+                    }
+                }
             }
-        }
-    }
-
-    for (auto& it : list) {
-        if (!it.disabled) {
-            //do something
         }
     }
 }
@@ -44,7 +42,6 @@ void func()
     if (!a) return;
     if (!b) return;
     if (!c) return;
-    //do something
 
     for (auto& it : list) {
         if (it.disabled) continue;
