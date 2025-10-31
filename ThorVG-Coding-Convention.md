@@ -102,7 +102,7 @@ namespace tvg
 	
         MyClass()
         {
-            tvg::calloc<char*>(NAME_MAX * sizeof(char));
+            name = tvg::calloc<char*>(NAME_MAX * sizeof(char));
         }
 
         ~MyClass()
