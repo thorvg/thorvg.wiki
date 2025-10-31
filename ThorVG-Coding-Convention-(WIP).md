@@ -94,7 +94,7 @@ method2()
 {
 }
 ```
-- Use an `_` prefix for static internal methods.
+- Use an `_` prefix for static internal functions.
 ```
 static void _internalMethod()
 {
