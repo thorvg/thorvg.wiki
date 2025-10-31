@@ -16,7 +16,7 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 namespace tvg {
     class Base
     {
-	~virtual Base()
+        ~virtual Base()
 	{
             //TODO: ...
 	}
