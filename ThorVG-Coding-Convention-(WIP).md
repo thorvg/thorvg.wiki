@@ -49,7 +49,7 @@ namespace tvg {
 }
 ```
 
-### Method / Function
+### Methods / Functions
 - Avoid using setter/getter methods or functions unless necessary.
 
 ```
@@ -74,7 +74,7 @@ float MyStroke::size()
 }
 ```
 
-### Conditions
+### Conditions / Loops
 - **if-else**
 ```
 // Deafult style
@@ -118,7 +118,14 @@ switch (condition) {
     default: break;
 }   
 ```
-
-
-
-
+- **for**
+```
+for (auto x = 0; x < 10; x++) {
+   doSomething();
+}
+```
+- **while**
+while (true) {
+   doSomething();
+}
+```
