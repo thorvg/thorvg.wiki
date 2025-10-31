@@ -63,6 +63,48 @@ Stroke
 
 ```
 
+Don't add exception handling unnecessarily; instead, design the code to prevent such situations from occurring.
+
+```
+/* A Bad Case */
+bool ThorVG_API(int val)
+{
+    actionA(val);
+    actionB(val)
+}
+
+bool actionA(val)
+{
+   if (val < 0 || val > 1000) return false;
+   ...
+}
+
+bool actionB(val)
+{
+   if (val < 0 || val > 1000) return false;
+   ...
+}
+
+/* A Good Case */
+bool ThorVG_API(int val)
+{
+    if (val < 0 || val > 1000) return false;
+    actionA(val);
+    actionB(val)
+}
+
+bool actionA(val)
+{
+   ...
+}
+
+bool actionB(val)
+{
+   ...
+}
+
+```
+
 ### Class / Structure
 
 - Use the `tvg` namespace instead of using the TVG prefix in names.
