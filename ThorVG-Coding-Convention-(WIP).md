@@ -73,6 +73,31 @@ float MyStroke::size()
    return stroke.size;
 }
 ```
+- Use 2 spaces between functions/methods implementations in cpp file.
+```
+MyClass::Method1()
+{
+    ...
+}
+
+
+MyClass::Method2()
+{
+    ...
+}
+
+
+method1()
+{
+    ...
+}
+
+
+method2()
+{
+    ...
+}
+```
 
 ### Conditions / Loops
 - **if-else**
