@@ -379,7 +379,7 @@ void func()
 }
 ```
 
-- If there's case it shouldn't be happend, You can use `TVGERR()` instead of a comment.
+- If there's case it shouldn't be happend, You can use `TVGERR()` instead of a comment or `assert()`
 
 ```
 void func()
