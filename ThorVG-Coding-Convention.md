@@ -45,7 +45,7 @@ int var = 3;  //It's ok, if it needs a explicit type declaration.
 
 ```
 /* Bad Cases */
-auto i = false;              // Hard to read (X)
+auto i = false;              // Hard to understand the purpose (X)
 auto isInitialized = false;  // `is` is not strictly necessary in the name, as the type is already boolean (X)
 
 Stroke
