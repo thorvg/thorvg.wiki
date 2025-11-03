@@ -380,7 +380,7 @@ void func()
 }
 ```
 
-- If there's information that needs to be cached, You can use `TVGLOG()` instead of a comment.
+- If there's information that needs to be catched, You can use `TVGLOG()` instead of a comment.
 
 ```
 void func()
