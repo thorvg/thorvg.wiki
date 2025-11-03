@@ -364,7 +364,7 @@ if (n <= 1) {
     for (int i = 2; i <= sqrt(n); ++i) {
         if (n % i == 0) {
             prime = false;
-            break; // No need to check further if a divisor is found
+            break;
         }
     }
 }
