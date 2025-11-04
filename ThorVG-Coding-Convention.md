@@ -18,7 +18,7 @@ Pointer* pointer = nullptr; //O
 Pointer *pointer = nullptr; //X
 ```
 
-- Do not null check for pointers before free/delete it.
+- Do not null check for pointers before free/delete.
 
 ```
    if (pointer) tvg::free(pointer); //X
