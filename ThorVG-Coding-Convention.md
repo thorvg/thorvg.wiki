@@ -18,6 +18,15 @@ Pointer* pointer = nullptr; //O
 Pointer *pointer = nullptr; //X
 ```
 
+- Do not null check for pointers before free/delete it.
+
+```
+   if (pointer) tvg::free(pointer); //X
+   if (pointer) delete(pointer)     //X
+   tvg::free(pointer);              //O
+   delete(pointer);                 //O
+```
+
 - Using `this` specifier to reference member variables or methods is not mandatory.
 
 ```
