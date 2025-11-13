@@ -20,7 +20,7 @@ GitHub Copilot provides valuable suggestions that can range from simple syntax f
 
 Rely on the system and save your review time. Even if you don't point them out, the system will highlight at least the minimal errors in the PR, and the PR submitter must address these issues first based on the feedback received.
 
-### 2. If you are a designated reviewer, take ownership and lead the review process. (refer to the [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS))
+### 2. If you are a designated reviewer, take ownership and lead the review process.
 
 Be mindful of which areas (folders or files) you are responsible for, and actively review pull requests that involve your assigned modules. As a reviewer, you play a crucial role in maintaining the quality and performance of your domain. This includes working collaboratively with contributors to uphold standards, improve functionality, and ensure long-term maintainability.
 
