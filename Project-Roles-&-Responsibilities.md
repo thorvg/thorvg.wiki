@@ -11,7 +11,7 @@ The final decision-maker for the ThorVG project.
 
 
 ## Core Maintainer
-A trusted, senior leader with elevated authority and administrative access, focusing on governance, strategy, and project continuity. They act as the **primary strategic deputies** to the Project Lead.
+A trusted, senior leader with elevated authority and **administrative access**, focusing on governance, strategy, and project continuity. They act as the **primary strategic deputies** to the Project Lead.
 
 - Act as the primary decision-maker and representative in the **absence of the Project Lead**
 - Help define and evolve the project’s **long-term strategy and governance model**
@@ -22,7 +22,7 @@ A trusted, senior leader with elevated authority and administrative access, focu
 
 
 ## Maintainer
-A trusted contributor with maintainer access and technical leadership, focusing on execution, code quality, and day-to-day operations of the repository. They are the **gatekeepers** of the codebase.
+A trusted contributor with **maintainer access** and technical leadership, focusing on execution, code quality, and day-to-day operations of the repository. They are the **gatekeepers** of the codebase.
 
 - **Review and merge Pull Requests**, performing issue management and ensuring the integrity of the main branch
 - Ensure code quality, style, performance, and architectural consistency across the repository
@@ -32,7 +32,7 @@ A trusted contributor with maintainer access and technical leadership, focusing 
 - **Approve or nominate new Core Contributors**
 
 ## Core Contributor
-A frequent and committed contributor who takes technical ownership of specific modules or components within the ThorVG project. Core Contributors are essential to feature development, performance tuning, and modular maintenance.
+A frequent and committed contributor with **write access** to the repository, who takes technical ownership of specific modules or components within the ThorVG project. Core Contributors are essential to feature development, performance tuning, and modular maintenance.
 
 - Actively develop and maintain specific modules or subsystems
 - Propose and implement architectural or functional improvements
