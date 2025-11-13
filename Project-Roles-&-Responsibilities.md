@@ -18,7 +18,7 @@ A trusted, senior leader with elevated authority and administrative access, focu
 - Own and coordinate **major release cycles and version planning**
 - Maintain deep knowledge of the overall architecture and design
 - Ensure the project’s stability and long-term health
--** Approve or nominate new Core Contributors and Maintainers**
+- **Approve or nominate new Core Contributors and Maintainers**
 
 
 ## Maintainer
