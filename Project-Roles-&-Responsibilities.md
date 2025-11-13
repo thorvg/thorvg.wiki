@@ -22,11 +22,11 @@ A trusted, senior leader with elevated authority and administrative access, focu
 
 
 ## Maintainer
-A trusted contributor with maintainer access and technical leadership, focusing on execution, code quality, and day-to-day operations of the repository. They are the **gatekeepers **of the codebase.
+A trusted contributor with maintainer access and technical leadership, focusing on execution, code quality, and day-to-day operations of the repository. They are the **gatekeepers** of the codebase.
 
 - **Review and merge Pull Requests**, performing issue management and ensuring the integrity of the main branch
 - Ensure code quality, style, performance, and architectural consistency across the repository
-- Participate in **execution planning **for minor version milestones and near-term roadmap activities
+- Participate in **execution planning** for minor version milestones and near-term roadmap activities
 - Provide feedback, guidance, and mentorship to contributors
 - Support release preparation (especially for patch/minor versions), issue triage, and bug resolution
 - **Approve or nominate new Core Contributors**
