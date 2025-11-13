@@ -14,7 +14,7 @@ The final decision-maker for the ThorVG project.
 A trusted, senior leader with elevated authority and administrative access, focusing on governance, strategy, and project continuity. They act as the **primary strategic deputies** to the Project Lead.
 
 - Act as the primary decision-maker and representative in the **absence of the Project Lead**
-- Help define and evolve the project’s** long-term strategy and governance model**
+- Help define and evolve the project’s **long-term strategy and governance model**
 - Own and coordinate **major release cycles and version planning**
 - Maintain deep knowledge of the overall architecture and design
 - Ensure the project’s stability and long-term health
