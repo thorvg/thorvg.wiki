@@ -30,13 +30,11 @@
 - [ ] **Unit-Test:** Upgrade(or replace) the ThorVG Unit-test. [Issue #2165](https://github.com/thorvg/thorvg/issues/2165)
 - [ ] **deb:** Support the official Debian package. [Issue #1719](https://github.com/thorvg/thorvg/issues/1719)
 - [ ] **brew:** Support the official homebrew package. [Issue #1722](https://github.com/thorvg/thorvg/issues/1722)
-- [ ] **Unity:** Support Unity Integration as ThorVG.Unity
+- [x] **Unity:** Support Unity Integration as ThorVG.Unity
 - [x] **rpm:** Support the official Fedora package.
 ***
 ### **1.0 Release**
 - [ ] Focus on revising and streamlining the official APIs to enhance usability and efficiency. [Issue #1372](https://github.com/thorvg/thorvg/issues/1372)
 ***
 ### **Roadmap**
-<img width="2374" height="auto" alt="image" src="https://github.com/user-attachments/assets/5fe3cf04-80e3-4a96-9c43-d9c47785356a" />
-
-
+<img width="3152" height="2077" alt="image" src="https://github.com/user-attachments/assets/fd185484-61de-461d-823b-aa4c21997284" />
