@@ -12,7 +12,7 @@ The **final decision-maker** with for the ThorVG project.
 
 
 ## Maintainer
-A **trusted**, **proactive** senior leader with **maintainer** access, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead.
+A **trusted**, **proactive** senior leader with **maintain** access, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead.
 
 - Maintain **deep knowledge of the overall architecture and design decisions**
 - **Align ongoing work** with the project's vision and roadmap
