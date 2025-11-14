@@ -8,7 +8,7 @@ The **final decision-maker** for the ThorVG project.
 - Define the project's **long-term vision**, **goals**, and **core architecture**
 - Oversee the **roadmap** and **major strategic directions**
 - **Coordinate multiple projects** in ThorVG, resolve **high-level technical** or **governance conflicts**
-- Appoint or approve Maintainers
+- Appoint or approve Maintainers, ensure Maintainers are aligned and empowered to execute the project’s roadmap
 
 
 ## Maintainer
