@@ -7,14 +7,14 @@ The **final decision-maker** for the ThorVG project.
 - Act as the public **representative** of the project
 - Define the project's **long-term vision**, **goals**, and **core architecture**
 - Oversee the **roadmap** and **major strategic directions**
-- Resolve **high-level technical** or **governance conflicts**
+- **Coordinate multiple projects** in ThorVG, resolve **high-level technical** or **governance conflicts**
 - Appoint or approve Maintainers
 
 
 ## Maintainer
 A **trusted**, **proactive** senior leader with **maintain** access, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead.
 
-- Maintain **deep knowledge of the overall architecture and design decisions**
+- Maintain **deep knowledge of the overall architecture and design decisions** for a given project
 - **Align ongoing work** with the project's vision and roadmap
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
