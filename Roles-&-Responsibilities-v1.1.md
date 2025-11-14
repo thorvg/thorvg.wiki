@@ -31,6 +31,7 @@ A **trusted** contributor with **write** access to the repository, responsible f
 - Review and provide **feedback on pull requests** within their domain
 - Participate in **debugging** and **resolution**, **write tests**, improve **documentation**, and share implementation **insights**
 - **Propose** and implement architectural or functional improvements
+- **Nominate** new Core Contributors
 - **Mentor contributors** and support the onboarding process
 
 
