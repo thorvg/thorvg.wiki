@@ -18,9 +18,8 @@ A **trusted**, **proactive** senior leader with **maintain** access, **responsib
 - **Align ongoing work** with the project's vision and roadmap
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
-- Review, and approve new Core Contributors
 - Make **final technical decisions** in the **absence of the Project Lead**
-
+- Review, and approve new Core Contributors
 
 ## Core Contributor
 A **trusted** contributor with **write** access to the repository, responsible for **executing technical work** across specific modules or systems. Core Contributors focus on **implementation**, **quality**, and **daily operations** while maintaining architectural consistency.
@@ -31,9 +30,8 @@ A **trusted** contributor with **write** access to the repository, responsible f
 - **Review** and provide **feedback on pull requests** within their domain
 - Participate in **debugging** and **resolution**, **write tests**, improve **documentation**, and share implementation **insights**
 - Propose and implement **architectural or functional improvements**
-- Nominate new Core Contributors
 - **Mentor contributors** and support the onboarding process
-
+- Nominate new Core Contributors
 
 ## Contributor
 Anyone who **contributes to the project in any form**, including code and documentation. Contributors may be first-time participants or recurring collaborators.
