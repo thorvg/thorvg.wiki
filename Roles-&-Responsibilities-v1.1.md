@@ -7,7 +7,7 @@ The **final decision-maker** with for the ThorVG project.
 - Act as the public **representative** of the project
 - Define the project's **long-term vision**, **goals**, and **core architecture**
 - Oversee the **roadmap** and **major strategic directions**
-- Resolve high-level technical or governance conflicts
+- Resolve **high-level technical** or **governance conflicts**
 - Appoint or approve Maintainers
 
 
