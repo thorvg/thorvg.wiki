@@ -19,6 +19,7 @@ A **trusted**, **proactive** senior leader with **maintain access** to the repos
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
 - Coordinate and run **release cycles** and **version planning**
+- Review and provide feedback on pull requests for a given project
 - Make **final technical decisions** in the **absence of the Project Lead**
 - Review, and approve new Core Contributors
 
