@@ -19,7 +19,7 @@ A **trusted**, **proactive** senior leader with **maintain** access, **responsib
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
 - Nominate, review, and approve new Core Contributors
-- Make final technical decisions in the **absence of the Project Lead**
+- Make **final technical decisions** in the **absence of the Project Lead**
 
 
 ## Core Contributor
