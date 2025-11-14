@@ -28,7 +28,7 @@ A **trusted** contributor with **write** access to the repository, responsible f
 - Collaborate closely with Maintainers to **align with project goals**
 - Actively develop and **maintain specific modules or subsystems**
 - Ensure **high standards of code quality**, **performance**, and **style**
-- Review and provide **feedback on pull requests** within their domain
+- **Review** and provide **feedback on pull requests** within their domain
 - Participate in **debugging** and **resolution**, **write tests**, improve **documentation**, and share implementation **insights**
 - **Propose** and implement architectural or functional improvements
 - **Nominate** new Core Contributors
