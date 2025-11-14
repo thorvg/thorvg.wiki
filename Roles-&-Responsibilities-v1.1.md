@@ -19,7 +19,7 @@ A **trusted**, **proactive** senior leader with **maintain access** to the repos
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
 - Coordinate and run **release cycles** and **version planning**
-- Review and provide feedback on pull requests for a given project
+- **Review** on pull requests **for a given project**
 - Make **final technical decisions** in the **absence of the Project Lead**
 - Review, and approve new Core Contributors
 
@@ -29,7 +29,7 @@ A **trusted** contributor with **write access** to the repository, responsible f
 - Collaborate closely with Maintainers to **align with project goals**
 - Actively develop and **maintain specific modules or subsystems**
 - Ensure **high standards of code quality**, **performance**, and **style**
-- **Review** and provide **feedback on pull requests** within their domain
+- **Review** on pull requests **within their domain**
 - Participate in **debugging** and **resolution**, **write tests**, improve **documentation**, and share implementation **insights**
 - Propose and implement **architectural or functional improvements**
 - **Mentor contributors** and support the onboarding process
