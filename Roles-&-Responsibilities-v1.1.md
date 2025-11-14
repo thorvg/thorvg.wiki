@@ -12,7 +12,7 @@ The **final decision-maker** for the ThorVG project.
 
 
 ## Maintainer
-A **trusted**, **proactive** senior leader with **maintain** access, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead.
+A **trusted**, **proactive** senior leader with **maintain access**, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead.
 
 - Maintain **deep knowledge of the overall architecture and design decisions** for a given project
 - **Align ongoing work** with the project's vision and roadmap
@@ -23,7 +23,7 @@ A **trusted**, **proactive** senior leader with **maintain** access, **responsib
 - Review, and approve new Core Contributors
 
 ## Core Contributor
-A **trusted** contributor with **write** access to the repository, responsible for **executing technical work** across specific modules or systems. Core Contributors focus on **implementation**, **quality**, and **daily operations** while maintaining architectural consistency.
+A **trusted** contributor with **write access** to the repository, responsible for **executing technical work** across specific modules or systems. Core Contributors focus on **implementation**, **quality**, and **daily operations** while maintaining architectural consistency.
 
 - Collaborate closely with Maintainers to **align with project goals**
 - Actively develop and **maintain specific modules or subsystems**
