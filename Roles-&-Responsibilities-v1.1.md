@@ -18,6 +18,7 @@ A **trusted**, **proactive** senior leader with **maintain** access, **responsib
 - **Align ongoing work** with the project's vision and roadmap
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
 - Ensure **stability**, **performance**, and **consistency** across the project
+- Coordinate and run **release cycles** and **version planning**
 - Make **final technical decisions** in the **absence of the Project Lead**
 - Review, and approve new Core Contributors
 
