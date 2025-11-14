@@ -23,7 +23,7 @@ A **trusted**, **proactive** senior leader with **maintainer** access, **respons
 
 
 ## Core Contributor
-A **trusted **contributor with **write** access to the repository, responsible for **executing technical work** across specific modules or systems. Core Contributors focus on **implementation**, **quality**, and **daily operations** while maintaining architectural consistency.
+A **trusted** contributor with **write** access to the repository, responsible for **executing technical work** across specific modules or systems. Core Contributors focus on **implementation**, **quality**, and **daily operations** while maintaining architectural consistency.
 
 - Collaborate closely with Maintainers to **align with project goals**
 - Actively develop and **maintain specific modules or subsystems**
