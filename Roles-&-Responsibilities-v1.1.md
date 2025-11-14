@@ -2,7 +2,7 @@ This page defines the official roles within the ThorVG project and outlines thei
 
 
 ## Project Lead
-The **final decision-maker** with for the ThorVG project.
+The **final decision-maker** for the ThorVG project.
 
 - Act as the public **representative** of the project
 - Define the project's **long-term vision**, **goals**, and **core architecture**
