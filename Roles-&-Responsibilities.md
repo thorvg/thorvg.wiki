@@ -1,5 +1,6 @@
-This page defines the official roles within the ThorVG project and outlines their responsibilities. These roles are designed to maintain code quality, guide contributors, and support the project’s long-term sustainability. You can check [CONTRIBUTORS](https://github.com/thorvg/thorvg/blob/main/CONTRIBUTORS.md) list here.
+### **Version: v1.2 (2025.11.17)**
 
+This page defines the official roles within the ThorVG project and outlines their responsibilities. These roles are designed to maintain code quality, guide contributors, and support the project’s long-term sustainability. You can check [CONTRIBUTORS](https://github.com/thorvg/thorvg/blob/main/CONTRIBUTORS.md) list here.
 
 ## Project Lead
 The **final decision-maker** for the ThorVG project.
