@@ -9,11 +9,12 @@ The **final decision-maker** for the ThorVG project.
 - Oversee the **roadmap** and **major strategic directions**
 - **Coordinate multiple projects** in ThorVG, resolve **high-level technical** or **governance conflicts**
 - **Appoint Maintainers**, ensure Maintainers are aligned and empowered to execute the project’s roadmap
-
+- Assume the **responsibilities of a Maintainer** when needed.
 
 ## Maintainer
 A **trusted**, **proactive** senior leader with **maintain access** to the repository, **responsible for governance, technical strategy, and project sustainability**. Maintainers act as the primary strategic deputies to the Project Lead. **Only active** individuals can be maintainers, and inactivity for 3 months may result in a role change to Core Contributor.
 
+- Assume the **responsibilities of a Core Contributor** when needed.
 - Maintain **deep knowledge of the overall architecture and design decisions** for a given project
 - **Align ongoing work** with the project's vision and roadmap
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
