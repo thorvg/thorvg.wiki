@@ -35,7 +35,7 @@ A **trusted** contributor with **write access** to the repository, responsible f
 - Participate in **debugging** and **resolution**, **write tests**, improve **documentation**, and share implementation **insights**
 - Propose and implement **architectural or functional improvements**
 - **Mentor contributors** and support the onboarding process
-- Nominate new Core Contributors
+- Can nominate new Core Contributors
 
 ## Contributor
 Anyone who **contributes to the project in any form**, including code and documentation. Contributors may be first-time participants or recurring collaborators.
