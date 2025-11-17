@@ -17,7 +17,7 @@ A **trusted**, **proactive** senior leader with **maintain access** to the repos
 - Maintain **deep knowledge of the overall architecture and design decisions** for a given project
 - **Align ongoing work** with the project's vision and roadmap
 - Oversee **issue triage**, **bug resolution**, and **technical direction**
-- Ensure **stability**, **performance**, and **consistency** across the project
+- Ensure **stability**, **performance**, and **consistency** across the given project
 - Coordinate and run **release cycles** and **version planning**
 - **Review** on pull requests **for a given project**
 - Make **final technical decisions** in the **absence of the Project Lead**
