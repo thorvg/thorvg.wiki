@@ -6,6 +6,7 @@ This page defines the official roles within the ThorVG project and outlines thei
 The **final decision-maker** for the ThorVG project.
 
 - Act as the public **representative** of the project
+- Establish and operate the **project's policies and governance** in collaboration with the maintainers.
 - Define the project's **long-term vision**, **goals**, and **core architecture**
 - Oversee the **roadmap** and **major strategic directions**
 - **Coordinate multiple projects** in ThorVG, resolve **high-level technical** or **governance conflicts**
