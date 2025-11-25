@@ -27,6 +27,12 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Linear Gradient` | Linear Gradient Fill          |
 | `Radial Gradient` | Radial Gradient Fill          |
 
+| Images           | Description                   |
+|------------------|-------------------------------|
+| `Embedded`       | base64 embedded image         |
+| `Path`           | Local/URL Images              |
+| `Formats`        | Jpg, Png, Webp                |
+
 | Transforms       | Description                   |
 |------------------|-------------------------------|
 | `Anchor Point`   | Anchor position               |
@@ -64,10 +70,9 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Path Masking`    | Path Clipping                  |
 | `Subtract`        | Subtract Masking               |
 
-| Advanced         | Description                             |
+| Others           | Description                             |
 |------------------|-----------------------------------------|
 | `Expressions`    | Lottie Scripting                        |
-| `Images`         | (Embedded/External) JPG/Png/WebP        |
 | `Markers`        | (Named) Animation Sectors               |
 | `Precomps`       | Pre-composition Layers                  |
 | `Time Remap`     | Time Remapping                          |
