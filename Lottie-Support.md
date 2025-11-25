@@ -4,35 +4,52 @@ Here list shows the major feature coverage support by ThorVG Lottie
 
 | Shapes           | Description                   |
 |------------------|-------------------------------|
-| `Path`           | Path                          |
 | `Ellipse`        | Circle / Ellipse              |
-| `Rectangle`      | (Rounded) Rectangle           |
-| `Polystar`       | Polystar or Polygon           |
 | `Group`          | Elements Grouping             |
+| `Path`           | Path                          |
+| `Polystar`       | Polystar or Polygon           |
+| `Rectangle`      | (Rounded) Rectangle           |
 
 | Strokes          | Description                   |
 |------------------|-------------------------------|
-| `Width`          | Stroke Width                  |
+| `Dahses`         | Dash style stroke             |
+| `MiterLimit`     | Miter extension limit size    |
+| `Offset`         | Dash offset position          |
 | `StrokeCap`      | Butt/Round/Square             |
 | `StrokeJoin`     | Miter/Bevel/Join              |
-| `MiterLimit`     | Miter extension limit size    |
-| `Dahses`         | Dash style stroke             |
-| `Offset`         | Dash offset position          |
+| `Width`          | Stroke Width                  |
 
-| Fills            | Description                   |
-|------------------|-------------------------------|
-| `Color`          | Solid Color                   |
-| `Opacity`        | Opacity                       |
-| `FillRule`       | NonZero or EvenOdd            |
-| `LinearGradient` | Linear Gradient Fill          |
-| `RadialGradient` | Radial Gradient Fill          |
+| Fills             | Description                   |
+|-------------------|-------------------------------|
+| `Color`           | Solid Color                   |
+| `Opacity`         | Opacity                       |
+| `Fill Rule`       | NonZero or EvenOdd            |
+| `Linear Gradient` | Linear Gradient Fill          |
+| `Radial Gradient` | Radial Gradient Fill          |
 
 | Transforms       | Description                   |
 |------------------|-------------------------------|
-| `Position`       | (seperated) x, y coordinates  |
-| `Scale`          | x, y, scale factors           |
 | `Anchor Point`   | Anchor position               |
+| `Auto Orient`    | Directional position (vector) |
 | `Opacity`        | Opacity                       |
 | `Parenting`      | relative transformation       |
-| `Auto Orient`    | Directional position (vector) |
+| `Position`       | (seperated) x, y coordinates  |
+| `Scale`          | x, y, scale factors           |
 | `Skew `          | Skew transformation           |
+
+| Modifiers        | Description                             |
+|------------------|-----------------------------------------|
+| `Offset Path`    | Add offset to Shapes                    |
+| `Repeater`       | Repeat Shape drawing                    |
+| `Roundness`      | Shape Rounding                          |
+| `TrimPath`       | (Individual/Simultaneous) Path Trimming | 
+
+| Advanced         | Description                             |
+|------------------|-----------------------------------------|
+| `Expressions`    | Scripting                               |
+| `Images`         | (Embedded/External) JPG/Png/WebP        |
+| `Markers`        | (Named) Animation Sectors               |
+| `Precomps`       | Pre-composition Layers                  |
+| `Time Remap`     | Time Remapping                          |
+| `Time Stretch`   | Time Stretching                         |
+| `Slots`          | Property Overriding                     |
