@@ -70,6 +70,34 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Path Masking`    | Path Clipping                  |
 | `Subtract`        | Subtract Masking               |
 
+| Mattes     | Description                          |
+|------------|--------------------------------------|
+| `Alpha`    | (Inverted) Alpha Blending            |
+| `Luma`     | (Inverted) Grayscale Alpha Blending  |
+
+| LayerEffect          | Description                        |
+|----------------------|------------------------------------|
+| `Fill`               | Replace Color                      |
+| `Drop Shadow`        | Drop Shadow Effect                 |
+| `Expression Control` | Control effects with Expressions   |
+| `Gaussian Blur`      | Gaussian Blurring                  |
+| `Stroke`             | Modifying Stroke                   |
+| `Tint`               | Color Tinting                      |
+| `Tritone`            | 3-Color Tinting                    |
+
+| Text                 | Description                        |
+|----------------------|------------------------------------|
+| `Alignment Options`  | Char/Word/Line/All                 |
+| `Caps`               | Regular, AllCaps, SmallCaps        |
+| `Document`           | Default Text Metric & Layout       |
+| `Fonts`              | Local/URL Fonts Support            |
+| `Glyphs`             | Embedded Glyphs Support            |
+| `Justify`            | Horizontal Alignment               |
+| `Outline`            | Text Outline Width, Color          |
+| `Range Selector`     | Range-based Text Styling           |
+| `Text Path`          | Text on Path                       |
+| `Tracking`           | Character Spacing                  |
+
 | Others           | Description                             |
 |------------------|-----------------------------------------|
 | `Expressions`    | Lottie Scripting                        |
