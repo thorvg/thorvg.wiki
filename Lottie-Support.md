@@ -32,10 +32,18 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Anchor Point`   | Anchor position               |
 | `Auto Orient`    | Directional position (vector) |
 | `Opacity`        | Opacity                       |
-| `Parenting`      | relative transformation       |
+| `Parenting`      | Relative transformation       |
 | `Position`       | (seperated) x, y coordinates  |
 | `Scale`          | x, y, scale factors           |
 | `Skew `          | Skew transformation           |
+
+| Interpolators     | Description                    |
+|-------------------|--------------------------------|
+| `Linear`          | Linear Interpolation           |
+| `Bezier`          | Cubic-Bezier Interpolation     |
+| `Hold`            | Hold Interpolation             |
+| `Spatial Bezier`  | Spatial Bezier Interpolation   |
+| `Rov Across Time` | Rove Across Time Interpolation |
 
 | Modifiers        | Description                             |
 |------------------|-----------------------------------------|
@@ -43,6 +51,18 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Repeater`       | Repeat Shape drawing                    |
 | `Roundness`      | Shape Rounding                          |
 | `TrimPath`       | (Individual/Simultaneous) Path Trimming | 
+
+| Masks             | Description                    |
+|-------------------|--------------------------------|
+| `Add`             | Add Masking                    |
+| `Darken`          | Darken Blending Masking        |
+| `Difference`      | Difference Masking             |
+| `Expansion`       | Masking Offset Expansion       |
+| `Intersect`       | Intersect Masking              |
+| `Lighten`         | Lighten Blending Masking       |
+| `Opacity`         | Alpha Masking                  |
+| `Path Masking`    | Path Clipping                  |
+| `Subtract`        | Subtract Masking               |
 
 | Advanced         | Description                             |
 |------------------|-----------------------------------------|
