@@ -93,7 +93,7 @@ Here list shows the major feature coverage support by ThorVG Lottie
 | `Fonts`              | Local/URL Fonts Support            |
 | `Glyphs`             | Embedded Glyphs Support            |
 | `Justify`            | Horizontal Alignment               |
-| `Outline`            | Text Outline Width, Color          |
+| `Outline`            | Text Outline                       |
 | `Range Selector`     | Range-based Text Styling           |
 | `Text Path`          | Text on Path                       |
 | `Tracking`           | Character Spacing                  |
