@@ -46,7 +46,7 @@ Here list shows the major feature coverage support by ThorVG Lottie
 
 | Advanced         | Description                             |
 |------------------|-----------------------------------------|
-| `Expressions`    | Scripting                               |
+| `Expressions`    | Lottie Scripting                        |
 | `Images`         | (Embedded/External) JPG/Png/WebP        |
 | `Markers`        | (Named) Animation Sectors               |
 | `Precomps`       | Pre-composition Layers                  |
