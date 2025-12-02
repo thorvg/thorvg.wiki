@@ -146,3 +146,75 @@ $ cd recipes/thorvg
 > ```
 > Open a new PR (https://github.com/conan-io/conan-center-index/compare), and wait for the Conan maintainers' review.
 6. If something went wrong, you can open a new issue on the repository (https://github.com/conan-io/conan-center-index/issues/new/choose).
+
+## Homebrew
+
+1. Fork the Homebrew-core repo (https://github.com/Homebrew/homebrew-core) & create a new branch. For example, if the new thorvg version is 0.15.16:
+
+```bash
+$ git clone https://github.com/your-username/homebrew-core.git
+$ cd homebrew-core
+$ git checkout -b thorvg-v0.15.16
+```
+
+2. Move to the `Formula` folder and create or update `thorvg.rb`:
+
+```bash
+$ cd Formula/t
+```
+
+3. For initial release, create `thorvg.rb` with the following content. For updates, edit the existing file:
+
+> Update the `url` and `sha256` values with the new version. For example, if updating to version 0.15.16:
+> 
+> ```ruby
+> # thorvg.rb
+> url "https://github.com/thorvg/thorvg/archive/refs/tags/v0.15.16.tar.gz"
+> sha256 "a7fc0aaf9e1aa5c1bc8f4f2035571ce87136a3c65fd9b3019eb25f9c58fba83c"
+> ```
+> 
+> To calculate the SHA256 hash, download the tarball and run:
+> 
+> ```bash
+> $ curl -L https://github.com/thorvg/thorvg/archive/refs/tags/v<VERSION>.tar.gz -o thorvg.tar.gz
+> $ shasum -a 256 thorvg.tar.gz
+> ```
+> 
+> Replace `<VERSION>` with the actual version number (e.g., `0.15.16`).
+ 
+
+
+4. Test the formula locally:
+
+> Run audit checks:
+> 
+> ```bash
+> $ brew audit --strict thorvg.rb
+> ```
+> 
+> Build and install from source:
+> 
+> ```bash
+> $ brew tap-new your-username/thorvg
+> $ brew install --build-from-source your-username/thorvg/thorvg
+> $ brew test your-username/thorvg/thorvg
+> ```
+> 
+> Run the test:
+> 
+> ```bash
+> $ brew test thorvg
+> ```
+
+5. If the tests pass, commit and push the changes:
+
+```bash
+$ git add Formula/thorvg.rb
+$ git commit -m "thorvg: update to <VERSION>"
+$ git push --set-upstream origin thorvg-v<VERSION>
+```
+
+Replace `<VERSION>` with the actual version number (e.g., `0.15.16`).
+
+
+6. Create a Pull Request on GitHub (https://github.com/Homebrew/homebrew-core/compare) and wait for the Homebrew maintainers' review.
