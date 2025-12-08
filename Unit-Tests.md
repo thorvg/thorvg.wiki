@@ -4,7 +4,7 @@ Install lcov and GenHtml(https://mesonbuild.com/Unit-tests.html#coverage)
 
 Run Test:
 ```  
-$meson setup builddir -Dtests=true -Db_coverage=true -Dbindings=capi -Dloaders=all -Dsavers=all
+$meson setup builddir -Dtests=true -Db_coverage=true -Dengines="sw" -Dbindings=capi -Dloaders=all -Dsavers=all -Dextra=""
 $ninja -C builddir install test  //make sure the test is working
 $ninja -C builddir install test coverage-html 
 ```
