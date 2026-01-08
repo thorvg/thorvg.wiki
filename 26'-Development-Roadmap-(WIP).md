@@ -21,6 +21,7 @@
 - [ ] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
 - [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
 - [ ] **Andorid GL:** Integrate ThorVG's OpenGL backend within the Android rendering pipeline. [#23](https://github.com/thorvg/thorvg.android/issues/23)
+- [ ] **GPU Unit-Test:** Add GL/WGPU engines unit-test. [#4095](https://github.com/thorvg/thorvg/issues/4095)
 
 ## Roadmap
 
