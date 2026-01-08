@@ -27,4 +27,4 @@
 
 ## Roadmap
 
-<img width="3037" height="auto" alt="image" src="https://github.com/user-attachments/assets/88d715ea-7530-48d4-b04c-0f02eba0cb37" />
+<img width="3055" height="auto" alt="image" src="https://github.com/user-attachments/assets/08712d08-1da5-4d3e-893c-9bafd5c82354" />
