@@ -4,7 +4,7 @@
 - [ ] **GIF Animation:** Introduce GIF animation playback with GIF loader. [Issue #3453](https://github.com/thorvg/thorvg/issues/3453) [Issue #3446](https://github.com/thorvg/thorvg/issues/3446)
 - [ ] **Vertical Text:** Enhance text feature support with vertical layout.[Issue #3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **OTF format:** Introduce OTF format support alongside the current TTF specification. [Issue #3397](https://github.com/thorvg/thorvg/issues/3397)
-- [ ] **Merge Path:** Introduce the Path interface and support basic path manipulations, including Lottie MergePath. [Issue #3121](https://github.com/thorvg/thorvg/issues/3121) [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
+- [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [Issue #3121](https://github.com/thorvg/thorvg/issues/3121) [Issue #2769](https://github.com/thorvg/thorvg/issues/2769)
 
 ## Roadmap
 
