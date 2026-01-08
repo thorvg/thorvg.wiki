@@ -6,6 +6,7 @@
 - [ ] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 
+
 ## Roadmap
 
 <img width="3037" height="auto" alt="image" src="https://github.com/user-attachments/assets/88d715ea-7530-48d4-b04c-0f02eba0cb37" />
