@@ -12,6 +12,10 @@
 - [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [#2884](https://github.com/thorvg/thorvg/issues/2884)
 - [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
 
+### **Web / Ecosystem**
+- [ ] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
+- [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
+
 ## Roadmap
 
 <img width="3037" height="auto" alt="image" src="https://github.com/user-attachments/assets/88d715ea-7530-48d4-b04c-0f02eba0cb37" />
