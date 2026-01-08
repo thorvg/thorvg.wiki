@@ -13,7 +13,7 @@
 - [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
 
 ### **Web**
-- [ ] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI.[#193](https://github.com/thorvg/thorvg.web/issues/193)
+- [ ] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [ ] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 - [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#4094](https://github.com/thorvg/thorvg/issues/4094)
 
