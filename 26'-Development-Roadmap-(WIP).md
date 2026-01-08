@@ -6,6 +6,11 @@
 - [ ] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 
+### **Optimization**
+- [ ] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls.
+- [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [#2884](https://github.com/thorvg/thorvg/issues/2884)
+- [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
+- [ ] **Metal Backend:** Support Metal backend renderer [#2039](https://github.com/thorvg/thorvg/issues/2039)
 
 ## Roadmap
 
