@@ -27,5 +27,4 @@
 - [ ] **Window System Integration:** Improve Support for Native Windowing Systems. [#4098](https://github.com/thorvg/thorvg/issues/4098)
 
 ## Roadmap
-
-<img width="3075" height="auto" alt="image" src="https://github.com/user-attachments/assets/77a974c9-9f17-4c1f-92f1-7e2885c90321" />
+<img width="3091" height="auto" alt="image" src="https://github.com/user-attachments/assets/a3c25704-fddc-4e60-a7fd-43038bb49d5a" />
