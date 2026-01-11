@@ -6,7 +6,7 @@
 - [ ] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397) [#3258](https://github.com/thorvg/thorvg/issues/3258)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Metal Engine:** Support Metal backend renderer [#2039](https://github.com/thorvg/thorvg/issues/2039)
-- [ ] **CPU Stroking Enhancement:** Improve the Stroke transformation to align with the general transformation order. [#3593](https://github.com/thorvg/thorvg/issues/3593) [#4081](https://github.com/thorvg/thorvg/issues/4081) [#954](https://github.com/thorvg/thorvg/issues/954)
+- [ ] **CPU Stroker:** Improve the Stroke transformation to align with the general transformation order. [#3593](https://github.com/thorvg/thorvg/issues/3593) [#4081](https://github.com/thorvg/thorvg/issues/4081) [#954](https://github.com/thorvg/thorvg/issues/954)
 
 ### **Optimization**
 - [ ] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls. [#4096](https://github.com/thorvg/thorvg/issues/4096)
