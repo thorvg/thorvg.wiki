@@ -144,7 +144,7 @@ Check Points:
 
 ### a. Default 
 ```
-$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread"
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Dextra=”lottie_exp” -Db_sanitize="thread"
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
@@ -154,7 +154,7 @@ Check Points:
 
 ### b. Static loaders
 ```
-$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread" -Dstatic=false
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dexamples=true -Dtests=true -Db_sanitize="thread" -Dextra=”lottie_exp” -Dstatic=false
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
