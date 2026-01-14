@@ -65,7 +65,7 @@ Check Points:
 
 ### b. SIMD & OpenGL ES
 ```
-$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true -Dextra="expressions, opengl_es"
+$ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true -Dextra="lottie_exp, opengl_es"
 ```
 Check Points:
 * Examples Lottie (SW)
