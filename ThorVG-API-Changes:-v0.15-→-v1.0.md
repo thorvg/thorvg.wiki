@@ -10,9 +10,9 @@ ThorVG v1.0 introduces significant changes focused on performance optimization, 
 
 ## Replaced APIs
 
-| Removed APIs (v0)                                                                        | Corresponding APIs (v1)                                                                                             | Notes                                                   |
-| ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Paint::composite(std::unique_ptr<Paint> target, CompositeMethod method)                  | Paint::mask(Paint\* target, MaskMethod method)                                                                      | Composite methods converted to mask methods             |
+| Removed APIs (v0)                          | Corresponding APIs (v1)                   | Notes                                                   |
+| ------------------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
+| Paint::composite(std::unique_ptr<Paint> target, CompositeMethod method)                | Paint::mask(Paint\* target, MaskMethod method)                                                                      | Composite methods converted to mask methods             |
 | CompositeMethod::ClipPath                                                                | Paint::clip(Shape\* clipper)                                                                                        | Separated into dedicated clip API                       |
 | CompositeMethod::AlphaMask                                                               | MaskMethod::Alpha                                                                                                   |                                                         |
 | CompositeMethod::InvAlphaMask                                                            | MaskMethod::InvAlpha                                                                                                |                                                         |
@@ -84,20 +84,14 @@ ThorVG v1.0 introduces significant changes focused on performance optimization, 
 | Scene::identifier()                                                                      | Scene::type()                                                                                                       |                                                         |
 | LinearGradient::identifier()                                                             | LinearGradient::type()                                                                                              |                                                         |
 | RadialGradient::identifier()                                                             | RadialGradient::type()                                                                                              |                                                         |
-| CompositeMethod enum                                                                     | MaskMethod enum                                                                                                     |                                                         |
+| CompositeMethod enum                                                                     | MaskMethod enum                                                                                                     | CanvasEngine enum                                       |                                | Not necessary       |
+| Canvas::reserve(uint32_t n)                             |                                | Not necessary       |
+| Scene::reserve(uint32_t size)                           |                                | Not necessary       |
+| SwCanvas::mempool(MempoolPolicy policy)                 |                                | Not necessary       |
+| SwCanvas::MempoolPolicy enum                            |                                | Not necessary       |
+| CanvasEngine enum                                       |                                | Not necessary       |
+| Shape::appendArc(...)                                   |                                | User Responsibility |
 
-
-## Removed APIs
-
-| Removed APIs (v0)                       | Note                |
-| --------------------------------------- | ------------------- |
-| CanvasEngine enum                       | Not necessary       |
-| Canvas::reserve(uint32_t n)             | Not necessary       |
-| Scene::reserve(uint32_t size)           | Not necessary       |
-| SwCanvas::mempool(MempoolPolicy policy) | Not necessary       |
-| SwCanvas::MempoolPolicy enum            | Not necessary       |
-| CanvasEngine enum                       | Not necessary       |
-| Shape::appendArc(...)                   | User Responsibility |
 ## New APIs
 
 | New APIs (v1)                                                 | Note                 |
