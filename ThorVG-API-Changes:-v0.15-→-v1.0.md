@@ -8,7 +8,7 @@ ThorVG v1.0 introduces significant changes focused on performance optimization, 
 - Composite to Mask Transition: CompositeMethod has been split into MaskMethod and a dedicated clip() API, clarifying masking behavior.
 - API Naming Improvements: Many method names were revised for clarity and expressiveness. For example: stroke() → strokeWidth(), strokeFill(), etc.
 
-## Replaced APIs
+## API Changes:
 
 | Removed APIs (v0)                          | Corresponding APIs (v1)                   | Notes                                                   |
 | ------------------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
