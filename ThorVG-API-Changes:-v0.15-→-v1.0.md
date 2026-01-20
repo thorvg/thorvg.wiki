@@ -1,12 +1,12 @@
 ThorVG v1.0 introduces significant changes focused on performance optimization, cleaner architecture, and API consistency. Below are the key updates:
 
-- Memory Management Refactored: Replaced std::unique_ptr with raw pointers using reference counting for finer control and reduced overhead.
-- Simplified String Parameters: All APIs now use const char* instead of std::string, improving performance and C-compatibility.
-- Class Structure Updated: All public types have been converted from class to struct, promoting a data-oriented design.
-- Enumeration Adjustments: Replaced enum class with enum struct to improve usability and consistency.
-- Canvas Engine Simplification: The CanvasEngine enum has been removed, and initialization is now more straightforward.
-- Composite to Mask Transition: CompositeMethod has been split into MaskMethod and a dedicated clip() API, clarifying masking behavior.
-- API Naming Improvements: Many method names were revised for clarity and expressiveness. For example: stroke() → strokeWidth(), strokeFill(), etc.
+- **Memory Management Refactored**: Replaced std::unique_ptr with raw pointers using reference counting for finer control and reduced overhead.
+- **Simplified String Parameters**: All APIs now use const char* instead of std::string, improving performance and C-compatibility.
+- **Class Structure Updated**: All public types have been converted from class to struct, promoting a data-oriented design.
+- **Enumeration Adjustments**: Replaced enum class with enum struct to improve usability and consistency.
+- **Canvas Engine Simplification**: The CanvasEngine enum has been removed, and initialization is now more straightforward.
+- **Composite to Mask Transition**: CompositeMethod has been split into MaskMethod and a dedicated clip() API, clarifying masking behavior.
+- **API Naming Improvements**: Many method names were revised for clarity and expressiveness. For example: stroke() → strokeWidth(), strokeFill(), etc.
 
 ## API Changes:
 
