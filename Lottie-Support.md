@@ -1,6 +1,6 @@
 The list below shows the major features supported by ThorVG Lottie.
 
-# Supported Features
+# Features
 
 | Shapes           | Description                   |
 |------------------|-------------------------------|
@@ -107,7 +107,7 @@ The list below shows the major features supported by ThorVG Lottie.
 | `Time Stretch`   | Stretching animation duration           |
 | `Slots`          | Property overriding (slots)             |
 
-# Expressions Support
+# Expressions
 
 **Overall Support Rate: 75%** (72% fully supported + 3% partially supported)
 
@@ -319,7 +319,7 @@ The list below shows the major features supported by ThorVG Lottie.
 | Writable variables | User-defined variables in expressions | ✅ |
 | Variable assignment | Assign values to custom variables | ✅ |
 
-## Known Limitations
+## 13. Known Limitations
 
 ### 1. Loop Mode Restrictions
 - ✅ Supported: `"cycle"`, `"pingpong"`
