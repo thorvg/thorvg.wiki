@@ -312,14 +312,7 @@ The list below shows the major features supported by ThorVG Lottie.
 | `ADBE Vectors Group` | Vectors group | ✅ |
 | `ADBE Vector Shape` | Vector shape path | ✅ |
 
-## 12. Custom Variables
-
-| Feature | Description | Status |
-|---|---|---|
-| Writable variables | User-defined variables in expressions | ✅ |
-| Variable assignment | Assign values to custom variables | ✅ |
-
-## 13. Known Limitations
+## Known Limitations
 
 ### 1. Loop Mode Restrictions
 - ✅ Supported: `"cycle"`, `"pingpong"`
