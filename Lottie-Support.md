@@ -319,22 +319,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | Writable variables | User-defined variables in expressions | ✅ |
 | Variable assignment | Assign values to custom variables | ✅ |
 
-## Support Statistics
-
-| Category | Total | Supported | Partial | Not Impl. | Rate |
-|---|---|---|---|---|---|
-| Global Properties | 11 | 7 | 1 | 3 | 73% |
-| Composition Properties | 18 | 7 | 0 | 11 | 39% |
-| Layer Properties | 19 | 15 | 1 | 3 | 84% |
-| Transform Properties | 5 | 5 | 0 | 0 | 100% |
-| Property Methods | 17 | 12 | 4 | 1 | 94% |
-| Math Functions | 13 | 12 | 0 | 1 | 92% |
-| Vector Functions | 4 | 4 | 0 | 0 | 100% |
-| Path Properties | 6 | 3 | 0 | 3 | 50% |
-| Content Methods | 5 | 5 | 0 | 0 | 100% |
-| Effect Methods | 2 | 2 | 0 | 0 | 100% |
-| **Total** | **100** | **72** | **6** | **22** | **78%** |
-
 ## Known Limitations
 
 ### 1. Loop Mode Restrictions
