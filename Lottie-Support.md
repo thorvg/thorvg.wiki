@@ -1,4 +1,4 @@
-The list below shows the major features supported by the lastest ThorVG Lottie.
+The list below shows the major features supported by the latest ThorVG Lottie.
 
 # Features
 
