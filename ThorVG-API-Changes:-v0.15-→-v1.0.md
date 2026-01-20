@@ -91,6 +91,7 @@ ThorVG v1.0 introduces significant changes focused on performance optimization, 
 | SwCanvas::MempoolPolicy enum                            |                                | Not necessary       |
 | CanvasEngine enum                                       |                                | Not necessary       |
 | Shape::appendArc(...)                                   |                                | User Responsibility |
+| LottieAnimation::override(const char* slot)             | LottieAnimation::gen(const char* slot), LottieAnimation::apply(uint32_t id), LottieAnimation::del(uint32_t id) | thorvg_lottie.h |
 
 ## New APIs
 
@@ -123,3 +124,9 @@ ThorVG v1.0 introduces significant changes focused on performance optimization, 
 | BlendMethod::Luminosity                                       | Blending             |
 | BlendMethod::Composition                                      | Blending             |
 | SceneEffect::Tritone (with blend parameter)                   | Scene effects        |
+| LottieAnimation::quality(uint8_t value)                       | thorvg_lottie.h      |
+| LottieAnimation::assign(const char* layer, uint32_t ix, const char* var, float val)      | thorvg_lottie.h |
+| LottieAnimation::tween(float from, float to, float progress)   | thorvg_lottie.h |
+| LottieAnimation::segment(const char* marker)   | thorvg_lottie.h |
+| LottieAnimation::markersCnt()   | thorvg_lottie.h |
+| LottieAnimation::marker(uint32_t idx)   | thorvg_lottie.h |
