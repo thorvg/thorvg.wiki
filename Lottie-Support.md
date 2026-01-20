@@ -111,8 +111,6 @@ The list below shows the major features supported by ThorVG Lottie.
 
 **Overall Support Rate: 75%** (72% fully supported + 3% partially supported)
 
----
-
 ## 1. Global Properties
 
 | Property | Type | Description | Status |
@@ -128,8 +126,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `posterizeTime(fps)` | function | Posterize time by FPS | ❌ |
 | `value` | various | Current property value | ✅ |
 | `index` | number | Layer index | ✅ |
-
----
 
 ## 2. Composition (thisComp) Properties
 
@@ -154,8 +150,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `shutterPhase` | number | Motion blur shutter phase | ❌ |
 | `bgColor` | array | Background color | ❌ |
 | `pixelAspect` | number | Pixel aspect ratio | ❌ |
-
----
 
 ## 3. Layer (thisLayer) Properties
 
@@ -182,7 +176,8 @@ The list below shows the major features supported by ThorVG Lottie.
 | `sampleImage(...)` | function | Sample image at point | ❌ |
 | `audioLevels` | property | Audio level in decibels | ❌ |
 
----
+\* Always returns `false` or `0`  
+\*\* Commented out due to JerryScript conflict issue
 
 ## 4. Transform Properties
 
@@ -193,8 +188,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `scale` | array[2] | Scale percentages | ✅ |
 | `rotation` | number | Rotation in degrees | ✅ |
 | `opacity` | number | Opacity (0-100) | ✅ |
-
----
 
 ## 5. Property Methods
 
@@ -220,6 +213,7 @@ The list below shows the major features supported by ThorVG Lottie.
 | `propertyGroup(level)` | level | Get property group | ⚠️ *** |
 | `smooth(...)` | various | Smooth property value | ❌ |
 
+\* Returns `0` by default  
 \*\* Only `"cycle"` and `"pingpong"` modes supported  
 \*\*\* Only level 1 supported
 
@@ -233,8 +227,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | Continue | `"continue"` | ⚠️ * |
 
 \* Logged as not supported
-
----
 
 ## 6. Math Functions
 
@@ -255,8 +247,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `radiansToDegrees(rad)` | radians | Convert radians to degrees | ✅ |
 | `lookAt(from, to)` | points | Calculate rotation to look at | ❌ |
 
----
-
 ## 7. Vector Math Functions
 
 | Function | Parameters | Description | Status |
@@ -265,8 +255,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `cross(vec1, vec2)` | vectors | Cross product (2D → scalar) | ✅ |
 | `normalize(vec)` | vector | Normalize vector | ✅ |
 | `length(vec)` | vector | Vector length/magnitude | ✅ |
-
----
 
 ## 8. Shape/Path Properties
 
@@ -278,8 +266,6 @@ The list below shows the major features supported by ThorVG Lottie.
 | `inTangents` | array | Path in tangent points | ❌ |
 | `outTangents` | array | Path out tangent points | ❌ |
 | `isClosed` | boolean | Whether path is closed | ❌ |
-
----
 
 ## 9. Content/Group Methods
 
@@ -311,16 +297,12 @@ The list below shows the major features supported by ThorVG Lottie.
 | `end` | number | Trim end percentage | ✅ |
 | `offset` | number | Trim offset | ✅ |
 
----
-
 ## 10. Effect Properties
 
 | Method | Parameters | Description | Status |
 |---|---|---|---|
 | `effect(name/index)` | identifier | Get effect by name or index | ✅ |
 | Effect property access | name | Get effect property by name | ✅ |
-
----
 
 ## 11. Adobe ADBE Reserved Keywords
 
@@ -330,16 +312,12 @@ The list below shows the major features supported by ThorVG Lottie.
 | `ADBE Vectors Group` | Vectors group | ✅ |
 | `ADBE Vector Shape` | Vector shape path | ✅ |
 
----
-
 ## 12. Custom Variables
 
 | Feature | Description | Status |
 |---|---|---|
 | Writable variables | User-defined variables in expressions | ✅ |
 | Variable assignment | Assign values to custom variables | ✅ |
-
----
 
 ## Support Statistics
 
@@ -356,3 +334,17 @@ The list below shows the major features supported by ThorVG Lottie.
 | Content Methods | 5 | 5 | 0 | 0 | 100% |
 | Effect Methods | 2 | 2 | 0 | 0 | 100% |
 | **Total** | **100** | **72** | **6** | **22** | **78%** |
+
+## Known Limitations
+
+### 1. Loop Mode Restrictions
+- ✅ Supported: `"cycle"`, `"pingpong"`
+- ⚠️ Not supported: `"offset"`, `"continue"` (logged only)
+
+### 2. PropertyGroup Limitation
+- Only `propertyGroup(1)` is supported
+- Higher levels return `undefined`
+
+### 3. Audio Properties
+- All audio-related properties return default values (`false` or `0`)
+- No actual audio processing
