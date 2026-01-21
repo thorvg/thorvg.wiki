@@ -163,10 +163,10 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `inPoint` | number | Layer in point (start frame) | ✅ |
 | `outPoint` | number | Layer out point (end frame) | ✅ |
 | `startTime` | number | Layer start time in seconds | ✅ |
-| `hasVideo` | boolean | Whether layer has video | ✅ * |
-| `hasAudio` | boolean | Whether layer has audio | ✅ * |
+| `hasVideo` | boolean | Whether layer has video | ❌ * |
+| `hasAudio` | boolean | Whether layer has audio | ❌ * |
 | `enabled` | boolean | Whether layer is enabled | ✅ |
-| `audioActive` | boolean | Whether audio is active | ✅ * |
+| `audioActive` | boolean | Whether audio is active | ❌ * |
 | `transform` | object | Layer transform properties | ✅ |
 | `timeRemap` | property | Time remapping property | ✅ |
 | `name` | string | Layer name | ⚠️ ** |
@@ -195,9 +195,9 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 |---|---|---|---|
 | `value` | - | Current property value | ✅ |
 | `valueAtTime(t)` | time | Value at specific time | ✅ |
-| `velocity` | - | Current velocity | ✅ * |
+| `velocity` | - | Current velocity | ❌ * |
 | `velocityAtTime(t)` | time | Velocity at specific time | ✅ |
-| `speed` | - | Current speed | ✅ * |
+| `speed` | - | Current speed | ❌ * |
 | `speedAtTime(t)` | time | Speed at specific time | ✅ |
 | `wiggle(freq, amp, ...)` | various | Randomize property value | ✅ |
 | `temporalWiggle(...)` | various | Time-based wiggle | ✅ |
@@ -223,8 +223,8 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 |---|---|---|
 | Cycle | `"cycle"` | ✅ |
 | Ping Pong | `"pingpong"` | ✅ |
-| Offset | `"offset"` | ⚠️ * |
-| Continue | `"continue"` | ⚠️ * |
+| Offset | `"offset"` | ❌ * |
+| Continue | `"continue"` | ❌ * |
 
 \* Logged as not supported
 
