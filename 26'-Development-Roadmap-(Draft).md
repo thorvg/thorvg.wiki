@@ -2,6 +2,7 @@
 - [ ] **Binary Format:** Introduce a new optimized binary format aligned with the Lottie Animation specification. [#4097](https://github.com/thorvg/thorvg/issues/4097) [#2647](https://github.com/thorvg/thorvg/issues/2647)
 - [ ] **Text Emoji:** Introduce a text emoji format compatible with ThorVG Text. [#4092](https://github.com/thorvg/thorvg/issues/4092)
 - [ ] **GIF Animation:** Introduce GIF animation playback with GIF loader. [#3453](https://github.com/thorvg/thorvg/issues/3453) [#3446](https://github.com/thorvg/thorvg/issues/3446)
+- [ ] **SVG Text**: Improve the text support in SVG Spec. [#4107](https://github.com/thorvg/thorvg/issues/4107)
 - [ ] **Vertical Text:** Enhance text feature support with vertical layout.[#3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397) [#3258](https://github.com/thorvg/thorvg/issues/3258)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
