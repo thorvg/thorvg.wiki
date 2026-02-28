@@ -18,10 +18,18 @@ Pointer* pointer = nullptr;  //O
 Pointer *pointer = nullptr;  //X
 ```
 
-* Do not null-check a pointer before `free` or `delete`.
 * Use `tvg::malloc<T>()`, `tvg::calloc<T>()`, and `tvg::realloc<T>()` instead of raw `malloc`/`calloc`/`realloc`, and use `tvg::free()` instead of raw free.
+* Do not null-check a pointer before `free` or `delete`.
 
 ```cpp
+auto pointer = malloc(size);           //X
+auto pointer = calloc(size, count);    //X
+auto pointer = realloc(pointer, size); //X
+
+auto pointer = tvg::malloc(size);           //O
+auto pointer = tvg::calloc(size, count);    //O
+auto pointer = tvg::realloc(pointer, size); //O
+
 if (pointer) tvg::free(pointer);  //X
 if (pointer) delete(pointer);     //X
 tvg::free(pointer);               //O
