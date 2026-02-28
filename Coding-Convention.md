@@ -19,6 +19,7 @@ Pointer *pointer = nullptr;  //X
 ```
 
 * Do not null-check a pointer before `free` or `delete`.
+* Use `tvg::malloc<T>()`, `tvg::calloc<T>()`, and `tvg::realloc<T>()` instead of raw `malloc`/`calloc`/`realloc`, and use `tvg::free()` instead of raw free.
 
 ```cpp
 if (pointer) tvg::free(pointer);  //X
@@ -97,7 +98,6 @@ auto val = (uint32_t)size;               //X
 * Avoid the `m` Hungarian notation prefix for member variables.
 * Assign initial values during declaration whenever possible.
 * Consider optimal memory alignment and packing for member variables.
-* Use `tvg::malloc<T>()`, `tvg::calloc<T>()`, and `tvg::realloc<T>()` instead of raw `malloc`/`calloc`/`realloc`, and use `tvg::free()` instead of raw free.
 
 ```cpp
 namespace tvg
