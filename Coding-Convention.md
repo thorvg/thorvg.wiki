@@ -1,114 +1,132 @@
-This guide defines the coding conventions followed in the ThorVG project. Consistent coding style improves readability, simplifies maintenance, and ensures quality across all contributions. ThorVG fundamentally aims to keep the number of lines as low as possible, reduce the cycloamtic complexity and to maintain a consistent coding style throughout the entire codebase.
+This guide defines the coding conventions followed in the ThorVG project. Consistent coding style improves readability, simplifies maintenance, and ensures quality across all contributions. ThorVG fundamentally aims to keep the number of lines as low as possible, reduce cyclomatic complexity, and maintain a consistent coding style throughout the entire codebase.
 
 ### General
 
-- Use `4` spaces for indentation. (No tab for space).
-- Do not add trailing white-space to code.
-- Include standard or external library headers first and project local headers.
+* Use `4` spaces for indentation. (No tabs.)
+* Do not add trailing whitespace to code.
+* Include standard or external library headers first, then project-local headers.
 
-```
-#include <iostream>      // 1. Standard or External library headers
+```cpp
+#include <iostream>      // 1. Standard or external library headers
 #include "tvgCommon.h"   // 2. Project-specific (ThorVG) headers
 ```
 
-- Pointer notation belongs with the type, not the variable.
+* Pointer notation belongs with the type, not the variable.
 
-```
-Pointer* pointer = nullptr; //O
-Pointer *pointer = nullptr; //X
-```
-
-- Do not null check for pointers before free/delete.
-
-```
-   if (pointer) tvg::free(pointer); //X
-   if (pointer) delete(pointer)     //X
-   tvg::free(pointer);              //O
-   delete(pointer);                 //O
+```cpp
+Pointer* pointer = nullptr;  //O
+Pointer *pointer = nullptr;  //X
 ```
 
-- Using `this` specifier to reference member variables or methods is not mandatory.
+* Do not null-check a pointer before `free` or `delete`.
 
+```cpp
+if (pointer) tvg::free(pointer);  //X
+if (pointer) delete(pointer);     //X
+tvg::free(pointer);               //O
+delete(pointer);                  //O
 ```
+
+* Using the `this` specifier to reference member variables or methods is not mandatory.
+
+```cpp
 void MyClass::method()
 {
-    var = 30;   //here var is a member variable.
+    var = 30;  //var is a member variable
 }
 
-void MyClass:method(int var)
+void MyClass::method(int var)
 {
-    this->var = var;   //use it only when there's a naming conflict
+    this->var = var;  //use it only when there is a naming conflict
 }
 ```
 
-- Use `auto` when possible instead of an explicit type.
+* Use `auto` when possible instead of an explicit type.
 
-```
+```cpp
 auto var = 3.0f;
-auto var = static_cast<uint32_t>strokeSize();
+auto var = static_cast<uint32_t>(strokeSize());
 auto var = new MyClass();
-int var = 3;  //It's ok, if it needs a explicit type declaration.
+int var = 3;  //explicit type is fine when clarity requires it
 ```
 
-- Shorter variable names are preferred.
+* Use `nullptr` instead of `NULL` or `0` for pointer initialization.
 
+```cpp
+char* name = nullptr;  //O
+char* name = NULL;     //X
+char* name = 0;        //X
 ```
-/* Bad Cases */
-auto i = false;              // Hard to understand the purpose (X)
-auto isInitialized = false;  // `is` is not strictly necessary in the name, as the type is already boolean (X)
 
-Stroke
+* Prefer shorter, context-aware variable names. Avoid redundant prefixes that repeat the enclosing scope.
+
+```cpp
+//X
+auto i = false;              //purpose unclear
+auto isInitialized = false;  //`is` prefix redundant for bool
+
+struct Stroke
 {
-   float strokeSize;    // 'size' is sufficient — it's already within the Stroke domain.
+    float strokeSize;        //'size' is sufficient within the Stroke scope
 };
 
-/* Good Cases */
-auto initialized = false;    // Neat (O)
+//O
+auto initialized = false;
 
-Stroke
+struct Stroke
 {
-    float size;         // Neat (O)
+    float size;
 };
-
 ```
+
+* Use `static_cast<T>()` instead of C-style casts.
+
+```cpp
+auto val = static_cast<uint32_t>(size);  //O
+auto val = (uint32_t)size;               //X
+```
+
+---
 
 ### Class / Structure
 
-- Use the `tvg` namespace instead of using the TVG prefix in names.
-- Class and struct names should begin with a capital letter.
-- Visibility(e.g, `public`, `protected`, `private`) specifiers are optional for internally used classes.
-- If a component is used across domains (e.g., `renderer` ↔ `common`), ensure proper visibility to maintain reliability.
-- Avoid using the “m” Hungarian notation prefix for variables.
-- Assign initial values during declaration whenever possible.
-- Consider optimal memory alignment and packing for variables.
+* Use the `tvg` namespace instead of a `TVG` prefix in names.
+* Class and struct names should begin with a capital letter.
+* Visibility specifiers (`public`, `protected`, `private`) are optional for internally used classes.
+* If a component is used across domains (e.g., `renderer` ↔ `common`), ensure proper visibility to maintain reliability.
+* Avoid the `m` Hungarian notation prefix for member variables.
+* Assign initial values during declaration whenever possible.
+* Consider optimal memory alignment and packing for member variables.
+* Use `tvg::malloc<T>()`, `tvg::calloc<T>()`, and `tvg::realloc<T>()` instead of raw `malloc`/`calloc`/`realloc`, and use `tvg::free()` instead of raw free.
 
-```
+```cpp
 namespace tvg
 {
     class Base
     {
-        ~virtual Base()
+        virtual ~Base()
         {
             //do something
         }
-		
-        virtual bool do() = 0;	
+
+        virtual bool run() = 0;
     };
 
-    class MyClass : BaseClass
+    class MyClass : public Base
     {
-        static constexpr const float NAME_MAX = 100;          //const value
-        enum Type : uint8_t {Default = 0, Type1, Type2, Type3};  //enum value
-        Type type = Type::Default;  //specify an initialize value if it's essential
-        float length = 1.0f;
-        char* name = nullptr;       //use `nullptr`, not `NULL` or `0`.
-        float size;                 //do not assign initial value if it's not logically necessary.
+        static constexpr float NAME_MAX = 100;
+        enum Type : uint8_t { Default = 0, Type1, Type2, Type3 };
 
-        //optimal memory alignment with 3 bytes memory.
+        Type type = Type::Default;   //assign an initial value when essential
+        float length = 1.0f;
+        char* name = nullptr;        //use nullptr, not NULL or 0
+        float size;                  //omit initial value only when not logically needed
+
+        //pack booleans together for optimal memory alignment (3 bytes here)
         bool initialized = false;
         bool valid = false;
-        uint8_t referenceCnt = 0;
-	
+        uint8_t refCount = 0;
+
         MyClass()
         {
             name = tvg::calloc<char*>(NAME_MAX * sizeof(char));
@@ -116,100 +134,102 @@ namespace tvg
 
         ~MyClass()
         {
-            tvg::free(name);        //No need a null pointer check.
+            tvg::free(name);  //no null check needed before free
         }
 
-        bool do() override;         //specify override keyword for clearness
+        bool run() override;  //always specify override for clarity
     };
 }
 ```
 
+---
+
 ### Methods / Functions
 
-- The less we have to type, the better—often, a verb alone is enough.
+* Keep method names concise — a verb alone is often enough.
 
-```
-//Bad
+```cpp
+//X
 void MyClass::translatePosition(const Point& pos);
 bool MyClass::updatePosition(const Point& pos);
 Result MyClass::applyProperty(const MyProperty& property);
 
-//good
+//O
 void MyClass::translate(const Point& to);
 bool MyClass::update(const Point& pos);
 Result MyClass::apply(const MyProperty& property);
 ```
 
-- Avoid using setter/getter methods or functions unless necessary.
+* Avoid setter/getter methods unless validation or side-effects are required — access members directly.
 
-```
-myClass->size = 3.0f;           //directly set a value without setter()
-cout << myClass->size << endl;  //directly get a value without getter()
+```cpp
+myClass->size = 3.0f;            //directly set without a setter (O)
+cout << myClass->size << endl;   //directly get without a getter (O)
 ```
 
-- The `set`/`get` prefix isn't necessary—we can infer intent from parameters and return values.
+* When a setter or getter is truly necessary, omit the `set`/`get` prefix — intent is clear from the signature.
 
-```
-//a case: essential setter
+```cpp
+//essential setter (validation required)
 void MyStroke::size(float v)
 {
     if (v < 0.0f) v = 0.0f;
-    if (v > 100) v = 100.0f;
-    stroke.size-> = v;
+    if (v > 100.0f) v = 100.0f;
+    stroke.size = v;
 }
 
-//a case: essential getter
+//essential getter (lazy initialization)
 float MyStroke::size()
 {
-   if (!initialized) action();
-   return stroke.size;
+    if (!initialized) action();
+    return stroke.size;
 }
 ```
 
-- Use `2` spaces between functions/methods implementations in `cpp` file.
+* Use `2` blank lines between function/method implementations in `.cpp` files.
 
-```
-MyClass::Method1()
+```cpp
+void MyClass::method1()
 {
 }
 
 
-MyClass::Method2()
+void MyClass::method2()
 {
 }
 
 
-method1()
+void method1()
 {
 }
 
 
-method2()
+void method2()
 {
 }
 ```
 
-- Use an `_` prefix for static internal functions.
+* Use an `_` prefix for static internal functions.
 
-```
+```cpp
 static void _internalMethod()
 {
 }
 ```
 
-- You can use `TVG_UNUSED` to mark parameters that are not used. 
+* Use `TVG_UNUSED` to mark intentionally unused parameters.
 
-```
+```cpp
 int func(int a, int c, TVG_UNUSED int b)
 {
-   return a * c;
+    return a * c;
 }
 ```
 
-- Try to reduce cyclomatic complexity.
+* Reduce cyclomatic complexity — use early return and `continue` to avoid deep nesting.
 
-```
-//bad 
+```cpp
+//X
 void func()
 {
     if (a) {
@@ -225,7 +245,7 @@ void func()
     }
 }
 
-//good
+//O
 void func()
 {
     if (!a) return;
@@ -239,137 +259,143 @@ void func()
 }
 ```
 
-- Don't add exception handling unnecessarily; instead, design the code to prevent such situations from occurring.
+* Validate input at the API boundary rather than repeating checks inside every internal function.
 
-```
-/* A Bad Case */
+```cpp
+//X
 bool ThorVG_API(int val)
 {
     actionA(val);
-    actionB(val)
+    actionB(val);
 }
 
-bool actionA(val)
+bool actionA(int val)
 {
-   if (val < 0 || val > 1000) return false;
-   ...
+    if (val < 0 || val > 1000) return false;
+    //...
 }
 
-bool actionB(val)
+bool actionB(int val)
 {
-   if (val < 0 || val > 1000) return false;
-   ...
+    if (val < 0 || val > 1000) return false;
+    //...
 }
 
-/* A Good Case */
+//O
 bool ThorVG_API(int val)
 {
     if (val < 0 || val > 1000) return false;
     actionA(val);
-    actionB(val)
+    actionB(val);
 }
 
-bool actionA(val)
+bool actionA(int val)
 {
-   ...
+    //...
 }
 
-bool actionB(val)
+bool actionB(int val)
 {
-   ...
+    //...
 }
-
 ```
+
+---
 
 ### Conditions / Loops
 
-- **if-else**
+* **if-else**
 
-```
-// Action1 for ConditionA
+```cpp
+//action1 for conditionA
 if (conditionA) {
     action1();
-    ...
-// Action2 for ConditionB 
-} else if (ConditionB) {
+    //...
+//action2 for conditionB
+} else if (conditionB) {
     action2();
-    ...
-// Otherwise, Action3
+    //...
+//otherwise, action3
 } else {
     action3();
-    ...
+    //...
 }
 
-// prefer a one-line return for simple conditions. (Optional)
+//prefer one-line form for simple conditions (optional)
 if (conditionA) return true;
-else return false;            
+else return false;
 ```
-- **switch**
-```
-// use braces for every conditional block.
+
+* **switch** — use braces for every `case` block.
+
+```cpp
 switch (condition) {
     case A: {
         //do something
-        ...
         break;
     }
     case B: {
         //do something
-        ...
         break;
     }
     default: {
-        //do something
-        ...
         break;
     }
 }
 
-// prefer a one-line style for simple conditions. (Optional)
+//one-line form for simple conditions (optional)
 switch (condition) {
     case A: action1(); break;
     case B: action2(); break;
     default: break;
-}   
+}
 ```
 
-- **for**
+* **for**
 
-```
+```cpp
 for (auto x = 0; x < 10; x++) {
-   action();
+    action();
 }
 ```
 
-- **while**
+* **for-range** — prefer range-based for when iterating over containers.
 
-```
-while (true) {
-   action();
+```cpp
+for (auto& it : list) {
+    action(it);
 }
 ```
 
+* **while**
+
+```cpp
+while (condition) {
+    action();
+}
+```
+
+---
 
 ### Comments
 
-- Comments should be meaningful; use them to explain complex or non-intuitive logic, don't add comments, otherwise.
+* Comments should be meaningful. Use them to explain complex or non-intuitive logic — omit them otherwise.
 
-```
-/* These 3 lines demonstrate bad commenting. */
-auto val = a * b  //this multiply a and b.
-auto strokeSize = 30.0f;  //stroke size.
-fill->set(r, g, b);       //set the fill color.
+```cpp
+//X — trivial comments that restate the code
+auto val = a * b;          //multiply a and b
+auto strokeSize = 30.0f;   //stroke size
+fill->set(r, g, b);        //set fill color
 
-/* This demonstrates computing the prime number with a nice comment style. */
-int n;
+//O — explains the non-obvious reasoning
 auto prime = true;
 
-// Handle special cases for 0, 1, and negative numbers
+//handle edge cases: 0, 1, and negative numbers are not prime
 if (n <= 1) {
     prime = false;
 } else {
-    // Check for divisibility from 2 up to the square root of n
-    // Any factor greater than sqrt(n) would have a corresponding factor less than sqrt(n)
+    //check divisibility up to sqrt(n);
+    //any factor above sqrt(n) would pair with one below it
     for (int i = 2; i <= sqrt(n); ++i) {
         if (n % i == 0) {
             prime = false;
@@ -379,28 +405,28 @@ if (n <= 1) {
 }
 ```
 
-- Add a `TODO` comment if the code needs to be revisited later.
+* Add a `TODO` comment when code needs to be revisited later.
 
-```
+```cpp
 void func()
 {
-    //TODO: Need to replace this A algorithm with B one.
-    ...
+    //TODO: replace algorithm A with algorithm B
+    //...
 }
 ```
 
-- If there's information that needs to be catched, You can use `TVGLOG()` instead of a comment.
+* Use `TVGLOG()` to record diagnostic information that is useful during development.
 
-```
+```cpp
 void func()
 {
     TVGLOG("RENDERER", "TODO: implement func()");
 }
 ```
 
-- If there's case it shouldn't be happend, You can use `TVGERR()` instead of a comment or `assert()`
+* Use `TVGERR()` to signal conditions that should never occur, instead of a comment or `assert()`.
 
-```
+```cpp
 void func()
 {
     TVGERR("RENDERER", "Something is wrong!");
