@@ -194,23 +194,20 @@ float MyStroke::size()
 }
 ```
 
-* Use `2` blank lines between function/method implementations in `.cpp` files.
+* Use `1` blank line between function/method implementations in `.cpp` files.
 
 ```cpp
 void MyClass::method1()
 {
 }
 
-
 void MyClass::method2()
 {
 }
 
-
 void method1()
 {
 }
-
 
 void method2()
 {
