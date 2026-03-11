@@ -237,6 +237,7 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `mul(a, b)` / `$bm_mul` | values | Multiplication (1D, 2D) | ✅ |
 | `div(a, b)` / `$bm_div` | values | Division (1D, 2D) | ✅ |
 | `sum(a, b)` / `$bm_sum` | values | Sum (same as add) | ✅ |
+| `mod(a, b)` / `$bm_mod` | values | Floating-point remainder (1D) | ✅ |
 | `clamp(v, min, max)` | value, limits | Clamp value between limits | ✅ |
 | `linear(...)` | various | Linear interpolation | ✅ |
 | `ease(...)` | various | Cubic ease interpolation | ✅ |
@@ -263,6 +264,7 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `path` | object | Path object | ✅ |
 | `points()` | function | Get path points | ✅ |
 | `pointOnPath(progress)` | function | Get point at progress (0-1) | ✅ |
+| `tangentOnPath(progress)` | function | Get point at progress (0-1) | ✅ |
 | `inTangents` | array | Path in tangent points | ❌ |
 | `outTangents` | array | Path out tangent points | ❌ |
 | `isClosed` | boolean | Whether path is closed | ❌ |
