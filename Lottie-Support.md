@@ -264,7 +264,7 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `path` | object | Path object | ✅ |
 | `points()` | function | Get path points | ✅ |
 | `pointOnPath(progress)` | function | Get point at progress (0-1) | ✅ |
-| `tangentOnPath(progress)` | function | Get point at progress (0-1) | ✅ |
+| `tangentOnPath(progress)` | function | Get tangent at progress (0-1) | ✅ |
 | `inTangents` | array | Path in tangent points | ❌ |
 | `outTangents` | array | Path out tangent points | ❌ |
 | `isClosed` | boolean | Whether path is closed | ❌ |
