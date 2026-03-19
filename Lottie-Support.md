@@ -51,12 +51,13 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `Spatial Bezier `  | Position-based Bezier curve     |
 | `Rove Across Time` | Auto-smooth keyframes over time |
 
-| Modifiers        | Description                              |
-|------------------|------------------------------------------|
-| `Offset Path`    | Offset applied to shape paths            |
-| `Repeater`       | Repeat shape drawing with transforms     |
-| `Roundness`      | Corner rounding for shapes               |
-| `TrimPath`       | Trim path individually or simultaneously | 
+| Modifiers        | Description                                         |
+|------------------|-----------------------------------------------------|
+| `Offset Path`    | Offset applied to shape paths                       |
+| `PuckerBloat`    | Pull or push path points toward or away from center |
+| `Repeater`       | Repeat shape drawing with transforms                |
+| `Roundness`      | Corner rounding for shapes                          |
+| `TrimPath`       | Trim path individually or simultaneously            | 
 
 | Masks             | Description                    |
 |-------------------|--------------------------------|
