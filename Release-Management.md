@@ -57,9 +57,9 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dt
 ```
 Check Points:
 * Build Error, Warnings
-* Examples All (SW)
-* Examples Lottie (SW)   //Test with multiple Lottie presets
-* Examples SVG (SW)
+* Examples All (CPU)
+* Examples Lottie (CPU)   //Test with multiple Lottie presets
+* Examples SVG (CPU)
 * Examples All (GL)
 * Examples ALl (WG)
 
@@ -68,14 +68,14 @@ Check Points:
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dsimd=true -Dextra="lottie_exp, opengl_es"
 ```
 Check Points:
-* Examples Lottie (SW)
+* Examples Lottie (CPU)
 
 ### c. Lottie Expressions Disable
 ```
 $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dtools=all -Dlog=true -Dexamples=true -Dextra=""
 ```
 Check Points:
-* Examples Lottie (SW)
+* Examples Lottie (CPU)
 
 ### d. Static Loaders
 ```
@@ -106,7 +106,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -De
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples All (SW) & Sanitizer Report
+* Examples All (CPU) & Sanitizer Report
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
@@ -116,7 +116,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -De
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples PictureJpg, PicturePng, PictureWebp (SW) & Sanitizer Report
+* Examples PictureJpg, PicturePng, PictureWebp (CPU) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
@@ -126,7 +126,7 @@ Check Points:
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples All (SW) & Sanitizer Report
+* Examples All (CPU) & Sanitizer Report
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
@@ -136,7 +136,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -De
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples PictureJpg, PicturePng, PictureWebp (SW) & Sanitizer Report
+* Examples PictureJpg, PicturePng, PictureWebp (CPU) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
@@ -148,7 +148,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -De
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples All (SW) & Sanitizer Report
+* Examples All (CPU) & Sanitizer Report
 * Examples All (GL) & Sanitizer Report
 * Examples All (WG) & Sanitizer Report
 
@@ -158,7 +158,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -De
 ```
 Check Points:
 * Test Pass & Sanitizer Error Report
-* Examples PictureJpg, PicturePng, PictureWebp (SW) & Sanitizer Report
+* Examples PictureJpg, PicturePng, PictureWebp (CPU) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (GL) & Sanitizer Report
 * Examples PictureJpg, PicturePng, PictureWebp (WG) & Sanitizer Report
 
@@ -172,7 +172,7 @@ $ meson setup build -Dengines=all -Dloaders=all -Dsavers=all -Dbindings=capi -Dt
 Check Points:
 * Build Error, Warnings
 * Test Pass
-* Example Lottie (SW)
+* Example Lottie (CPU)
 * Example Lottie (GL)
 * Example Lottie (WG)
 
