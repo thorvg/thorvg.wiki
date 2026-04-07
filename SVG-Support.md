@@ -9,6 +9,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `<defs>`           | Container for elements that can be reused but are not rendered directly. |
 | `<ellipse>`        | Draws an ellipse defined by a center point and two radii. |
 | `<feGaussianBlur>` | Applies a Gaussian blur effect as part of a filter. |
+| `<filter>`         | Defines a filter effect that can be referenced by other elements. |
 | `<g>`              | Groups SVG elements together so they can be transformed or styled as a unit. |
 | `<image>`          | Embeds raster images into an SVG document. |
 | `<line>`           | Draws a straight line between two points. |
@@ -57,6 +58,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `mask`               | References a mask element to apply transparency. |
 | `mask-type`          | Specifies how the mask content is interpreted: `alpha` or `luminance`. |
 | `maskContentUnits`   | Defines the coordinate system for content inside the mask. |
+| `mix-blend-mode`     | Sets the blend mode used to composite an element with its backdrop. |
 | `offset`             | Position of a color stop in gradients. |
 | `opacity`            | Sets the overall opacity of an element. |
 | `overflow`           | Controls rendering of content that overflows bounds. |
@@ -68,7 +70,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `rx`                 | Horizontal corner radius for rectangles or x-radius for ellipses. |
 | `ry`                 | Vertical corner radius for rectangles or y-radius for ellipses. |
 | `spreadMethod`       | Specifies how gradient is spread beyond its bounds. |
-| `src`                | Source URI for image elements. |
+| `src`                | Source URI for image elements and CSS `@font-face` rules. |
 | `stdDeviation`       | Standard deviation for blur effects in filters. |
 | `stop-color`         | Color value of a gradient stop. |
 | `stop-opacity`       | Opacity value of a gradient stop. |
@@ -80,6 +82,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `stroke-miterlimit`  | Limits the length of miter joins. |
 | `stroke-opacity`     | Sets the opacity of the stroke. |
 | `stroke-width`       | Sets the width of the stroke. |
+| `style`              | Inline CSS styling applied to the element. |
 | `transform`          | Applies transformations (e.g., translate, rotate, scale) to elements. |
 | `viewBox`            | Defines the coordinate system and aspect ratio of the SVG viewport. |
 | `width`              | Sets the width of the SVG element or viewport. |
@@ -87,83 +90,14 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `x1`                 | X-axis coordinate for the start of lines or gradients. |
 | `x2`                 | X-axis coordinate for the end of lines or gradients. |
 | `xlink:href`         | (Deprecated) Used to reference external resources. Replaced by `href`. |
+| `xml:space`          | Controls whitespace handling inside `<text>`. |
 | `y`                  | Y-axis coordinate of elements like `<rect>`, `<text>`, `<use>`. |
 | `y1`                 | Y-axis coordinate for the start of lines or gradients. |
 | `y2`                 | Y-axis coordinate for the end of lines or gradients. |
 
-# CSS Support
+---
 
-ThorVG supports CSS in SVG since v0.8. There are three general ways to use CSS styling in an SVG file:
-
-- Inline styling - supported in TVG since v0.8
-- Internal CSS style sheets - currently under development
-- External CSS style sheets - not supported yet
-
-## Inline styling
-It's a method with the highest precedence - it overwrites the values set using the attributes and all other methods of CSS styling.
-
-### Example
-```
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 20 20">
-    <rect width="10" height="10" style="fill:blue; stroke: #3399ff" fill="red" stroke-width="3"/>
-</svg>
-``` 
-
-The result should look as follows:
-
-![inline_style](https://user-images.githubusercontent.com/67589014/151456290-a96c32be-fe2e-455d-b48a-1a264a8f9f7f.png)
-
-It's worth to notice, that the `fill="red"` attribute, as it has the lowest precedence, does not overwrite the one set in the style attribute.
-
-## Internal CSS style sheets
-We are currently gradually introducing this method into TVG.
-
-In the table below you can find the supported features, the ones that we plan to support and some that we can consider, especially on demand.
-
-Within the internal CSS styling different selectors have different precedence - the more specific the selector is, the higher its precedence. For the selectors currently introduced into the TVG, starting with the one with the highest precedence:
-- Type and class selector 
-- Class selector
-- Type selector
-
-### Example
-In the svg file below you can see the example usage of each of mentioned selectors:
-
-```
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 100">
- <defs>
-  <style>
-    rect.mineStyle1 {
-        fill: blue; stroke: #3399ff;
-    }
-    .mineStyle2 {
-        fill: red; stroke: pink;
-    }
-    rect {
-        fill: #00cc00; stroke: #99ff33; stroke-width: 5;
-    }
-  </style>
- </defs>
- 
- <!-- type selector: a green rect -->
- <rect x="5"  y="5"  width="50" height="50" />
- 
- <!-- type and class selector: a blue rect -->
- <rect x="45" y="25" width="50" height="50" class="mineStyle1" />
- 
- <!-- class selector: a red shape -->
- <rect x="85" y="45" width="50" height="50" class="mineStyle2" />
- <circle cx="110" cy="70" r="15" class="mineStyle2" stroke-width="5"/>
- 
- <!-- selector with the highest precedence overwrites the other ones: a blue rect -->
- <rect x="5" y="75" width="20" height="20" class="mineStyle1" class="mineStyle2" />
-</svg>
-``` 
-
-The result should look as follows:
-
-![internal_style_prec](https://user-images.githubusercontent.com/67589014/151678659-8548eb57-54b5-466b-9b11-05839c8430a1.png)
-
-### Progress
+## Internal CSS style sheets — Progress (updated)
 
 Feature | Status
 ------- | ------
@@ -173,13 +107,10 @@ type+class selector `tag.name`      | Done
 styling inside CDATA block          | Done
 proper precedence                   | Done
 define style after it is used       | Done
+`!important` property               | Done
 id selector `#id`                   | Pending
 gradients/stops styling support     | Pending
 combined selectors `tag1 > tag2`    | Not Supported
 style attributes (type, media, id)  | Not Supported
 geometry attributes (SVG2 only)     | Not Supported
-`!important` property               | Not Supported
 apply style to defs children nodes? | Not Supported
-
-## External CSS style sheets
-Not supported now.
