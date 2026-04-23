@@ -25,6 +25,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `<svg>`            | The root element of an SVG document or fragment. |
 | `<symbol>`         | Defines reusable graphic elements. Use with the `<use>` element. |
 | `<text>`           | Renders text in an SVG image. |
+| `<tspan>`          | Defines a span of text inside a `<text>` element for styling or positioning. |
 | `<use>`            | Reuses an element previously defined with `<symbol>` or `<defs>`. |
 
 # Supported Attributes
