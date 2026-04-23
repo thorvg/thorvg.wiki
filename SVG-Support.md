@@ -83,6 +83,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `stroke-opacity`     | Sets the opacity of the stroke. |
 | `stroke-width`       | Sets the width of the stroke. |
 | `style`              | Inline CSS styling applied to the element. |
+| `text-anchor`        | Specifies text alignment. |
 | `transform`          | Applies transformations (e.g., translate, rotate, scale) to elements. |
 | `viewBox`            | Defines the coordinate system and aspect ratio of the SVG viewport. |
 | `width`              | Sets the width of the SVG element or viewport. |
