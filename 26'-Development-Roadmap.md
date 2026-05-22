@@ -13,13 +13,13 @@
 - [ ] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls. [#4096](https://github.com/thorvg/thorvg/issues/4096)
 - [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [#2884](https://github.com/thorvg/thorvg/issues/2884)
 - [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
-- [ ] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
+- [x] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
 
 ### **Web**
-- [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
-- [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 - [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#4094](https://github.com/thorvg/thorvg/issues/4094)
 - [ ] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
+- [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
+- [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 
 ### **Ecosystem**
 - [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
