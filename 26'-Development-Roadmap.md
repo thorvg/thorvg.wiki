@@ -16,17 +16,17 @@
 - [ ] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
 
 ### **Web**
-- [x] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
 - [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 - [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#4094](https://github.com/thorvg/thorvg/issues/4094)
+- [ ] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
 
 ### **Ecosystem**
-- [ ] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
 - [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
 - [ ] **Andorid GL:** Integrate ThorVG's OpenGL backend within the Android rendering pipeline. [#23](https://github.com/thorvg/thorvg.android/issues/23)
-- [ ] **GPU Unit-Test:** Add GL/WGPU engines unit-tests & integrate to CI. [#4095](https://github.com/thorvg/thorvg/issues/4095)
 - [ ] **Window System Integration:** Improve Support for Native Windowing Systems. [#4098](https://github.com/thorvg/thorvg/issues/4098)
+- [x] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
+- [x] **GPU Unit-Test:** Add GL/WGPU engines unit-tests & integrate to CI. [#4095](https://github.com/thorvg/thorvg/issues/4095)
 
 ## Roadmap
 <img width="2531" height="auto" alt="image" src="https://github.com/user-attachments/assets/12631606-7ac6-45eb-b9de-58fce6a24bfa" />
