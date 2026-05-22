@@ -6,6 +6,8 @@
 - [ ] **Vertical Text:** Enhance text feature support with vertical layout.[#3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Metal Engine:** Support Metal backend renderer [#2039](https://github.com/thorvg/thorvg/issues/2039)
+- [ ] **Voodoo Loader:** Support a brand new animation DSL format loader. [#4226](https://github.com/thorvg/thorvg/issues/4226) [#2681](https://github.com/thorvg/thorvg/issues/2681)
+- [ ] **Lottie Spec:** Add feature extensions. (AudioLayer, Pucker/Bloat, ZigZag, Twist)
 - [x] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397) [#3258](https://github.com/thorvg/thorvg/issues/3258)
 - [x] **CPU Stroker:** Improve the Stroke transformation to align with the general transformation order. [#3593](https://github.com/thorvg/thorvg/issues/3593) [#4081](https://github.com/thorvg/thorvg/issues/4081) [#954](https://github.com/thorvg/thorvg/issues/954)
 
