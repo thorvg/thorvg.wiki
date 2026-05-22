@@ -4,7 +4,7 @@
 - [ ] **GIF Animation:** Introduce GIF animation playback with GIF loader. [#3453](https://github.com/thorvg/thorvg/issues/3453) [#3446](https://github.com/thorvg/thorvg/issues/3446)
 - [ ] **SVG Text**: Improve the text support in SVG Spec. [#4107](https://github.com/thorvg/thorvg/issues/4107)
 - [ ] **Vertical Text:** Enhance text feature support with vertical layout.[#3397](https://github.com/thorvg/thorvg/issues/3397)
-- [v] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397) [#3258](https://github.com/thorvg/thorvg/issues/3258)
+- [x] **OTF format:** Introduce OTF format support alongside the current TTF specification. [#3397](https://github.com/thorvg/thorvg/issues/3397) [#3258](https://github.com/thorvg/thorvg/issues/3258)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Metal Engine:** Support Metal backend renderer [#2039](https://github.com/thorvg/thorvg/issues/2039)
 - [ ] **CPU Stroker:** Improve the Stroke transformation to align with the general transformation order. [#3593](https://github.com/thorvg/thorvg/issues/3593) [#4081](https://github.com/thorvg/thorvg/issues/4081) [#954](https://github.com/thorvg/thorvg/issues/954)
