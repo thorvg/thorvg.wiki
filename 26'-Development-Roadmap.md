@@ -16,10 +16,10 @@
 - [ ] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
 
 ### **Web**
+- [x] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
 - [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 - [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#4094](https://github.com/thorvg/thorvg/issues/4094)
-- [ ] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
 
 ### **Ecosystem**
 - [ ] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
