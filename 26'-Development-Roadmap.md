@@ -20,6 +20,7 @@
 ### **Web**
 - [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#4094](https://github.com/thorvg/thorvg/issues/4094)
 - [ ] **Lottie Expressions:** Support a nested JS engine on web platforms. [#4099](https://github.com/thorvg/thorvg/issues/4099)
+- [ ] **Multi-Threading:** Enables the ThorVG multi-threading on WebCanvas. [#286](https://github.com/thorvg/thorvg.web/issues/286)
 - [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 
