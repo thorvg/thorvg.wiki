@@ -24,7 +24,7 @@
 - [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 
-### **Ecosystem**
+### **Platform**
 - [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
 - [ ] **Window System Integration:** Improve Support for Native Windowing Systems. [#4098](https://github.com/thorvg/thorvg/issues/4098)
 - [x] **Andorid GL:** Integrate ThorVG's OpenGL backend within the Android rendering pipeline. [#23](https://github.com/thorvg/thorvg.android/issues/23)
