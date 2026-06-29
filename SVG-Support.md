@@ -57,8 +57,9 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `href`               | References external resources like images or symbols. |
 | `id`                 | Sets a unique identifier for the element. |
 | `mask`               | References a mask element to apply transparency. |
-| `mask-type`          | Specifies how the mask content is interpreted: `alpha` or `luminance`. |
 | `maskContentUnits`   | Defines the coordinate system for content inside the mask. |
+| `mask-type`          | Specifies how the mask content is interpreted: `alpha` or `luminance`. |
+| `maskUnits`          | Defines the coordinate system for the mask region (x, y, width, height). |
 | `mix-blend-mode`     | Sets the blend mode used to composite an element with its backdrop. |
 | `offset`             | Position of a color stop in gradients. |
 | `opacity`            | Sets the overall opacity of an element. |
