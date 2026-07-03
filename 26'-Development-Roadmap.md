@@ -3,7 +3,7 @@
 - [ ] **Text Emoji:** Introduce a text emoji format compatible with ThorVG Text. [#4092](https://github.com/thorvg/thorvg/issues/4092)
 - [ ] **GIF Animation:** Introduce GIF animation playback with GIF loader. [#3453](https://github.com/thorvg/thorvg/issues/3453) [#3446](https://github.com/thorvg/thorvg/issues/3446)
 - [ ] **SVG Text**: Improve the text support in SVG Spec. [#4107](https://github.com/thorvg/thorvg/issues/4107)
-- [ ] **Vertical Text:** Enhance text feature support with vertical layout.[#3397](https://github.com/thorvg/thorvg/issues/3397)
+- [ ] **Advanced Text:** Enhance text feature support with glyph metrics, vertical layout, font names, hinting.[#3397](https://github.com/thorvg/thorvg/issues/3397)
 - [ ] **Merge Path:** Introduce the Path interface and support path manipulations, including Lottie MergePath. [#3121](https://github.com/thorvg/thorvg/issues/3121) [#2769](https://github.com/thorvg/thorvg/issues/2769)
 - [ ] **Metal Engine:** Support Metal backend renderer [#2039](https://github.com/thorvg/thorvg/issues/2039)
 - [ ] **Voodoo Loader:** Support a brand new animation DSL format loader.
