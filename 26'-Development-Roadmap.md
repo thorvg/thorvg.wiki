@@ -16,7 +16,7 @@
 - [ ] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls. [#4096](https://github.com/thorvg/thorvg/issues/4096)
 - [ ] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [#2884](https://github.com/thorvg/thorvg/issues/2884)
 - [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
-- [ ] **GPU multi-threading optimization:** Introduce multi-threading support for GPU backends.[#4524](https://github.com/thorvg/thorvg/issues/4524)
+- [ ] **GPU multi-threading:** Introduce multi-threading support for GPU backends.[#4524](https://github.com/thorvg/thorvg/issues/4524)
 - [x] **CPU Floating-Point Revision:** Replace integer-based float simulation with native floating-point operations. [#4287](https://github.com/thorvg/thorvg/issues/4287)
 - [x] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
 
