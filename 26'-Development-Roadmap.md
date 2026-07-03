@@ -34,4 +34,4 @@
 - [x] **GPU Unit-Test:** Add GL/WGPU engines unit-tests & integrate to CI. [#4095](https://github.com/thorvg/thorvg/issues/4095)
 
 ## Roadmap
-<img width="2326" height="auto" alt="image" src="https://github.com/user-attachments/assets/8084e587-f364-4a54-8ade-73c8b1d4495c" />
+<img width="2326" height="auto" alt="image" src="https://github.com/user-attachments/assets/2addf6c7-e084-4e18-9c51-d9e2c8b328da" />
