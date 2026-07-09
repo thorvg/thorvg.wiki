@@ -16,6 +16,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `<linearGradient>` | Defines a linear color gradient. Used with `fill` or `stroke`. |
 | `<mask>`           | Defines a mask for hiding parts of elements using alpha or luminance. |
 | `<path>`           | Defines a complex shape using a series of commands and coordinates. |
+| `<pattern>`        | Defines a reusable graphical pattern that can be used to fill or stroke SVG shapes. |
 | `<polygon>`        | Draws a closed shape defined by a list of points. |
 | `<polyline>`       | Similar to `<polygon>`, but the shape is not automatically closed. |
 | `<radialGradient>` | Defines a circular color gradient. |
@@ -65,6 +66,9 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `opacity`            | Sets the overall opacity of an element. |
 | `overflow`           | Controls rendering of content that overflows bounds. |
 | `paint-order`        | Defines the order for painting fill, stroke, and markers. |
+| `patternContentUnits`| Specifies the coordinate system used for the pattern's content. |
+| `patternTransform`   | Applies a transformation to the pattern before it is rendered. |
+| `patternUnits`       | Specifies the coordinate system used for the pattern's geometry. |
 | `points`             | Defines list of points for polygons and polylines. |
 | `preserveAspectRatio`| Controls how the SVG scales and aligns in its viewport. |
 | `primitiveUnits`     | Defines coordinate system for filter primitives. |
