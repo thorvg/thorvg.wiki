@@ -10,4 +10,4 @@ $ninja -C builddir install test coverage-html
 ```
 
 The last update: 10/Jul/2026
-<img width="1440" height="auto" alt="image" src="https://github.com/user-attachments/assets/aef8715e-30e0-4b58-a963-b67ce626e4d7" />
+<img width="1436" height="auto" alt="image" src="https://github.com/user-attachments/assets/f1d077fd-dd96-4b73-a0f2-a4b139401790" />
