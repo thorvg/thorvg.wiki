@@ -58,6 +58,7 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `Repeater`       | Repeat shape drawing with transforms                |
 | `Roundness`      | Corner rounding for shapes                          |
 | `TrimPath`       | Trim path individually or simultaneously            | 
+| `ZigZag`         | Create zigzag patterns along shape paths            | 
 
 | Masks             | Description                    |
 |-------------------|--------------------------------|
