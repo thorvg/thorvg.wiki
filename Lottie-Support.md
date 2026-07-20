@@ -100,6 +100,11 @@ The list below shows the major features supported by the latest ThorVG Lottie.
 | `Text Path`          | Text along a path                  |
 | `Tracking`           | Character spacing (tracking)       |
 
+| Audio                | Description                                      |
+|----------------------|--------------------------------------------------|
+| `Audio Assets`       | Embedded / Local / URL audio sources             |
+| `Volume`             | Static / Animated volume (0–100)                 |
+
 | Others           | Description                             |
 |------------------|-----------------------------------------|
 | `Expressions`    | Lottie scripting (JavaScript-based)     |
