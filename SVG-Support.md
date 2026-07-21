@@ -91,6 +91,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `style`              | Inline CSS styling applied to the element. |
 | `text-anchor`        | Specifies text alignment. |
 | `transform`          | Applies transformations (e.g., translate, rotate, scale) to elements. |
+| `userSpaceOnUse`     | uses the SVG canvas coordinate system instead of the target object's bounding box.|
 | `viewBox`            | Defines the coordinate system and aspect ratio of the SVG viewport. |
 | `width`              | Sets the width of the SVG element or viewport. |
 | `x`                  | X-axis coordinate of elements like `<rect>`, `<text>`, `<use>`. |
