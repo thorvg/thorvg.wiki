@@ -39,9 +39,14 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `color`              | Specifies a color used for currentColor or other inherited color settings. |
 | `cx`                 | X-axis coordinate of the center of a circle or ellipse. |
 | `cy`                 | Y-axis coordinate of the center of a circle or ellipse. |
+| `cm`                 | Length in centimeters. |
 | `d`                  | Describes a path using a series of commands and coordinates. |
 | `display`            | Controls the visibility of the element (e.g., `none`, `inline`). |
+| `dx`                 | Specifies a relative horizontal offset for text or individual glyphs. |
+| `dy`                 | Specifies a relative vertical offset for text or individual glyphs. |
 | `edgeMode`           | Defines how edges are handled in filter effects like feGaussianBlur. |
+| `em`                 | A font-relative length unit equal to the current font size. |
+| `ex`                 | A font-relative length unit approximately equal to the height of the lowercas. |
 | `fill`               | Sets the fill color or pattern of a shape. |
 | `fill-opacity`       | Sets the opacity level of the fill. |
 | `fill-rule`          | Determines the algorithm used to determine the “inside” of a shape. |
@@ -57,11 +62,13 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `height`             | Sets the height of the SVG element or viewport. |
 | `href`               | References external resources like images or symbols. |
 | `id`                 | Sets a unique identifier for the element. |
+| `in`                 | Length in inches. |
 | `mask`               | References a mask element to apply transparency. |
 | `maskContentUnits`   | Defines the coordinate system for content inside the mask. |
 | `mask-type`          | Specifies how the mask content is interpreted: `alpha` or `luminance`. |
 | `maskUnits`          | Defines the coordinate system for the mask region (x, y, width, height). |
 | `mix-blend-mode`     | Sets the blend mode used to composite an element with its backdrop. |
+| `mm`                 | Length in millimeters. |
 | `offset`             | Position of a color stop in gradients. |
 | `opacity`            | Sets the overall opacity of an element. |
 | `overflow`           | Controls rendering of content that overflows bounds. |
@@ -69,9 +76,11 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `patternContentUnits`| Specifies the coordinate system used for the pattern's content. |
 | `patternTransform`   | Applies a transformation to the pattern before it is rendered. |
 | `patternUnits`       | Specifies the coordinate system used for the pattern's geometry. |
+| `pc`                 | Length in picas (12 points). |
 | `points`             | Defines list of points for polygons and polylines. |
 | `preserveAspectRatio`| Controls how the SVG scales and aligns in its viewport. |
 | `primitiveUnits`     | Defines coordinate system for filter primitives. |
+| `pt`                 | Length in points (1/72 inch). |
 | `r`                  | Radius for circles or radial gradients. |
 | `rx`                 | Horizontal corner radius for rectangles or x-radius for ellipses. |
 | `ry`                 | Vertical corner radius for rectangles or y-radius for ellipses. |
