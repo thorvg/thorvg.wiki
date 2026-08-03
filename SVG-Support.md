@@ -33,6 +33,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 
 | Attribute            | Description |
 |----------------------|-------------|
+| `alignment-baseline` |  Specifies how `<text>` and `<tspan>` content is aligned relative to the text baseline. Supported values: `auto`, `alphabetic`, `before-edge`, `text-before-edge`, `after-edge`, `text-after-edge`, `ideographic`, `central`, `middle`, `hanging`, and `mathematical`. |
 | `class`              | Applies CSS class styles to the SVG element. |
 | `clip-path`          | Defines a clipping path to control the visibility of parts of an element. |
 | `clipPathUnits`      | Specifies the coordinate system for the `clipPath`. |
