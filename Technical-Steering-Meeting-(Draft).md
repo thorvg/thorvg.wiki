@@ -47,7 +47,7 @@ If consensus cannot be reached after sufficient discussion, the Project Lead mak
 
 ## Meeting Notes
 
-Meeting notes help contributors understand project direction and historical design decisions. It should be published whenever practical in [Discussions ](https://github.com/orgs/thorvg/discussions) Channel.
+[Meeting notes](https://docs.google.com/document/d/13Zk1LZPS7BhnPm4-D1ImgAkGLeYzlkrMxLLJFTNY7c4/edit?usp=sharing) help contributors understand project direction and historical design decisions. It should be published in [Discussions](https://github.com/orgs/thorvg/discussions) after each meeting.
 
 Each meeting should include:
 
