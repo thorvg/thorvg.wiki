@@ -26,10 +26,10 @@ Contributors may be invited when discussion involves their proposals or ongoing 
 
 ## Meeting Schedule
 
-- Frequency: Weekly (held only when discussion topics have been proposed)
-- Duration: Up to 1hr
-- Platform: Google Meet
-- Language: English
+- **Frequency**: Weekly (held only when discussion topics have been proposed)
+- **Duration**: Up to 1hr
+- **Platform**: Google Meet
+- **Language**: English
 
 Additional meetings may be scheduled before major releases or when significant technical decisions are required.
 
