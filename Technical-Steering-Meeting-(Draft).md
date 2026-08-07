@@ -21,12 +21,13 @@ The meeting is attended by:
 - Maintainers
 - Core Contributors
 
+Those attendance is optional and based on the relevance of the meeting topics.
 Contributors may be invited when discussion involves their proposals or ongoing work.
 
 ## Meeting Schedule
 
 - Frequency: Weekly (held only when discussion topics have been proposed)
-- Duration: Up to 60 minutes
+- Duration: Up to 1hr
 - Platform: Google Meet
 - Language: English
 
