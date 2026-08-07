@@ -27,7 +27,7 @@ Contributors may be invited when discussion involves their proposals or ongoing 
 ## Meeting Schedule
 
 - **Frequency**: Weekly (held only when discussion topics have been proposed)
-- **Time**: 02:00 UTC
+- **Date**: Every Wednesday, 02:00 UTC
 - **Duration**: Up to 1hr
 - **Platform**: Google Meet
 - **Language**: English
