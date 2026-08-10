@@ -1,6 +1,6 @@
 ## Overview
 
-The ThorVG Technical Steering Meeting (TSM) is a regular meeting of project maintainers to coordinate technical direction, review major development efforts, and align future roadmap priorities. The meeting is intended to facilitate collaboration among maintainers. It complements the standard GitHub review process rather than replacing it. It must exists to help ThorVG evolve through collaborative engineering while preserving a consistent technical vision.
+The ThorVG Technical Steering Meeting (TSM) is a regular meeting of project to coordinate technical direction, review major development efforts, and align future roadmap priorities. The meeting is intended to facilitate collaboration among maintainers. It complements the standard GitHub review process rather than replacing it. It must exists to help ThorVG evolve through collaborative engineering while preserving a consistent technical vision.
 
 ## Objectives
 
