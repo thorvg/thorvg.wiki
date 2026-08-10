@@ -21,7 +21,7 @@ The meeting is attended by:
 - Maintainers
 - Core Contributors
 
-Those attendance is optional and based on the relevance of the meeting topics.
+Attendance is optional and based on the relevance of the meeting topics.
 Contributors may be invited when discussion involves their proposals or ongoing work.
 
 ## Meeting Schedule
@@ -45,7 +45,6 @@ Whenever possible:
 - Decisions should be based on technical merit and long-term maintainability.
 
 If consensus cannot be reached after sufficient discussion, the Project Lead makes the final technical decision while considering all maintainer feedback.
-
 
 ## Meeting Notes
 
