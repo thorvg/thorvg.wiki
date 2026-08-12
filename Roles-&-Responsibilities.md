@@ -23,7 +23,7 @@ A **trusted**, **proactive** senior leader with **maintain access** to the repos
 - Ensure **stability**, **performance**, and **consistency** across the given project
 - Coordinate and run **release cycles** and **version planning**
 - **Review** on pull requests **for a given project**
-- Make **final technical decisions** in the **absence of the Project Lead**
+- Make **final decisions** in the **absence of the Project Lead**
 - Review, and approve new Core Contributors
 
 ## Core Contributor
