@@ -1,2 +1,4 @@
-- LottieAnimation -> Lottie  // just renaming
-- load "copy" -> "ownership"  // concept change: move the data ownership to engine. engine should release the data if it has the ownership.
+| Change | Type | Description |
+| --- | --- | --- |
+| `LottieAnimation` → `Lottie` | Rename | Rename only; no behavioral change. |
+| load() `copy` → `ownership` | Concept Change | Transfer data ownership to the engine. The engine is responsible for releasing the data when it owns it. |
