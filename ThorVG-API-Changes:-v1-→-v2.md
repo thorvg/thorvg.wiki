@@ -1,1 +1,2 @@
-- LottieAnimation -> Lottie
+- LottieAnimation -> Lottie  // just renaming
+- load "copy" -> "owner movement"  // concept change: move the data ownership to engine. engine should release the data if it has the ownership.
