@@ -66,6 +66,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `href`               | References external resources like images or symbols. |
 | `id`                 | Sets a unique identifier for the element. |
 | `in`                 | Length in inches. |
+| `letter-spacing` | Controls the spacing between typographic characters. Supports `normal`, absolute lengths, percentages, and font-relative units (`em`, `ex`). The value is inherited. |
 | `mask`               | References a mask element to apply transparency. |
 | `maskContentUnits`   | Defines the coordinate system for content inside the mask. |
 | `mask-type`          | Specifies how the mask content is interpreted: `alpha` or `luminance`. |
@@ -106,6 +107,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `userSpaceOnUse`     | uses the SVG canvas coordinate system instead of the target object's bounding box.|
 | `viewBox`            | Defines the coordinate system and aspect ratio of the SVG viewport. |
 | `width`              | Sets the width of the SVG element or viewport. |
+| `word-spacing` | Controls the spacing between word separators. Supports `normal`, absolute lengths, percentages, and font-relative units (`em`, `ex`). The value is inherited. |
 | `x`                  | X-axis coordinate of elements like `<rect>`, `<text>`, `<use>`. |
 | `x1`                 | X-axis coordinate for the start of lines or gradients. |
 | `x2`                 | X-axis coordinate for the end of lines or gradients. |
@@ -114,7 +116,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `y`                  | Y-axis coordinate of elements like `<rect>`, `<text>`, `<use>`. |
 | `y1`                 | Y-axis coordinate for the start of lines or gradients. |
 | `y2`                 | Y-axis coordinate for the end of lines or gradients. |
-
+> **Note:** `letter-spacing` and `word-spacing` preserve the requested total spacing, but distribute it proportionally across glyph advances. Exact per-character and per-word offsets are not yet supported by the current text layout API.
 ---
 
 ## Internal CSS style sheets — Progress (updated)
