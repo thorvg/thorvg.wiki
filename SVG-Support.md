@@ -43,6 +43,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `cm`                 | Length in centimeters. |
 | `d`                  | Describes a path using a series of commands and coordinates. |
 | `display`            | Controls the visibility of the element (e.g., `none`, `inline`). |
+| `dominant-baseline`  | Specifies the inherited baseline used to align `<text>` and `<tspan>` content. Recognized values are `auto`, `alphabetic`, `before-edge`, `text-before-edge`, `after-edge`, `text-after-edge`, `ideographic`, `central`, `middle`, `hanging`, and `mathematical`. Baseline positions may be synthesized from font metrics. An explicitly specified `alignment-baseline` takes precedence. |
 | `dx`                 | Specifies a relative horizontal offset for text or individual glyphs. |
 | `dy`                 | Specifies a relative vertical offset for text or individual glyphs. |
 | `edgeMode`           | Defines how edges are handled in filter effects like feGaussianBlur. |
