@@ -33,7 +33,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 
 | Attribute            | Description |
 |----------------------|-------------|
-| `alignment-baseline` |  Specifies how `<text>` and `<tspan>` content is aligned relative to the text baseline. Supported values: `auto`, `alphabetic`, `before-edge`, `text-before-edge`, `after-edge`, `text-after-edge`, `ideographic`, `central`, `middle`, `hanging`, and `mathematical`. |
+| `alignment-baseline` | Sets text alignment relative to the baseline. Supports `auto`, `alphabetic`, edge, `ideographic`, `central`, `middle`, `hanging`, and `mathematical` values. |
 | `class`              | Applies CSS class styles to the SVG element. |
 | `clip-path`          | Defines a clipping path to control the visibility of parts of an element. |
 | `clipPathUnits`      | Specifies the coordinate system for the `clipPath`. |
@@ -43,7 +43,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `cm`                 | Length in centimeters. |
 | `d`                  | Describes a path using a series of commands and coordinates. |
 | `display`            | Controls the visibility of the element (e.g., `none`, `inline`). |
-| `dominant-baseline`  | Specifies the inherited baseline used to align `<text>` and `<tspan>` content. Recognized values are `auto`, `alphabetic`, `before-edge`, `text-before-edge`, `after-edge`, `text-after-edge`, `ideographic`, `central`, `middle`, `hanging`, and `mathematical`. Baseline positions may be synthesized from font metrics. An explicitly specified `alignment-baseline` takes precedence. |
+| `dominant-baseline`  | Sets the inherited text baseline. Supports `auto`, `alphabetic`, edge, `ideographic`, `central`, `middle`, `hanging`, and `mathematical` values. |
 | `dx`                 | Specifies a relative horizontal offset for text or individual glyphs. |
 | `dy`                 | Specifies a relative vertical offset for text or individual glyphs. |
 | `edgeMode`           | Defines how edges are handled in filter effects like feGaussianBlur. |
@@ -56,6 +56,7 @@ ThorVG currently builds to comply with **SVG Tiny 1.2**, the table below lists t
 | `filterUnits`        | Defines coordinate system for attributes inside a `<filter>` element. |
 | `font-family`        | Specifies the font family for text rendering. |
 | `font-size`          | Sets the size of the text. |
+| `font-weight`        | Sets text weight. Supports `normal`, `bold`, `bolder`, `lighter`, `inherit`, and `100`–`900` |
 | `fr`                 | Defines the radius of the focal point for radial gradients. |
 | `fx`                 | X-axis coordinate of the focal point in a radial gradient. |
 | `fy`                 | Y-axis coordinate of the focal point in a radial gradient. |
