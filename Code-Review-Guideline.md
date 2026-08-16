@@ -1,4 +1,12 @@
-As specified in the [CODEOWNER](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS), we designate active reviewers for each module and expect them to diligently perform their roles as official reviewers. Basically, **PRs that involve modifications to a specific module must be thoroughly reviewed and approved by the module's core developers**, and the **PR can only be merged when at least one designated module reviewer and total two ThorVG official reviewers**, including the project lead, have approved it. If a PR is neglected without review or cannot receive the approval of two or more reviewers due to the absence of the responsible reviewers for the module, the project lead, will take appropriate measures. **If reviewers intend to review but are unable to proceed with the review in several weeks due to personal reasons, please leave a comment on the PR indicating such**, and project lead will delay the PR review process accordingly.
+> Updated: 8/16/2026
+
+As specified in [CODEOWNERS](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS), ThorVG designates active reviewers for each module. Designated reviewers are expected to actively fulfill their responsibilities as official reviewers and maintain the quality and consistency of their respective modules.
+
+**A PR affecting a specific module requires approval from at least two ThorVG official reviewers, including at least one designated reviewer for the affected module as specified in CODEOWNERS.** PRs should be thoroughly reviewed for correctness, maintainability, compatibility, and potential regressions before approval.
+
+If a PR remains unreviewed for an extended period or cannot obtain the required approvals due to the absence or inactivity of the responsible module reviewers, the project lead may take appropriate measures, such as assigning an alternative reviewer, updating the module's reviewer assignment, or making an exception when necessary to keep the development process moving.
+
+**If a designated reviewer intends to review a PR but is unable to proceed for several weeks due to personal circumstances, please leave a comment on the PR indicating this.** The project lead will take the situation into account and may delay or adjust the review process accordingly.
 
 To enhance the team's code review efficiency, this shares the guidelines for ThorVG's code review policy and provide feedback on potential improvements.
 
