@@ -1,5 +1,3 @@
-> Updated: 8/16/2026
-
 As specified in [CODEOWNERS](https://github.com/thorvg/thorvg/blob/main/CODEOWNERS), ThorVG designates active reviewers for each module. Designated reviewers are expected to actively fulfill their responsibilities as official reviewers and maintain the quality and consistency of their respective modules.
 
 **A PR affecting a specific module requires approval from at least two ThorVG official reviewers, including at least one designated reviewer for the affected module as specified in CODEOWNERS.** PRs should be thoroughly reviewed for correctness, maintainability, compatibility, and potential regressions before approval.
