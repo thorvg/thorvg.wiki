@@ -1,4 +1,6 @@
-ThorVG provides a lightweight SFNT font reader focused on converting Unicode code points into vector glyph outlines. It is not a complete OpenType shaping engine. The next tables describe the implementation in `src/loaders/sfnt`. Successful font loading does not guarantee correct rendering when a font relies on an unsupported outline operator, composite transform, shaping table, or variation feature.
+ThorVG provides a lightweight SFNT font reader focused on converting Unicode code points into vector glyph outlines. The implementation currently prioritizes commonly used font features and practical rendering requirements, while broader OpenType specification coverage remains an ongoing effort. It is not yet a complete OpenType shaping engine.
+
+The next tables describe the implementation in `src/loaders/sfnt`. Successful font loading does not guarantee correct rendering when a font relies on an unsupported outline operator, composite transform, shaping table, or variation feature.
 
 Support is determined by the SFNT signature and internal tables, not only by the file extension.
 
