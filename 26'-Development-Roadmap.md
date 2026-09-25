@@ -24,8 +24,8 @@
 - [x] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
 
 ### **Web**
-- [ ] **Web-SIMD:** Port the current SIMD implementation of the Sw engine to WebAssembly SIMD. [#399](https://github.com/thorvg/thorvg.web/issues/399)
-- [ ] **Multi-Threading:** Enables the ThorVG multi-threading on WebCanvas. [#286](https://github.com/thorvg/thorvg.web/issues/286) [#356](https://github.com/thorvg/thorvg.web/issues/356)
+- [ ] **Web-SIMD:** Add SIMD support. [#399](https://github.com/thorvg/thorvg.web/issues/399)
+- [ ] **Multi-Threading:** Enables the ThorVG multi-threading. [#286](https://github.com/thorvg/thorvg.web/issues/286) [#356](https://github.com/thorvg/thorvg.web/issues/356)
 - [x] **WebCanvas Unit-Test:** Introduce a new Unit-test for WebCanvas within ThorVG.Web CI. [#193](https://github.com/thorvg/thorvg.web/issues/193)
 - [x] **System Font:** Support system fonts in WebCanvas. [#182](https://github.com/thorvg/thorvg.web/issues/182)
 
