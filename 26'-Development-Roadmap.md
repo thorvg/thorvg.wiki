@@ -38,4 +38,4 @@
 - [x] **Unit Test Upgrade:** Replace the Unit Test framework with doctest  [#2165](https://github.com/thorvg/thorvg/issues/2165)
 
 ## Roadmap
-<img width="3067" height="auto" alt="image" src="https://github.com/user-attachments/assets/6257ccb4-e87f-4e6a-962b-ce175f0f1939" />
+<img width="3057" height="auto" alt="image" src="https://github.com/user-attachments/assets/4b230e8d-826a-4ffd-bc11-0f0fcd4dd2bd" />
