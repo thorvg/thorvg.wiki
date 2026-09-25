@@ -30,10 +30,11 @@
 
 ### **Platform**
 - [ ] **SDL3 Upgrade:** Upgrade SDL (v2->v3) in ThorVG Example. [#15](https://github.com/thorvg/thorvg.example/issues/15)
-- [ ] **Window System Integration:** Improve Support for Native Windowing Systems. [#4098](https://github.com/thorvg/thorvg/issues/4098)
+- [x] **Toolkit Addition:** Support ThorVG App development toolkit. [
 - [x] **Andorid GL:** Integrate ThorVG's OpenGL backend within the Android rendering pipeline. [#23](https://github.com/thorvg/thorvg.android/issues/23)
 - [x] **Debian Package:** Support the official Debian package. [#1719](https://github.com/thorvg/thorvg/issues/1719)
 - [x] **GPU Unit-Test:** Add GL/WGPU engines unit-tests & integrate to CI. [#4095](https://github.com/thorvg/thorvg/issues/4095)
+- [x] **Unit Tet Upgrade:** Upgrade Unit Test framework. [#2165]
 
 ## Roadmap
 <img width="3067" height="auto" alt="image" src="https://github.com/user-attachments/assets/6257ccb4-e87f-4e6a-962b-ce175f0f1939" />
