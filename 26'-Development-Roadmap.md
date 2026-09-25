@@ -13,6 +13,7 @@
 - [x] **CPU Stroker:** Improve the Stroke transformation to align with the general transformation order. [#3593](https://github.com/thorvg/thorvg/issues/3593) [#4081](https://github.com/thorvg/thorvg/issues/4081) [#954](https://github.com/thorvg/thorvg/issues/954)
 
 ### **Optimization**
+- [ ] **SIMD Support:** Support AVX2/Neon optimization [#4844]
 - [ ] **GPU Anti-Aliasing:** Replace MSAA with a more analytical approach to improve both performance and quality. [#4093](https://github.com/thorvg/thorvg/issues/4093)
 - [ ] **GPU Multi-Threading:** Introduce multi-threading support for GPU backends.[#4524](https://github.com/thorvg/thorvg/issues/4524)
 - [x] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls. [#4096](https://github.com/thorvg/thorvg/issues/4096)
