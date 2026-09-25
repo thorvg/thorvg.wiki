@@ -18,7 +18,7 @@
 - [ ] **GPU Multi-Threading:** Introduce multi-threading support for GPU backends.[#4524](https://github.com/thorvg/thorvg/issues/4524)
 - [x] **GPU Drawing Calls:** Attempt optimization in heavy visual environments by batching GPU draw calls. [#4096](https://github.com/thorvg/thorvg/issues/4096)
 - [x] **Binary Shader:** Store the initially baked shaders in a designated ThorVG folder and reuse them. [#2884](https://github.com/thorvg/thorvg/issues/2884)
-- [ ] **CPU Path Pipeline Tuning:** Optimize path data copying reduction.
+- [x] **CPU Path Pipeline Tuning:** Fine-tune path data copying reduction.
  [#3100](https://github.com/thorvg/thorvg/issues/3100)
 - [x] **CPU Floating-Point Revision:** Replace integer-based float simulation with native floating-point operations. [#4287](https://github.com/thorvg/thorvg/issues/4287)
 - [x] **Lottie Expressions:** fine-tune the Jerryscript engine for allowing multi-threading, compact size and memory usage [#4256](https://github.com/thorvg/thorvg/issues/2256) [#2250](https://github.com/thorvg/thorvg/issues/2250) [#3136](https://github.com/thorvg/thorvg/issues/3136)
