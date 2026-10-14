@@ -51,9 +51,9 @@ Note that if you are using MSYS2, the destination folder `%MINGW64%` should be r
 ## Build with the ThorVG WebGPU engine
 Once you have installed `wgpu_native` following the above instructions, please enable `wg` in the Meson configuration when building the ThorVG engine.
 ```
-$meson setup builddir -Dengines="wg" -Dexamples=true ...
+$meson setup builddir -Dengines="wg" ...
 ```
-Now, you can try to launch any examples with the WebGPU raster engine by adding the `wg` argument. For example:
+Now, you can try to launch [thorvg.example](https://github.com/thorvg/thorvg.example) with the WebGPU engine. For example:
 ```
-$ thorvg/builddir/examples/Shape wg
+$ thorvg.examples/builddir/examples/Shape -e wg
 ```
