@@ -7,10 +7,39 @@
 | **Text Efficiency** | Minimize file size and token usage through compact keywords and concise syntax. | Critical |
 | **Simplicity** | Keep the grammar minimal, intuitive, and easy to parse, with few exceptions. | Critical |
 | **Strict Validation** | Reject unknown keywords, invalid value types, out-of-range values, duplicate properties, and conflicting declarations with explicit errors. Never silently ignore or reinterpret invalid input. | Critical |
+| **Hybrid Syntax** | Use braces `{}` to define hierarchical blocks and line breaks to terminate property declarations, eliminating the need for semicolons and indentation-based parsing. | Critical |
 | **Determinism** | Ensure identical inputs consistently produce the same scene graph. | High |
 | **Runtime Efficiency** | Minimize parsing overhead, memory consumption, and scene construction costs. | High |
 | **Extensibility** | Support future capabilities such as animation, effects, and interaction without breaking existing syntax. | High |
 | **Portability** | Remain platform-independent and compatible with all ThorVG rendering backends. | High |
+
+## Example
+```
+tvg {
+    v: 1     // dsl version
+    scene {
+        id: "main"
+        fr: 0, 120   //begin, end frames
+        o: 255   // opacity [0 - 255]
+        scene {
+            id: "group"
+            p: 100, 100  // position
+            r: 30   // rotate
+            shape {
+                id: "custom"
+                path {
+                    m, 0, 0   // moveTo
+                    l, 100, 0    //lineTo
+                    l, 50, 100   //lineTo
+                    c, 30, 10, 40, 30, 100, 20  //cubicTo
+                    c         // close  
+                }
+                f: #ff3243      // fill
+            }
+        }
+    }
+}
+```
 
 ## Formats
 ### Paint
