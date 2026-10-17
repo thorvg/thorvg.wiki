@@ -1,0 +1,29 @@
+## Design Principles
+
+| Principle | Description | Priority |
+|---|---|---|
+| **API Alignment** | Closely align with ThorVG's API, object model, and property definitions. | Critical |
+| **AI Friendly** | Provide predictable, consistent syntax that is easy for AI to generate, interpret, and modify. | Critical |
+| **Text Efficiency** | Minimize file size and token usage through compact keywords and concise syntax. | Critical |
+| **Simplicity** | Keep the grammar minimal, intuitive, and easy to parse, with few exceptions. | Critical |
+| **Strict Validation** | Reject unknown keywords, invalid value types, out-of-range values, duplicate properties, and conflicting declarations with explicit errors. Never silently ignore or reinterpret invalid input. | Critical |
+| **Determinism** | Ensure identical inputs consistently produce the same scene graph. | High |
+| **Runtime Efficiency** | Minimize parsing overhead, memory consumption, and scene construction costs. | High |
+| **Extensibility** | Support future capabilities such as animation, effects, and interaction without breaking existing syntax. | High |
+| **Portability** | Remain platform-independent and compatible with all ThorVG rendering backends. | High |
+
+## Formats
+### Paint
+
+| API | Keyword | Value Type | Example |
+|---|---|---|---|
+| `id` | `id` | String / Integer | `id: "box"` |
+| `visible()` | `v` | Boolean (0/1) | `v: 1` |
+| `translate()` | `p` | Float[2] | `p: 100, 200` |
+| `rotate()` | `r` | Float | `r: 45` |
+| `scale()` | `s` | Float | `s: 1.5` |
+| `transform()` | `t` | Matrix | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` |
+| `opacity()` | `o` | Integer (0–255) | `o: 255` |
+| `blend()` | `b` | Enum | `b: multiply` |
+| `clip()` | `clip` | Path / Reference | `clip { ... }` |
+| `mask()` | `mask` | Paint / Reference | `mask { ... }` |
