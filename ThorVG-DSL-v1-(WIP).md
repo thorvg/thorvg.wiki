@@ -45,15 +45,85 @@ tvg {
 ## Formats
 ### Paint
 
-| API | Keyword | Value Type | Example |
-|---|---|---|---|
-| `id` | `id` | String / Integer | `id: "box"` |
-| `visible()` | `v` | Boolean (0/1) | `v: 1` |
-| `translate()` | `p` | Float[2] | `p: 100, 200` |
-| `rotate()` | `r` | Float | `r: 45` |
-| `scale()` | `s` | Float | `s: 1.5` |
-| `transform()` | `t` | Matrix | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` |
-| `opacity()` | `o` | Integer (0–255) | `o: 255` |
-| `blend()` | `b` | Enum | `b: multiply` |
+| API | Keyword | Value Type | Example | Note |
+|---|---|---|---|---|
+| `id` | `id` | String / Integer | `id: "box"` | |
+| `visible()` | `v` | Boolean (0/1) | `v: 1` | |
+| `translate()` | `p` | Float[2] | `p: 100, 200` | |
+| `rotate()` | `r` | Float | `r: 45` | |
+| `scale()` | `s` | Float | `s: 1.5` | |
+| `transform()` | `t` | Matrix | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` | |
+| `opacity()` | `o` | Integer (0–255) | `o: 255` | |
+| `blend()` | `b` | Integer | `b: 1` | See BlendMethod enum values |
 | `clip()` | `clip` | Path / Reference | `clip { ... }` |
 | `mask()` | `mask` | Paint / Reference | `mask { ... }` |
+
+```
+tvg {
+    v: 1
+    shape {
+        id: "paint"
+        v: 1
+        p: 100, 200
+        r: 45
+        s: 1.5
+        o: 128
+        b: 1  // multiply
+    }
+    shape {
+        id: "transformed"
+        t: 1, 0, 100, 0, 1, 200, 0, 0, 1
+    }
+}
+```
+### Scene
+| API | Keyword | Value Type | Example | Note |
+|---|---|---|---|---|
+| DSL Extension | `fr` | Float[2] | `fr: 0, 120` | frame begin, end |
+| `add(Paint*)` | Child Block | Paint | `rect { ... }` | |
+| `add(SceneEffect, ...)` | `effect` | Effect Block | `effect { ... }` | |
+
+### Effect
+| ThorVG API | DSL Keyword | Properties | Example | Note |
+|---|---|---|---|---|
+| `GaussianBlur` | `blur` | `s`, `d`, `q` | `s: 5` |
+| `DropShadow` | `shadow` | `c`, `a`, `d`, `s`, `q` | `c: #00000080` |
+| `Fill` | `fill` | `c` | `c: #ff3344` |
+| `Tint` | `tint` | `b`, `w`, `i` | `i: 50` |
+| `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` |
+| `MotionBlur` | `motion` | `d`, `a`, `q` | `dist: 20` |
+```
+tvg {
+    v: 1
+    scene {
+        id: "main"
+        f: 0, 120
+        p: 100, 200
+        o: 255
+        scene {
+            id: "group"
+            p: 50, 50
+            r: 30
+            circle {
+                id: "ball"
+                p: 100, 100
+                f: #ff3344
+            }
+        }
+        effect {
+            blur {
+                s: 5       // Sigma (>= 0)
+                d: 0       // Direction (0: both, 1: horizontal, 2: vertical)
+                q: 100     // Quality (0–100)
+            }
+            shadow {
+                c: #00000080  // Color (RGBA)
+                a: 45         // Angle (0–360 degrees)
+                d: 10         // Distance
+                s: 5          // Blur sigma (> 0)
+                q: 100        // Quality (0–100)
+            }
+        }
+    }
+}
+```
