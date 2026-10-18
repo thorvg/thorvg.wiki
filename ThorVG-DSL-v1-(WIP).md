@@ -8,6 +8,7 @@
 | **Simplicity** | Keep the grammar minimal, intuitive, and easy to parse, with few exceptions. | Critical |
 | **Strict Validation** | Reject unknown keywords, invalid value types, out-of-range values, duplicate properties, and conflicting declarations with explicit errors. Never silently ignore or reinterpret invalid input. | Critical |
 | **Hybrid Syntax** | Use braces `{}` to define hierarchical blocks and line breaks to terminate property declarations, eliminating the need for semicolons and indentation-based parsing. | Critical |
+| **Hierarchical ID Uniqueness** | Require unique IDs among sibling objects while allowing identical IDs across different parent scopes. IDs are optional, and duplicates within the same scope must produce explicit errors. | High |
 | **Determinism** | Ensure identical inputs consistently produce the same scene graph. | High |
 | **Runtime Efficiency** | Minimize parsing overhead, memory consumption, and scene construction costs. | High |
 | **Extensibility** | Support future capabilities such as animation, effects, and interaction without breaking existing syntax. | High |
