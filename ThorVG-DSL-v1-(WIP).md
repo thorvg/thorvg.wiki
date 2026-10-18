@@ -54,7 +54,7 @@ tvg {
 | `scale()` | `s` | Float | `s: 1.5` | |
 | `transform()` | `t` | Matrix | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` | |
 | `opacity()` | `o` | Integer (0–255) | `o: 255` | |
-| `blend()` | `b` | Integer | `b: 1` | See BlendMethod |
+| `blend()` | `b` | Integer | `b: 1` | See `BlendMethod` |
 | `clip()` | `clip` | Path / Reference | `clip { ... }` |
 | `mask()` | `mask` | Paint / Reference | `mask { ... }` |
 
@@ -86,12 +86,12 @@ tvg {
 ### Effect
 | ThorVG API | DSL Keyword | Properties | Example | Note |
 |---|---|---|---|---|
-| `GaussianBlur` | `blur` | `s`, `d`, `q` | `s: 5` | see SceneEffect |
-| `DropShadow` | `shadow` | `c`, `a`, `d`, `s`, `q` | `c: #00000080` | see SceneEffect |
-| `Fill` | `fill` | `c` | `c: #ff3344` | see SceneEffect |
-| `Tint` | `tint` | `b`, `w`, `i` | `i: 50` | see SceneEffect |
-| `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` | see SceneEffect |
-| `MotionBlur` | `motion` | `d`, `a`, `q` | `d: 20` | see SceneEffect |
+| `GaussianBlur` | `blur` | `s`, `d`, `q` | `s: 5` | see `SceneEffect` |
+| `DropShadow` | `shadow` | `c`, `a`, `d`, `s`, `q` | `c: #00000080` | see `SceneEffect` |
+| `Fill` | `fill` | `c` | `c: #ff3344` | see `SceneEffect` |
+| `Tint` | `tint` | `b`, `w`, `i` | `i: 50` | see `SceneEffect` |
+| `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` | see `SceneEffect` |
+| `MotionBlur` | `motion` | `d`, `a`, `q` | `d: 20` | see `SceneEffect` |
 ```
 tvg {
     v: 1
