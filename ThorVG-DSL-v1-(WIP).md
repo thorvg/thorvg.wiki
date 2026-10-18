@@ -86,12 +86,12 @@ tvg {
 ### Effect
 | ThorVG API | DSL Keyword | Properties | Example | Note |
 |---|---|---|---|---|
-| `GaussianBlur` | `blur` | `s`, `d`, `q` | `s: 5` |
-| `DropShadow` | `shadow` | `c`, `a`, `d`, `s`, `q` | `c: #00000080` |
-| `Fill` | `fill` | `c` | `c: #ff3344` |
-| `Tint` | `tint` | `b`, `w`, `i` | `i: 50` |
-| `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` |
-| `MotionBlur` | `motion` | `d`, `a`, `q` | `dist: 20` |
+| `GaussianBlur` | `blur` | `s`, `d`, `q` | `s: 5` | see SceneEffect |
+| `DropShadow` | `shadow` | `c`, `a`, `d`, `s`, `q` | `c: #00000080` | see SceneEffect |
+| `Fill` | `fill` | `c` | `c: #ff3344` | see SceneEffect |
+| `Tint` | `tint` | `b`, `w`, `i` | `i: 50` | see SceneEffect |
+| `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` | see SceneEffect |
+| `MotionBlur` | `motion` | `d`, `a`, `q` | `d: 20` | see SceneEffect |
 ```
 tvg {
     v: 1
