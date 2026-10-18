@@ -14,40 +14,23 @@
 | **Extensibility** | Support future capabilities such as animation, effects, and interaction without breaking existing syntax. | High |
 | **Portability** | Remain platform-independent and compatible with all ThorVG rendering backends. | High |
 
-## Example
+## Formats
+The `tvg` block defines the root of a ThorVG DSL document. The format version is specified directly in the block declaration. Content versioning is managed externally and is not required by the DSL.
+- Exactly one `tvg` root block is required.
+- The format version is mandatory and must be a positive integer.
+- Unsupported format versions must produce an explicit error.
+- The format version is independent of the ThorVG engine version.
 ```
-tvg {
-    v: 1     // dsl version
-    scene {
-        id: "main"
-        fr: 0, 120   //begin, end frames
-        o: 255   // opacity [0 - 255]
-        scene {
-            id: "group"
-            p: 100, 100  // position
-            r: 30   // rotate
-            shape {
-                id: "custom"
-                path {
-                    m, 0, 0   // moveTo
-                    l, 100, 0    //lineTo
-                    l, 50, 100   //lineTo
-                    c, 30, 10, 40, 30, 100, 20  //cubicTo
-                    c         // close  
-                }
-                f: #ff3243      // fill
-            }
-        }
-    }
+tvg 1 {
+   ...
 }
 ```
 
-## Formats
 ### Paint
+- Objects may have an **optional** identifier declared directly in the block header using `type "id" { ... }`. Identifiers must be unique within the same parent scope.
 
 | API | Keyword | Value Type | Example | Note |
 |---|---|---|---|---|
-| `id` | `id` | String / Integer | `id: "box"` | |
 | `visible()` | `v` | Boolean (0/1) | `v: 1` | |
 | `translate()` | `p` | Float[2] | `p: 100, 200` | |
 | `rotate()` | `r` | Float | `r: 45` | |
@@ -59,10 +42,8 @@ tvg {
 | `mask()` | `mask` | Paint / Reference | `mask { ... }` |
 
 ```
-tvg {
-    v: 1
-    shape {
-        id: "paint"
+tvg 1 {
+    shape "paint" {
         v: 1
         p: 100, 200
         r: 45
@@ -71,7 +52,6 @@ tvg {
         b: 1  // multiply
     }
     shape {
-        id: "transformed"
         t: 1, 0, 100, 0, 1, 200, 0, 0, 1
     }
 }
@@ -93,19 +73,15 @@ tvg {
 | `Tritone` | `tritone` | `s`, `m`, `h`, `b` | `b: 128` | see `SceneEffect` |
 | `MotionBlur` | `motion` | `d`, `a`, `q` | `d: 20` | see `SceneEffect` |
 ```
-tvg {
-    v: 1
-    scene {
-        id: "main"
+tvg 1 {
+    scene "main" {
         f: 0, 120
         p: 100, 200
         o: 255
-        scene {
-            id: "group"
+        scene "group" {
             p: 50, 50
             r: 30
-            circle {
-                id: "ball"
+            circle "ball" {
                 p: 100, 100
                 f: #ff3344
             }
