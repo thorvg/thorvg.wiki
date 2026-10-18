@@ -54,7 +54,7 @@ tvg {
 | `scale()` | `s` | Float | `s: 1.5` | |
 | `transform()` | `t` | Matrix | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` | |
 | `opacity()` | `o` | Integer (0–255) | `o: 255` | |
-| `blend()` | `b` | Integer | `b: 1` | See BlendMethod enum values |
+| `blend()` | `b` | Integer | `b: 1` | See BlendMethod |
 | `clip()` | `clip` | Path / Reference | `clip { ... }` |
 | `mask()` | `mask` | Paint / Reference | `mask { ... }` |
 
