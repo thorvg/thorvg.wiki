@@ -1,4 +1,4 @@
-## Design Principles
+## Principles
 
 | Principle | Description | Priority |
 |---|---|---|
