@@ -121,8 +121,8 @@ A `scene` groups Paint objects and nested scenes, and may define an active inter
 | --- | --- | --- | --- | --- |
 | Interval | `i` | Float[2] | `i: 0, 5` | Begin/end in seconds |
 | Viewport | `z*` | Float[2] | `z: 600, 400` | Width/height |
-| Child paint | Block | Paint | `shape { ... }` | |
-| Scene effect | `effect` | Block | `effect { ... }` | |
+| Child paint | Block | Paint | `shape` block | |
+| Scene effect | `effect` | Block | `effect` block | |
 
 - A scene interval must satisfy `0 <= begin < end`.
 - A nested scene's interval must be contained within its parent's interval.
@@ -184,7 +184,9 @@ tvg 1 {
                 }
             }
             shape {
-                rect { z: 200, 200 }
+                rect {
+                    z: 200, 200
+                }
                 f: #ff3344
             }
         }
@@ -212,12 +214,16 @@ scene "main" {
         mask {
             m: 0
             shape {
-                circle { c: 150, 150, 80, 80 }
+                circle {
+                    c: 150, 150, 80, 80
+                }
                 f: #ffffffff
             }
         }
         shape {
-            rect { z: 300, 300 }
+            rect {
+                z: 300, 300
+            }
             f: #4080ff
         }
     }
@@ -284,7 +290,9 @@ scene "main" {
     i: 0, 5
     z: 800, 600
     shape "ball" {
-        circle { c: 100, 100, 100, 100 }
+        circle {
+            c: 100, 100, 100, 100
+        }
         f: #ff3344
     }
     effect {
@@ -319,7 +327,7 @@ The optional global `asset` block contains reusable resources.
 
 ### Embedded resources — `b64`
 
-Base64 data can be declared using `b64 "identifier" { ... }`.
+Base64 data can be declared using a `b64 "identifier"` block.
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
@@ -358,10 +366,14 @@ tvg 1 {
     }
     scene {
         shape {
-            path { u: "ref-path" }
+            path {
+                u: "ref-path"
+            }
             f: #ff3344
         }
-        picture { u: "ref-image" }
+        picture {
+            u: "ref-image"
+        }
     }
 }
 ```
@@ -505,7 +517,7 @@ Solid color and gradient fills are mutually exclusive within a single shape. Dif
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
-| Color stops | `c*` | ColorStop[] | `c { 0, 255, 0, 0, 255 }` | Offset and RGBA |
+| Color stops | `c*` | ColorStop[] | See gradient examples | Offset and RGBA |
 | Spread | `s` | Integer | `s: 1` | ThorVG `FillSpread` |
 | Transform | `t` | Float[9] | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` | 3×3 fill transform |
 
@@ -519,7 +531,9 @@ The fill transform is distinct from the Paint transform: the DSL excludes genera
 
 ```text
 shape {
-    rect { z: 200, 100 }
+    rect {
+        z: 200, 100
+    }
     linear "gradient" {
         p: 0, 0, 100, 100
         c {
@@ -540,7 +554,9 @@ shape {
 
 ```text
 shape {
-    circle { c: 50, 50, 50, 50 }
+    circle {
+        c: 50, 50, 50, 50
+    }
     radial "gradient" {
         p: 50, 50, 50
         f: 50, 50, 0
@@ -561,7 +577,9 @@ shape {
 
 ```text
 shape {
-    circle { c: 50, 50, 50, 50 }
+    circle {
+        c: 50, 50, 50, 50
+    }
     conic "gradient" {
         p: 50, 50
         a: 45
