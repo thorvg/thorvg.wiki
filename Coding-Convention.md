@@ -14,26 +14,26 @@ This guide defines the coding conventions followed in the ThorVG project. Consis
 * Pointer notation belongs with the type, not the variable.
 
 ```cpp
-Pointer* pointer = nullptr;  //O
-Pointer *pointer = nullptr;  //X
+Pointer* pointer = nullptr;  // O
+Pointer *pointer = nullptr;  // X
 ```
 
 * Use `tvg::malloc<T>()`, `tvg::calloc<T>()`, and `tvg::realloc<T>()` instead of raw `malloc`/`calloc`/`realloc`, and use `tvg::free()` instead of raw free.
 * Do not null-check a pointer before `free` or `delete`.
 
 ```cpp
-auto pointer = malloc(size);           //X
-auto pointer = calloc(size, count);    //X
-auto pointer = realloc(pointer, size); //X
+auto pointer = malloc(size);           // X
+auto pointer = calloc(size, count);    // X
+auto pointer = realloc(pointer, size); // X
 
-auto pointer = tvg::malloc(size);           //O
-auto pointer = tvg::calloc(size, count);    //O
-auto pointer = tvg::realloc(pointer, size); //O
+auto pointer = tvg::malloc(size);           // O
+auto pointer = tvg::calloc(size, count);    // O
+auto pointer = tvg::realloc(pointer, size); // O
 
-if (pointer) tvg::free(pointer);  //X
-if (pointer) delete(pointer);     //X
-tvg::free(pointer);               //O
-delete(pointer);                  //O
+if (pointer) tvg::free(pointer);   // X
+if (pointer) delete (pointer);     // X
+tvg::free(pointer);                // O
+delete (pointer);                  // O
 ```
 
 * Using the `this` specifier to reference member variables or methods is not mandatory.
@@ -41,12 +41,12 @@ delete(pointer);                  //O
 ```cpp
 void MyClass::method()
 {
-    var = 30;  //var is a member variable
+    var = 30;  // var is a member variable
 }
 
 void MyClass::method(int var)
 {
-    this->var = var;  //use it only when there is a naming conflict
+    this->var = var;  // use it only when there is a naming conflict
 }
 ```
 
@@ -56,30 +56,30 @@ void MyClass::method(int var)
 auto var = 3.0f;
 auto var = static_cast<uint32_t>(strokeSize());
 auto var = new MyClass();
-int var = 3;  //explicit type is fine when clarity requires it
+int var = 3;  // explicit type is fine when clarity requires it
 ```
 
 * Use `nullptr` instead of `NULL` or `0` for pointer initialization.
 
 ```cpp
-char* name = nullptr;  //O
-char* name = NULL;     //X
-char* name = 0;        //X
+char* name = nullptr;  // O
+char* name = NULL;     // X
+char* name = 0;        // X
 ```
 
 * Prefer shorter, context-aware variable names. Avoid redundant prefixes that repeat the enclosing scope.
 
 ```cpp
-//X
-auto i = false;              //purpose unclear
-auto isInitialized = false;  //`is` prefix redundant for bool
+// X
+auto i = false;              // purpose unclear
+auto isInitialized = false;  // `is` prefix redundant for bool
 
 struct Stroke
 {
-    float strokeSize;        //'size' is sufficient within the Stroke scope
+    float strokeSize;        // 'size' is sufficient within the Stroke scope
 };
 
-//O
+// O
 auto initialized = false;
 
 struct Stroke
@@ -91,8 +91,8 @@ struct Stroke
 * Use `static_cast<T>()` instead of C-style casts.
 
 ```cpp
-auto val = static_cast<uint32_t>(size);  //O
-auto val = (uint32_t)size;               //X
+auto val = static_cast<uint32_t>(size);  // O
+auto val = (uint32_t)size;               // X
 ```
 
 ---
@@ -114,7 +114,7 @@ namespace tvg
     {
         virtual ~Base()
         {
-            //do something
+            // do something
         }
 
         virtual bool run() = 0;
@@ -125,12 +125,12 @@ namespace tvg
         static constexpr float NAME_MAX = 100;
         enum Type : uint8_t { Default = 0, Type1, Type2, Type3 };
 
-        Type type = Type::Default;   //assign an initial value when essential
+        Type type = Type::Default;   // assign an initial value when essential
         float length = 1.0f;
-        char* name = nullptr;        //use nullptr, not NULL or 0
-        float size;                  //omit initial value only when not logically needed
+        char* name = nullptr;        // use nullptr, not NULL or 0
+        float size;                  // omit initial value only when not logically needed
 
-        //pack booleans together for optimal memory alignment (3 bytes here)
+        // pack booleans together for optimal memory alignment (3 bytes here)
         bool initialized = false;
         bool valid = false;
         uint8_t refCount = 0;
@@ -142,10 +142,10 @@ namespace tvg
 
         ~MyClass()
         {
-            tvg::free(name);  //no null check needed before free
+            tvg::free(name);  // no null check needed before free
         }
 
-        bool run() override;  //always specify override for clarity
+        bool run() override;  // always specify override for clarity
     };
 }
 ```
@@ -157,12 +157,12 @@ namespace tvg
 * Keep method names concise — a verb alone is often enough.
 
 ```cpp
-//X
+// X
 void MyClass::translatePosition(const Point& pos);
 bool MyClass::updatePosition(const Point& pos);
 Result MyClass::applyProperty(const MyProperty& property);
 
-//O
+// O
 void MyClass::translate(const Point& to);
 bool MyClass::update(const Point& pos);
 Result MyClass::apply(const MyProperty& property);
@@ -171,14 +171,14 @@ Result MyClass::apply(const MyProperty& property);
 * Avoid setter/getter methods unless validation or side-effects are required — access members directly.
 
 ```cpp
-myClass->size = 3.0f;            //directly set without a setter (O)
-cout << myClass->size << endl;   //directly get without a getter (O)
+myClass->size = 3.0f;            // directly set without a setter (O)
+cout << myClass->size << endl;   // directly get without a getter (O)
 ```
 
 * When a setter or getter is truly necessary, omit the `set`/`get` prefix — intent is clear from the signature.
 
 ```cpp
-//essential setter (validation required)
+// essential setter (validation required)
 void MyStroke::size(float v)
 {
     if (v < 0.0f) v = 0.0f;
@@ -186,7 +186,7 @@ void MyStroke::size(float v)
     stroke.size = v;
 }
 
-//essential getter (lazy initialization)
+// essential getter (lazy initialization)
 float MyStroke::size()
 {
     if (!initialized) action();
@@ -234,7 +234,7 @@ int func(int a, int c, TVG_UNUSED int b)
 * Reduce cyclomatic complexity — use early return and `continue` to avoid deep nesting.
 
 ```cpp
-//X
+// X
 void func()
 {
     if (a) {
@@ -242,7 +242,7 @@ void func()
             if (c) {
                 for (auto& it : list) {
                     if (!it.disabled) {
-                        //do something
+                        // do something
                     }
                 }
             }
@@ -250,7 +250,7 @@ void func()
     }
 }
 
-//O
+// O
 void func()
 {
     if (!a) return;
@@ -259,7 +259,7 @@ void func()
 
     for (auto& it : list) {
         if (it.disabled) continue;
-        //do something
+        // do something
     }
 }
 ```
@@ -267,7 +267,7 @@ void func()
 * Validate input at the API boundary rather than repeating checks inside every internal function.
 
 ```cpp
-//X
+// X
 bool ThorVG_API(int val)
 {
     actionA(val);
@@ -277,16 +277,16 @@ bool ThorVG_API(int val)
 bool actionA(int val)
 {
     if (val < 0 || val > 1000) return false;
-    //...
+    // ...
 }
 
 bool actionB(int val)
 {
     if (val < 0 || val > 1000) return false;
-    //...
+    // ...
 }
 
-//O
+// O
 bool ThorVG_API(int val)
 {
     if (val < 0 || val > 1000) return false;
@@ -296,12 +296,12 @@ bool ThorVG_API(int val)
 
 bool actionA(int val)
 {
-    //...
+    // ...
 }
 
 bool actionB(int val)
 {
-    //...
+    // ...
 }
 ```
 
@@ -312,21 +312,21 @@ bool actionB(int val)
 * **if-else**
 
 ```cpp
-//action1 for conditionA
+// action1 for conditionA
 if (conditionA) {
     action1();
-    //...
-//action2 for conditionB
+    // ...
+// action2 for conditionB
 } else if (conditionB) {
     action2();
-    //...
-//otherwise, action3
+    // ...
+// otherwise, action3
 } else {
     action3();
-    //...
+    // ...
 }
 
-//prefer one-line form for simple conditions (optional)
+// prefer one-line form for simple conditions (optional)
 if (conditionA) return true;
 else return false;
 ```
@@ -336,11 +336,11 @@ else return false;
 ```cpp
 switch (condition) {
     case A: {
-        //do something
+        // do something
         break;
     }
     case B: {
-        //do something
+        // do something
         break;
     }
     default: {
@@ -348,7 +348,7 @@ switch (condition) {
     }
 }
 
-//one-line form for simple conditions (optional)
+// one-line form for simple conditions (optional)
 switch (condition) {
     case A: action1(); break;
     case B: action2(); break;
@@ -385,22 +385,23 @@ while (condition) {
 ### Comments
 
 * Comments should be meaningful. Use them to explain complex or non-intuitive logic — omit them otherwise.
+* Always insert a single space after `//` in comments, including inline comments and `TODO` annotations.
 
 ```cpp
-//X — trivial comments that restate the code
-auto val = a * b;          //multiply a and b
-auto strokeSize = 30.0f;   //stroke size
-fill->set(r, g, b);        //set fill color
+// X — trivial comments that restate the code
+auto val = a * b;          // multiply a and b
+auto strokeSize = 30.0f;   // stroke size
+fill->set(r, g, b);        // set fill color
 
-//O — explains the non-obvious reasoning
+// O — explains the non-obvious reasoning
 auto prime = true;
 
-//handle edge cases: 0, 1, and negative numbers are not prime
+// handle edge cases: 0, 1, and negative numbers are not prime
 if (n <= 1) {
     prime = false;
 } else {
-    //check divisibility up to sqrt(n);
-    //any factor above sqrt(n) would pair with one below it
+    // check divisibility up to sqrt(n);
+    // any factor above sqrt(n) would pair with one below it
     for (int i = 2; i <= sqrt(n); ++i) {
         if (n % i == 0) {
             prime = false;
@@ -415,8 +416,8 @@ if (n <= 1) {
 ```cpp
 void func()
 {
-    //TODO: replace algorithm A with algorithm B
-    //...
+    // TODO: replace algorithm A with algorithm B
+    // ...
 }
 ```
 
