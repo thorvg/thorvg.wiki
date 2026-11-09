@@ -484,6 +484,60 @@ path "boolean-test" {
 }
 ```
 
+### Stroke — `stroke`
+
+The `stroke` block defines the outline properties of a shape, including its color, width, dash pattern, cap, and join styles.
+
+- A `stroke` block is defined within a `shape` block.
+- The `dash` block is optional and defines the stroke dash pattern and its offset.
+- Properties marked with `*` support keyframe animation.
+
+| API | Key | Type | Example | Note |
+| --- | --- | --- | --- | --- |
+| `order` | `o` | Integer | `o: 1` | Paint order: `stroke(0)`, `shape(1)` |
+| `strokeCap` | `c` | Enum | `c: 1` | See `StrokeCap` |
+| `strokeFill` | `f` | Color | `f: #ff0000` | RGBA color, alpha optional |
+| `strokeJoin` | `j` | Enum | `j: 1` | See `StrokeJoin` |
+| `strokeMiterlimit` | `m` | Float | `m: 4` | Miter limit for sharp joins |
+| `strokeWidth` | `w*` | Float | `w: 2` | Stroke width |
+
+### StrokeDash — `dash`
+
+The `dash` block defines a repeating pattern of dashes and gaps along the stroke.
+
+- The `o` property specifies the offset into the dash pattern.
+- The `p` property specifies alternating dash and gap lengths.
+- Properties marked with `*` support keyframe animation.
+
+| API | Key | Type | Example | Note |
+| --- | --- | --- | --- | --- |
+| `strokeDash` | `o*` | Float | `o: 1` | Dash pattern offset |
+| `strokeDash` | `p*` | Float[] | `p: 0 1 2 3 3 1` | Alternating dash and gap lengths |
+
+### Example
+
+```tvg
+shape {
+    path {
+        m: 10, 20
+        l: 100, 200
+        c: 10, 20, 30, 40, 50, 60
+        z
+    }
+    stroke {
+        f: #ff0000
+        w: 1.5
+        j: 1
+        c: 1
+        m: 4
+        dash {
+            o: 1
+            p: 0 1 2 3 3 3 1
+        }
+    }
+}
+```
+
 ### Trimming — `trim`
 
 A `trim` block specifies the visible portion of a path.
@@ -531,16 +585,26 @@ The fill transform is distinct from the Paint transform: the DSL excludes genera
 
 ```text
 shape {
-    rect {
-        z: 200, 100
-    }
-    linear "gradient" {
+    // apply to the shape fill
+    linear {
         p: 0, 0, 100, 100
         c {
             0, 255, 0, 0, 255
             1, 0, 0, 255, 255
         }
         s: 1
+    }
+    // apply to the stroke fill
+    stroke {  
+        linear {
+	    p: 0, 0, 100, 100
+	    c {  // 2 colorstops 
+                 0, 255, 0, 0, 255
+	         1, 0, 0, 255, 255
+	    }
+	    s: 1
+	    t: 2, 0, 0, 0, 2, 0, 0, 0, 2
+	}
     }
 }
 ```
