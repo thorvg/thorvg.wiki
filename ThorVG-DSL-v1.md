@@ -447,7 +447,7 @@ shape {
 }
 ```
 
-### Boolean Operations
+#### Boolean Operations
 
 Boolean operations can be applied to `path`, `rect`, and `circle` geometry.
 
@@ -501,7 +501,7 @@ The `stroke` block defines the outline properties of a shape, including its colo
 | `strokeMiterlimit` | `m` | Float | `m: 4` | Miter limit for sharp joins |
 | `strokeWidth` | `w*` | Float | `w: 2` | Stroke width |
 
-### StrokeDash — `dash`
+#### StrokeDash — `dash`
 
 The `dash` block defines a repeating pattern of dashes and gaps along the stroke.
 
