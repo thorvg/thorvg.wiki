@@ -82,8 +82,8 @@ Paint objects may have optional identifiers and transformation properties. The p
 | Rotation | `r*` | Float | `r: 45` | Degrees; Z-axis rotation |
 | Scale | `s*` | Float[1–2] | `s: 1.5, 1.0` | A single value applies to both axes |
 | Translate | `t*` | Float[2] | `t: 100, 200` | X/Y translation |
-| Anchor | `a` | Float[2] | `a: 50, 50` | Local-space transformation origin |
-| Skew | `k` | Float[2] | `k: 15, 0` | X/Y skew angles in degrees |
+| Anchor | `a*` | Float[2] | `a: 50, 50` | Local-space transformation origin |
+| Skew | `k*` | Float[2] | `k: 15, 0` | X/Y skew angles in degrees |
 | Visible | `v` | Boolean | `v: 1` | |
 
 The composed transformation is:
