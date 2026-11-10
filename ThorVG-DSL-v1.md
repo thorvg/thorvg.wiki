@@ -51,7 +51,7 @@ Animation is defined in continuous time, using scene intervals in **seconds** an
 The document contains exactly one `tvg` root block:
 
 ```text
-tvg 1 {
+tvg "1" {
     scene "main" {
         shape {
             rect {
@@ -95,7 +95,7 @@ M = T(t_x,t_y)\,R(r)\,K(k_x,k_y)\,S(s_x,s_y)\,T(-a_x,-a_y)
 The DSL does **not** expose a general transform matrix property in version 1.
 
 ```text
-tvg 1 {
+tvg "1" {
     scene "main" {
         i: 0, 5
         shape "paint" {
@@ -167,7 +167,7 @@ A `clip` block defines a clipping region for a scene using a `rect`, `circle`, o
 - Clipping is scene-level in the current specification.
 
 ```text
-tvg 1 {
+tvg "1" {
     asset {
         path "clipper" {
             m: 10, 20
@@ -345,7 +345,7 @@ Invalid Base64 and unsupported data formats must produce errors.
 Paths beginning with `http://` or `https://` are remote URLs; other values are local file paths.
 
 ```text
-tvg 1 {
+tvg "1" {
     asset {
         path "ref-path" {
             m: 10, 20
@@ -718,7 +718,7 @@ Font properties may be specified directly in a `font` block or through a referen
 Layout properties apply only to the containing text object.
 
 ```text
-tvg 1 {
+tvg "1" {
     style {
         font "heading" {
             n: "Arial"
@@ -772,7 +772,7 @@ Keyframe animation changes supported properties over time using normalized times
 - Interpolated values that exceed valid property ranges due to overshoot are clamped.
 
 ```text
-tvg 1 {
+tvg "1" {
     style {
         interp "ease" {
             0.42, 0, 0.58, 1
@@ -822,7 +822,7 @@ An `animation` block defines playback behavior for a referenced animated resourc
 - Playback extending beyond the scene interval is truncated when the scene ends.
 
 ```text
-tvg 1 {
+tvg "1" {
     asset {
         src "animated-resource" {
             d: "assets/animation.json"
