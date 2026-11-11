@@ -46,30 +46,33 @@ The DSL separates declarative graphics representation from procedural applicatio
 
 Animation is defined in continuous time, using scene intervals in **seconds** and normalized keyframe timestamps rather than a fixed frame rate. The same animation can be evaluated at arbitrary timestamps and rendering rates. Tweening and interpolation determine intermediate property values.
 
-## Document Format
+## TVG Format
 
 The document contains exactly one `tvg` root block:
+- Exactly one `tvg` root block is required.
+- The format version is mandatory and must be a positive integer.
+- Unsupported format versions must produce an explicit error.
+- The format version is independent of the ThorVG engine version.
+- The `v`, `z`, and `d` properties must appear immediately after the opening `tvg` block, in that exact order, before any other declarations.
+- Identifiers are declared in the block header using `type "id" { ... }` and must be unique within the same parent scope.
+- Properties marked with an asterisk () support keyframe animation.
+
+| API | Key | Type | Example | Note |
+| --- | --- | --- | --- | --- |
+| `DSL spec` | `v` | Integer | `v: 1` | DSL format version (positive integer) |
+| `DSL spec` | `z` | Float[2] | `z: 800, 600` | Default resolution (width, height) |
+| `DSL spec` | `d` | Float | `d: 5` | Duration in seconds |
 
 ```text
-tvg "1" {
-    scene "main" {
-        shape {
-            rect {
-                p: 10, 20
-                z: 100, 80
-            }
-            f: #ff3344
-        }
-    }
+tvg {   // TVG format
+   v: 1  // DSL version 1
+   z: 800, 600  // default resolution
+   d: 5.0  // duration in seconds
+   shape "identifier" {
+       ...
+   }
 }
 ```
-
-- The root format version is mandatory and must be a positive integer.
-- Unsupported versions must produce an explicit error.
-- The DSL format version is independent of the ThorVG engine version.
-- Identifiers may be declared in block headers and must be unique within their respective scope. Explicitly declared resource identifiers must be globally unique.
-- Properties marked with `*` in the reference tables support keyframe animation. The asterisk is part of the animated property syntax, e.g. `t*`.
-- Unknown properties, invalid structures, conflicting declarations, and unsupported references are specification violations.
 
 ## Paint
 
