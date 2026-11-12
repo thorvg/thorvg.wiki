@@ -218,7 +218,8 @@ scene "main" {
             m: 0
             shape {
                 circle {
-                    c: 150, 150, 80, 80
+                    c: 150, 150
+                    r: 80, 80
                 }
                 f: #ffffffff
             }
@@ -294,7 +295,8 @@ scene "main" {
     z: 800, 600
     shape "ball" {
         circle {
-            c: 100, 100, 100, 100
+            c: 100, 100
+            r: 100, 100
         }
         f: #ff3344
     }
@@ -415,13 +417,15 @@ shape "rectangle" {
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
-| Center and radii | `c` | Float[4] | `c: 200, 100, 50, 30` | `cx, cy, rx, ry` |
+| Center | `c` | Float[2] | `c: 200, 100` | `cx, cy` |
+| Radius | `r` | Float[2] | `r: 50, 30` | `rx, ry` |
 | Direction | `d` | Boolean | `d: 1` | Clockwise direction |
 
 ```text
 shape "ellipse" {
     circle {
-        c: 200, 100, 50, 30
+        c: 200, 100
+        r: 50, 30
         d: 1
     }
     f: #3366ff
@@ -622,7 +626,8 @@ shape {
 ```text
 shape {
     circle {
-        c: 50, 50, 50, 50
+        c: 50, 50
+        r: 50, 50
     }
     radial "gradient" {
         p: 50, 50, 50
@@ -645,7 +650,8 @@ shape {
 ```text
 shape {
     circle {
-        c: 50, 50, 50, 50
+        c: 50, 50
+        r: 50, 50
     }
     conic "gradient" {
         p: 50, 50
