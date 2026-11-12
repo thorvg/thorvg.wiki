@@ -388,7 +388,7 @@ A `shape` defines vector geometry composed of one or more geometric primitives. 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
 | Fill color | `f*` | Color | `f: #ff3344` | RGBA; alpha optional |
-| Fill rule | `w*` | Enum | `w: 0` | ThorVG `FillRule` |
+| Fill rule | `w` | Enum | `w: 0` | ThorVG `FillRule` |
 
 ### Rectangle — `rect`
 
