@@ -54,6 +54,7 @@ The document contains exactly one `tvg` root block:
 - Unsupported format versions must produce an explicit error.
 - The format version is independent of the ThorVG engine version.
 - The `v`, `z`, and `d` properties must appear immediately after the opening `tvg` block, in that exact order, before any other declarations.
+- `d` can be omitted if the TVG asset is static.
 - Identifiers are declared in the block header using `type "id" { ... }` and must be unique within the same parent scope.
 - Properties marked with an asterisk () support keyframe animation.
 
@@ -99,8 +100,8 @@ The DSL does **not** expose a general transform matrix property in version 1.
 ```text
 tvg {
     v: 1
-    i: 0.0, 5.0
     z: 300, 300 
+    d: 5
     scene "main" {
         i: 0, 5
         shape "paint" {
@@ -173,8 +174,8 @@ A `clip` block defines a clipping region for a scene using a `rect`, `circle`, o
 ```text
 tvg {
     v: 1
-    i: 0, 5
     z: 300, 300
+    d: 5
     asset {
         path "clipper" {
             m: 10, 20
@@ -356,8 +357,8 @@ Paths beginning with `http://` or `https://` are remote URLs; other values are l
 ```text
 tvg {
     v: 1
-    i: 0, 5
     z: 300, 300
+    d: 5
     asset {
         path "ref-path" {
             m: 10, 20
@@ -736,8 +737,8 @@ Layout properties apply only to the containing text object.
 ```text
 tvg {
     v: 1
-    i: 0, 5
     z: 300, 300
+    d: 5
     style {
         font "heading" {
             n: "Arial"
@@ -793,8 +794,8 @@ Keyframe animation changes supported properties over time using normalized times
 ```text
 tvg {
     v: 1
-    i: 0, 5
     z: 300, 300
+    d: 5
     style {
         interp "ease" {
             0.42, 0, 0.58, 1
@@ -846,8 +847,8 @@ An `animation` block defines playback behavior for a referenced animated resourc
 ```text
 tvg {
     v: 1
-    i: 0, 5
     z: 300, 300
+    d: 5
     asset {
         src "animated-resource" {
             d: "assets/animation.json"
