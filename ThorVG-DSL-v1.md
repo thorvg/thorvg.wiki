@@ -559,7 +559,7 @@ A `trim` block specifies the visible portion of a path.
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
-| Range | `r*` | Float[2] | `r: 0.2, 0.8` | Normalized start/end |
+| Range | `s*` | Float[2] | `s: 0.2, 0.8` | Normalized segment begin/end |
 | Mode | `m` | Boolean | `m: 0` | 0 sequential; 1 simultaneous |
 
 ```text
@@ -571,7 +571,7 @@ shape {
         z
     }
     trim {
-        r: 0.2, 0.8
+        s: 0.2, 0.8
         m: 0
     }
     f: #ff3344
