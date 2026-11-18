@@ -857,9 +857,6 @@ text {
     }
 }
 ```
-
-> **Draft consistency note:** The source document shows animated geometry properties such as `p*` and `z*` in examples, but not every geometry reference table marks them as animatable. The final animatable-property matrix must be reconciled before freezing the specification.
-
 ## Animation
 
 An `animation` block defines playback behavior for a referenced animated resource, including autoplay, audio, looping, and playback segments.
