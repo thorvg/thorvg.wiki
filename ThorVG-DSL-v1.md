@@ -84,7 +84,7 @@ Paint objects may have optional identifiers and transformation properties. The p
 | Blend | `b` | Integer | `b: 1` | ThorVG `BlendMethod` |
 | Opacity | `o*` | Integer (0–255) | `o: 255` | |
 | Rotation | `r*` | Float | `r: 45` | Degrees; Z-axis rotation |
-| Scale | `s*` | Float[1–2] | `s: 1.5, 1.0` | A single value applies to both axes |
+| Scale | `s*` | Float | `s: 1.5` | A single value applies to both axes |
 | Translate | `t*` | Float[2] | `t: 100, 200` | X/Y translation |
 | Anchor | `a*` | Float[2] | `a: 50, 50` | Local-space transformation origin |
 | Skew | `k*` | Float[2] | `k: 15, 0` | X/Y skew angles in degrees |
