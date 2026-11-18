@@ -509,7 +509,7 @@ The `stroke` block defines the outline properties of a shape, including its colo
 
 | API | Key | Type | Example | Note |
 | --- | --- | --- | --- | --- |
-| `order` | `o` | Integer | `o: 1` | Paint order: `stroke(0)`, `shape(1)` |
+| `order` | `o` | Boolean| `o: 1` | Paint order: `stroke(1)`, `shape(0)` |
 | `strokeCap` | `c` | Enum | `c: 1` | See `StrokeCap` |
 | `strokeFill` | `f*` | Color | `f: #ff0000` | RGBA color, alpha optional |
 | `strokeJoin` | `j` | Enum | `j: 1` | See `StrokeJoin` |
