@@ -768,13 +768,12 @@ Keyframe animation changes supported properties over time using normalized times
 
 ### Keyframes
 
-- Animatable properties use a property block with keyframes declared as `time, values..., interpolator`; the property key is suffixed by `*`.
-- At least two keyframes are required, starting at `0` and ending at `1`.
-- Timestamps must be unique and strictly increasing.
-- Normalized timestamps are mapped to the containing scene's effective interval (`i`), inherited from its parent if omitted.
-- Values must match the property's type, component count, and constraints. Structural consistency must be preserved, including fixed path topology and matching color-stop counts.
+- Animatable properties use a property block containing keyframes declared as `timestamp: values..., interpolator`
+- Each keyframe sequence must contain at least two keyframes, starting at `0` or higher and ending at `1 and less than 1`
+- Keyframe timestamps must be strictly increasing, unique, and normalized to `[0, 1]`. They are mapped to the containing scene's effective interval (`i`), inherited from its parent if omitted.
+- Keyframe values must match the corresponding property's type, component count, and constraints, preserving structural consistency such as fixed path topology and matching color stop counts.
 - Static and animated declarations of the same property are mutually exclusive.
-- Missing effective scene intervals, invalid timestamps, or incompatible values are specification violations.
+- Any violation of these rules, including missing effective scene intervals, is a specification violation.
 
 ### Interpolators
 
@@ -786,18 +785,20 @@ Keyframe animation changes supported properties over time using normalized times
 | `"identifier"` | Named interpolator reference |
 
 - Each interpolator controls the transition from its keyframe to the next keyframe.
+- Supported interpolators are `linear` (default), `hold`, `i(x1, y1, x2, y2)`, and named references (`"name"`).
+- The text content property (`d`) supports only `hold`, which is its default; any other interpolator is a specification violation.
 - The final keyframe must not specify an interpolator.
-- Text content (`d*`) supports only `hold` interpolation, which is its default.
-- Integer properties are interpolated as floating-point values and rounded to the nearest integer; halfway values are rounded away from zero.
-- Interpolated values that exceed valid property ranges due to overshoot are clamped.
+- Integer properties are interpolated as floating-point values and rounded to the nearest integer. Halfway values are rounded away from zero.
+- Interpolated values that exceed a property's valid range due to overshoot are clamped to that range.
 
 ```text
+
 tvg {
     v: 1
     z: 300, 300
     d: 5
     style {
-        interp "ease" {
+        interp "style-interpolator" {
             0.42, 0, 0.58, 1
         }
     }
@@ -805,25 +806,54 @@ tvg {
         i: 0, 3
         shape {
             rect {
-                p* {
-                    0: 0, 0
+                p {
+                    0: 0, 0   // linear interpolation (default)
                     1: 200, 200
                 }
-                z* {
-                    0: 100, 100, hold
+                z {
+                    0: 100, 100,
                     1: 200, 200
                 }
+                r: 5, 5
             }
-            r* {
-                0: 0, c(0.42, 0, 0.58, 1)
-                1: 360
+            path {
+                cmds: m, l, c, z
+                pts: {
+                    0: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, i(0.42, 0, 0.58, 1)
+                    0.5: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, "style-interpolator"
+                    1: 200, 200, 100, 200, 10, 20, 30, 40, 50, 60
+                }
             }
-            o* {
-                0: 0, "ease"
-                1: 255
+            linear "gradient" {
+                p: 0, 0, 100, 100
+                // A different number of color stops across keyframes
+                // is a spec violation
+                c {
+                    0: {
+                        0, 255, 0, 0, 255
+                        1, 0, 0, 255, 255
+                    }, "style-interpolator"
+                    1: {
+                        0, 0, 255, 0, 255
+                        1, 255, 255, 0, 255
+                    }
+                }
             }
-            f: #ff3344
         }
+    }
+}
+```
+```
+text {
+    // Text content supports only hold interpolation (default)
+    d {
+        0:        "A"
+        0.142857: "B"
+        0.285714: "C"
+        0.428571: "D"
+        0.571429: "E"
+        0.714286: "G"
+        0.857143: "H"
     }
 }
 ```
