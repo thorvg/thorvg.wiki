@@ -511,7 +511,7 @@ The `stroke` block defines the outline properties of a shape, including its colo
 | --- | --- | --- | --- | --- |
 | `order` | `o` | Integer | `o: 1` | Paint order: `stroke(0)`, `shape(1)` |
 | `strokeCap` | `c` | Enum | `c: 1` | See `StrokeCap` |
-| `strokeFill` | `f` | Color | `f: #ff0000` | RGBA color, alpha optional |
+| `strokeFill` | `f*` | Color | `f: #ff0000` | RGBA color, alpha optional |
 | `strokeJoin` | `j` | Enum | `j: 1` | See `StrokeJoin` |
 | `strokeMiterlimit` | `m` | Float | `m: 4` | Miter limit for sharp joins |
 | `strokeWidth` | `w*` | Float | `w: 2` | Stroke width |
