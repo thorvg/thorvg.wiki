@@ -590,7 +590,11 @@ Solid color and gradient fills are mutually exclusive within a single shape. Dif
 | --- | --- | --- | --- | --- |
 | Color stops | `c*` | ColorStop[] | See gradient examples | Offset and RGBA |
 | Spread | `s` | Integer | `s: 1` | ThorVG `FillSpread` |
-| Transform | `t` | Float[9] | `t: 1, 0, 0, 0, 1, 0, 0, 0, 1` | 3×3 fill transform |
+| Rotation | `r*` | Float | `r: 45` | Degrees; Z-axis rotation |
+| Scale | `s*` | Float | `s: 1.5` | A single value applies to both axes |
+| Translate | `t*` | Float[2] | `t: 100, 200` | X/Y translation |
+| Anchor | `a*` | Float[2] | `a: 50, 50` | Local-space transformation origin |
+| Skew | `k*` | Float[2] | `k: 15, 0` | X/Y skew angles in degrees |
 
 The fill transform is distinct from the Paint transform: the DSL excludes general Paint matrices but retains the native fill transformation property.
 
@@ -605,22 +609,18 @@ shape {
     // apply to the shape fill
     linear {
         p: 0, 0, 100, 100
-        c {
-            0, 255, 0, 0, 255
-            1, 0, 0, 255, 255
-        }
+        c: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255
+        t: 100, 200  // translate
+        r: 45   // rotate
+        s: 1.5   // 1.5x scale
         s: 1
     }
     // apply to the stroke fill
     stroke {  
         linear {
 	    p: 0, 0, 100, 100
-	    c {  // 2 colorstops 
-                 0, 255, 0, 0, 255
-	         1, 0, 0, 255, 255
-	    }
+	    c: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255  // 2 color-stops
 	    s: 1
-	    t: 2, 0, 0, 0, 2, 0, 0, 0, 2
 	}
     }
 }
@@ -642,10 +642,7 @@ shape {
     radial "gradient" {
         p: 50, 50, 50
         f: 50, 50, 0
-        c {
-            0, 255, 0, 0, 255
-            1, 0, 0, 255, 255
-        }
+        c: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255
     }
 }
 ```
@@ -655,7 +652,7 @@ shape {
 | Property | Key | Type | Example |
 | --- | --- | --- | --- |
 | Center | `p*` | Float[2] | `p: 50, 50` |
-| Angle | `a*` | Float | `a: 45` |
+| Degree | `d*` | Float | `d: 45` |
 
 ```text
 shape {
@@ -665,11 +662,8 @@ shape {
     }
     conic "gradient" {
         p: 50, 50
-        a: 45
-        c {
-            0, 255, 0, 0, 255
-            1, 0, 0, 255, 255
-        }
+        d: 45
+        c: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255
     }
 }
 ```
