@@ -580,16 +580,16 @@ shape {
 }
 ```
 
-## Fill and Gradients
+## Gradient
 
-A fill may be declared as a reusable resource or inline within a `shape`. A fill identifier, when present, must be unique within the parent scope.
+A gradient may be declared as a reusable resource or inline within a `shape`. A gradient identifier, when present, must be unique within the parent scope.
 
-Solid color and gradient fills are mutually exclusive within a single shape. Different gradient types are also mutually exclusive. Duplicate or conflicting fill declarations are invalid.
+Solid color and gradients are mutually exclusive within a single shape. Different gradient types are also mutually exclusive. Duplicate or conflicting gradient declarations are invalid.
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
 | Color stops | `c*` | ColorStop[] | See gradient examples | Offset and RGBA |
-| Spread | `s` | Integer | `s: 1` | ThorVG `FillSpread` |
+| Spread | `m` | Integer | `m: 1` | ThorVG `FillSpread` |
 | Rotation | `r*` | Float | `r: 45` | Degrees; Z-axis rotation |
 | Scale | `s*` | Float | `s: 1.5` | A single value applies to both axes |
 | Translate | `t*` | Float[2] | `t: 100, 200` | X/Y translation |
@@ -613,14 +613,14 @@ shape {
         t: 100, 200  // translate
         r: 45   // rotate
         s: 1.5   // 1.5x scale
-        s: 1
+        m: 1
     }
     // apply to the stroke fill
     stroke {  
         linear {
 	    p: 0, 0, 100, 100
 	    c: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255  // 2 color-stops
-	    s: 1
+	    m: 1
 	}
     }
 }
