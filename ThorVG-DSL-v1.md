@@ -251,7 +251,6 @@ An `effect` block defines visual effects on a Paint object. Effects are applied 
 | Color | `c*` | Color | `c: #00000080` | RGBA |
 | Distance | `d*` | Float | `d: 10` | Shadow offset |
 | Sigma | `s*` | Float | `s: 5` | Blur sigma, > 0 |
-| Quality | `q` | Integer | `q: 100` | 0–100 |
 
 ### Fill — `fill`
 
@@ -265,9 +264,7 @@ Overlays the object with a specified color while preserving its original transpa
 
 | Property | Key | Type | Example | Notes |
 | --- | --- | --- | --- | --- |
-| Quality | `q` | Integer | `q: 100` | 0–100 |
 | Sigma | `s*` | Float | `s: 5` | > 0 |
-| Direction | `d` | Integer | `d: 0` | 0 both, 1 horizontal, 2 vertical |
 
 ### MotionBlur — `motion`
 
@@ -275,7 +272,6 @@ Overlays the object with a specified color while preserving its original transpa
 | --- | --- | --- | --- |
 | Angle | `a*` | Float | `a: 45` |
 | Distance | `d*` | Float | `d: 20` |
-| Quality | `q` | Integer | `q: 100` |
 
 ### Tint — `tint`
 
