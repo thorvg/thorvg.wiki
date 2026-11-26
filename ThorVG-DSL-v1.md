@@ -771,13 +771,15 @@ Keyframe animation changes supported properties over time using normalized times
 
 | Syntax | Meaning |
 | --- | --- |
-| `linear` | Linear interpolation (default) |
 | `hold` | Preserve the preceding value until the next keyframe |
-| `c(x1, y1, x2, y2)` | Cubic Bézier easing |
 | `"identifier"` | Named interpolator reference |
+| `i(x1, y1, x2, y2)` | Cubic Bézier easing (reserved) |
+| `ease-in` | preset for performance (reserved) |
+| `ease-out` | preset for performance (reserved) |
+| `ease-inout` | preset for performance (reserved) |
 
 - Each interpolator controls the transition from its keyframe to the next keyframe.
-- Supported interpolators are `linear` (default), `hold`, `i(x1, y1, x2, y2)`, and named references (`"name"`).
+- Supported interpolators are `linear` by default, `hold`, and named references (`"name"`).
 - The text content property (`d`) supports only `hold`, which is its default; any other interpolator is a specification violation.
 - The final keyframe must not specify an interpolator.
 - Integer properties are interpolated as floating-point values and rounded to the nearest integer. Halfway values are rounded away from zero.
@@ -790,7 +792,7 @@ tvg {
     z: 300, 300
     d: 5
     style {
-        interp "style-interpolator" {
+        interp "ease-in" {
             p: 0.42, 0, 1, 1
         }
     }
@@ -799,7 +801,7 @@ tvg {
         shape {
             rect {
                 p {
-                    0: 0, 0   // linear interpolation (default)
+                    0: 0, 0   // ommitting an interpolator has a linear interplolation (default)
                     1: 200, 200
                 }
                 z {
@@ -811,8 +813,8 @@ tvg {
             path {
                 cmds: m, l, c, z
                 pts: {
-                    0: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, i(0.42, 0, 0.58, 1)
-                    0.5: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, "style-interpolator"
+                    0: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, hold
+                    0.5: 10, 20, 100, 200, 10, 20, 30, 40, 50, 60, "ease-in"
                     1: 200, 200, 100, 200, 10, 20, 30, 40, 50, 60
                 }
             }
@@ -821,14 +823,8 @@ tvg {
                 // A different number of color stops across keyframes
                 // is a spec violation
                 c {
-                    0: {
-                        0, 255, 0, 0, 255
-                        1, 0, 0, 255, 255
-                    }, "style-interpolator"
-                    1: {
-                        0, 0, 255, 0, 255
-                        1, 255, 255, 0, 255
-                    }
+                    0: 0, 255, 0, 0, 255, 1, 0, 0, 255, 255, "ease-in"
+                    1: 0, 0, 255, 0, 255, 1, 255, 255, 0, 255
                 }
             }
         }
