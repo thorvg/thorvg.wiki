@@ -791,7 +791,7 @@ tvg {
     d: 5
     style {
         interp "style-interpolator" {
-            0.42, 0, 0.58, 1
+            p: 0.42, 0, 1, 1
         }
     }
     scene {
