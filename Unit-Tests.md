@@ -19,7 +19,7 @@ The last update: 10/Jul/2026
 <img width="1540" height="auto" alt="image" src="https://github.com/user-attachments/assets/d72ba958-fe42-431c-b1fd-bc1eaaa755e8" />
 
 ### Success Criteria
-All the modules have above the 80% coverage, except 3rd party modules such as `rapidjson`.
+All modules must have more than 80% code coverage, except for third-party modules such as `rapidjson`.
 
 ### Appendix
 You can also run the executable directly and use doctest filters:
