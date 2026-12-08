@@ -18,7 +18,7 @@ $ninja -C builddir install test coverage-html
 The last update: 10/Jul/2026
 <img width="1540" height="auto" alt="image" src="https://github.com/user-attachments/assets/d72ba958-fe42-431c-b1fd-bc1eaaa755e8" />
 
-### Success Criteria
+### 5. Success Criteria
 All modules must have more than 80% code coverage, except for third-party modules such as `rapidjson`.
 
 ### Appendix
