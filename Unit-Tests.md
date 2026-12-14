@@ -9,7 +9,7 @@ Install lcov, which provides genhtml, or a supported gcovr installation. Use a c
 
 ### 2. Run Test
 ```  
-$meson setup builddir -Dtests=true -Db_coverage=true -Dengines="all" -Dloaders=all -Dsavers=all -Dextra="all"
+$meson setup builddir -Dtests=true -Db_coverage=true -Dengines="all" -Dloaders=all -Dsavers=all
 $ninja -C builddir install test  //make sure the test is working
 $ninja -C builddir install test coverage-html 
 ```
