@@ -1,4 +1,4 @@
-ThorVG officially supports WebGPU. For C++-based WebGPU development, we are utilizing the [wgpu-native](https://github.com/gfx-rs/wgpu-native) project library. Since wgpu-native is also a project in development, there are no distributed packages available. Therefore, we need to set up the development environment through some manual configurations. The following guide provides instructions on how to install wgpu-native for each operating system.
+ThorVG provides a WebGPU rendering backend for both native and web applications. For C++-based WebGPU development, we are utilizing the [wgpu-native](https://github.com/gfx-rs/wgpu-native) project library. Since wgpu-native is also a project in development, there are no distributed packages available. Therefore, we need to set up the development environment through some manual configurations. The following guide provides instructions on how to install wgpu-native for each operating system.
 
 Note that we confirmed the latest compatible library version of webgpu is: [v29.0.1.1](https://github.com/gfx-rs/wgpu-native/releases/tag/v29.0.1.1)
 ## Ubuntu (Linux)
